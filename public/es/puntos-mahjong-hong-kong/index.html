@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Puntos de mahjong de Hong Kong: ¿qué es el faan? Calculadora</title>
+  <meta name="description" content="¿Qué es el faan? Es la puntuación de una mano ganadora en el mahjong de Hong Kong, y necesitas 3 para ganar. Cuenta cualquier mano con la calculadora gratis.">
+  <meta name="keywords" content="puntos mahjong, puntos mahjong hong kong, cómo contar puntos en mahjong, cómo se cuentan los puntos del mahjong, calculadora de faan, calculadora de puntos mahjong, faan mahjong, tabla de faan, tabla de pagos mahjong, reglas mahjong hong kong, cómo jugar mahjong, mahjong de hong kong, aprender mahjong, manos de mahjong, fichas de mahjong, mahjong gratis, 香港麻雀計番, 港式麻雀 番數">
+  <meta name="author" content="Lucky Cat Mahjong">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#C41E3A">
+
+  <link rel="canonical" href="https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/">
+  <link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ko" href="https://luckycatmahjong.com/ko/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/">
+  <link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/">
+  <link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="km" href="https://luckycatmahjong.com/km/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ar" href="https://luckycatmahjong.com/ar/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="es" href="https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Lucky Cat Mahjong">
+  <meta property="og:title" content="Puntos de mahjong de Hong Kong: ¿qué es el faan? Calculadora | Lucky Cat Mahjong">
+  <meta property="og:description" content="¿Qué es el faan? Es la puntuación de una mano ganadora en el mahjong de Hong Kong, y necesitas 3 para ganar. Cuenta cualquier mano con la calculadora gratis.">
+  <meta property="og:url" content="https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_HK">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="km_KH">
+  <meta property="og:locale:alternate" content="ar_AE">
+  <meta property="og:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta property="og:image:alt" content="Logo de Lucky Cat Mahjong">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Puntos de mahjong de Hong Kong: ¿qué es el faan? Calculadora | Lucky Cat Mahjong">
+  <meta name="twitter:description" content="¿Qué es el faan? Es la puntuación de una mano ganadora en el mahjong de Hong Kong, y necesitas 3 para ganar. Cuenta cualquier mano con la calculadora gratis.">
+  <meta name="twitter:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Logo de Lucky Cat Mahjong">
+
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/logo.png" type="image/png" sizes="1024x1063">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.1bbdd0278e.css">
+  <link rel="stylesheet" href="/css/styles.c23359e0ab.css">
+  <link rel="stylesheet" href="/css/points.2de56a65ec.css">
+
+  <script>
+    // Google Analytics runs on the live site only. On localhost and private network
+    // addresses (192.168.x.x, 10.x.x.x, 172.16-31.x.x, .local) gtag does nothing, so
+    // testing never adds events. There, each call is kept in window.lcmLocalEvents
+    // instead, so a test can read what would have been sent.
+    window.dataLayer = window.dataLayer || [];
+    var localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/i.test(location.hostname);
+    function gtag(){ if (!localHost) dataLayer.push(arguments); else (window.lcmLocalEvents = window.lcmLocalEvents || []).push([].slice.call(arguments)); }
+    // js/analytics-id.js loads with defer, so it doesn't hold up the first paint. It runs
+    // before the page's other deferred scripts (they run in order) and its onload runs
+    // this, so the IDs and the cookie choice still come before the page view and every
+    // event. Google's own script (about 180 KB) is fetched once the page has loaded, so it
+    // doesn't compete with the logo and the stylesheet; calls made before then wait in
+    // dataLayer and are sent when it arrives.
+    window.lcmStartAnalytics = function lcmStartAnalytics() {
+      if (window.lcmAnalyticsStarted) return;
+      window.lcmAnalyticsStarted = true;
+      // The visitor and session IDs and the cookie choice (js/analytics-id.js), before the page view.
+      if (window.lcmAnalytics) window.lcmAnalytics.start(gtag);
+      if (!localHost) {
+        gtag("js", new Date());
+        gtag("config", "G-B514HH987M");
+        var loadGtag = function () {
+          var gaScript = document.createElement("script");
+          gaScript.async = true;
+          gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-B514HH987M";
+          document.head.appendChild(gaScript);
+        };
+        if (document.readyState === "complete") loadGtag();
+        else window.addEventListener("load", loadGtag);
+      }
+    }
+  </script>
+  <script src="/js/bundle-8dcf6bcd72.js" defer onerror="lcmStartAnalytics()"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/#article",
+        "headline": "Guía de puntos de mahjong: cómo contar puntos en el mahjong de Hong Kong",
+        "description": "Guía gratis de puntos de mahjong de Hong Kong: ingresa tu mano para contar los faan, con una guía para principiantes sobre fichas, manos especiales y pagos.",
+        "image": "https://luckycatmahjong.com/assets/logo.png",
+        "inLanguage": "es",
+        "about": [
+          "Puntos de mahjong",
+          "Puntos del mahjong de Hong Kong"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Lucky Cat Mahjong",
+          "url": "https://luckycatmahjong.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Lucky Cat Mahjong",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://luckycatmahjong.com/assets/logo.png"
+          }
+        },
+        "mainEntityOfPage": "https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inicio",
+            "item": "https://luckycatmahjong.com/es/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Guía de puntos de mahjong",
+            "item": "https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es un faan en el mahjong de Hong Kong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El faan (番) es la unidad de puntuación del mahjong de Hong Kong. Tu mano ganadora suma faan por jugadas como las de un solo palo, Todo Pungs, los dragones y las manos especiales. Luego el total de faan se convierte en los puntos o fichas que te pagan los demás jugadores."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuántos faan necesitas para ganar en el mahjong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La mayoría de las mesas de Hong Kong piden un mínimo de 3 faan para declarar una victoria, aunque algunas juegan con un mínimo de 1 faan o de 0 faan (Chicken Hand). Confirma siempre el mínimo antes de empezar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es una mano límite en el mahjong de Hong Kong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Una mano límite cobra el pago máximo, normalmente 13 faan. Algunos ejemplos son Thirteen Orphans, Cuatro Vientos Mayores, Nine Gates y Cuatro Kongs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo se calculan los puntos del mahjong a partir de los faan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los faan se convierten en puntos con una tabla que va duplicando. A partir del mínimo de 3 faan, cada faan extra duplica más o menos el pago base hasta llegar al límite de la mesa."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>window.LCM_WORDS = {"Add {tile}":"Agregar {tile}","{n} faan":"{n} faan","{tile} — drag to reorder, tap to remove":"{tile} — arrastra para reordenar, toca para quitar","1 tile":"1 ficha","{n} tiles":"{n} fichas","{count} (incomplete hand)":"{count} (mano incompleta)","+ {n} bonus tiles":"+ {n} fichas extra","Press {keys} to paste your hand seed.":"Presiona {keys} para pegar la semilla de tu mano.","That isn't a hand seed or a playback file.":"Eso no es una semilla de mano ni un archivo de repetición.","Click random, show examples, or add tiles to make a hand and see its score":"Haz clic en Aleatoria, muestra ejemplos o agrega fichas para formar una mano y ver sus puntos","{n} faan (limit hand)":"{n} faan (mano límite)","Below the {n}-faan minimum to win":"Por debajo del mínimo de {n} faan para ganar","{points} points":"{points} puntos","Payout table":"Tabla de pagos","Full spicy":"Full spicy","Half spicy":"Half spicy","Total":"Total","Share hand":"Compartir mano","Copied Link":"Enlace copiado","Copy failed":"No se pudo copiar","Hide examples":"Ocultar ejemplos","Show examples":"Mostrar ejemplos","One Character":"1 de Caracteres","Two Character":"2 de Caracteres","Three Character":"3 de Caracteres","Four Character":"4 de Caracteres","Five Character":"5 de Caracteres","Six Character":"6 de Caracteres","Seven Character":"7 de Caracteres","Eight Character":"8 de Caracteres","Nine Character":"9 de Caracteres","One Circle":"1 de Círculos","Two Circle":"2 de Círculos","Three Circle":"3 de Círculos","Four Circle":"4 de Círculos","Five Circle":"5 de Círculos","Six Circle":"6 de Círculos","Seven Circle":"7 de Círculos","Eight Circle":"8 de Círculos","Nine Circle":"9 de Círculos","One Bamboo":"1 de Bambú","Two Bamboo":"2 de Bambú","Three Bamboo":"3 de Bambú","Four Bamboo":"4 de Bambú","Five Bamboo":"5 de Bambú","Six Bamboo":"6 de Bambú","Seven Bamboo":"7 de Bambú","Eight Bamboo":"8 de Bambú","Nine Bamboo":"9 de Bambú","East Wind":"Viento Este","South Wind":"Viento Sur","West Wind":"Viento Oeste","North Wind":"Viento Norte","Red Dragon":"Dragón Rojo","Green Dragon":"Dragón Verde","White Dragon":"Dragón Blanco","Plum":"Ciruelo","Orchid":"Orquídea","Chrysanthe-mum":"Crisantemo","Bamboo":"Bambú","Spring":"Primavera","Summer":"Verano","Autumn":"Otoño","Winter":"Invierno","All Terminals":"Todo Terminales","Mixed Orphans":"Mixed Orphans","Seat and Round Wind":"Viento del Asiento y de la Ronda","Seat Wind":"Viento del Asiento","Round Wind":"Viento de la Ronda","Seven Pairs":"Siete Parejas","All Honors":"Todo Honores","Full Flush":"Full Flush","Half Flush":"Half Flush","Concealed Triplets":"Todo Pungs Ocultos","All Triplets":"Todo Pungs","Four Quads":"Cuatro Kongs","All Sequences":"Todo Chows","Big Three Dragons":"Tres Dragones Mayores","Small Three Dragons":"Tres Dragones Menores","Dragon Triplet":"Pung de Dragón","Dragon Quad":"Kong de Dragón","Big Four Winds":"Cuatro Vientos Mayores","Small Four Winds":"Cuatro Vientos Menores","Eight Immortals Crossing the Sea":"Eight Immortals Crossing the Sea","Seven Robbing One":"Seven Robbing One","No Flowers":"Sin Flores","Four Flowers":"Cuatro Flores","Seat Flower":"Flor del Asiento","Four Seasons":"Cuatro Estaciones","Seat Season":"Estación del Asiento","Heavenly Hand":"Heavenly Hand","Earthly Hand":"Earthly Hand","Self-Draw":"Autorobo","Concealed":"Mano oculta","Win on Last Tile":"Ganar con la Última Ficha","Robbing the Kong":"Robar el Kong","Win by Double Kong":"Ganar por Kong Doble","Win by Kong":"Ganar por Kong","Thirteen Orphans":"Thirteen Orphans","Nine Gates":"Nine Gates","Chicken Hand":"Chicken Hand","Characters":"Caracteres","Circles":"Círculos","Bamboos":"Bambú","Honors":"Honores","Flowers & Seasons":"Flores y Estaciones"};</script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="/es/" class="header-brand" aria-label="Inicio de Lucky Cat Mahjong">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="header-logo" width="36" height="37" decoding="async" draggable="false">
+        </picture>
+        <span class="header-brand-name">Lucky Cat Mahjong</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Abrir o cerrar el menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/es/comunidad/" class="nav-link" data-label="Community"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 13.7c2.6 0 4.5 1.8 4.5 4.3"/></svg>Comunidad</a></li>
+        <li><a href="/es/como-jugar-mahjong/" class="nav-link" data-label="Rules"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-14c-4 0-6.5.5-8 2z"/><path d="M12 6.5v14"/></svg>Reglas</a></li>
+        <li><a href="/es/puntos-mahjong-hong-kong/" class="nav-link" data-label="Points Guide"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7"/><path d="M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg>Guía de puntos</a></li>
+        <li><a href="/es/test-de-personalidad-mahjong/" class="nav-link" data-label="Personality Quiz"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M19 15v4M17 17h4"/></svg>Test de personalidad</a></li>
+        <li><a href="/es/jugar-mahjong-online/" class="nav-link" data-label="Play Mahjong"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.6" cy="8.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="8.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="8.6" cy="15.4" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15.4" r="1.3" fill="currentColor" stroke="none"/></svg>Jugar mahjong</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- CALCULATOR -->
+    <section id="calculator" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h1 class="section-heading">Guía de puntos de mahjong</h1>
+        </div>
+        <div class="calc">
+          <div class="calc-left">
+            <div class="calc-card calc-bonuses">
+              <div class="calc-card-head">
+                <h3>Puntos por situación</h3>
+                <button type="button" id="calc-reset-options" class="calc-reset" data-evt="points_reset_options_click" data-loc="options">Reiniciar</button>
+              </div>
+              <form id="calc-options" class="calc-options">
+                <table class="calc-options-table">
+                  <tbody>
+                    <tr>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-selfdraw" data-evt="points_self_draw_click" data-loc="options"><span>Autorobo</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-concealed" data-evt="points_concealed_click" data-loc="options"><span>Mano oculta</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-lasttile" data-evt="points_last_tile_click" data-loc="options"><span>Ganar con la última ficha</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-robkong" data-evt="points_rob_kong_click" data-loc="options"><span>Robar el kong</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-kongwin" data-evt="points_kong_win_click" data-loc="options"><span>Ganar por kong</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-double-kong" data-evt="points_double_kong_click" data-loc="options"><span>Ganar por kong doble</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-include-flowers" data-evt="points_no_flowers_click" data-loc="options"><span>Incluir flores</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-unlimited" data-evt="points_unlimited_click" data-loc="options"><span>Faan sin límite</span></label></td>
+                    </tr>
+                    <tr class="calc-options-winds">
+                      <td>
+                        <label class="opt-select opt-select--inline">Viento del asiento
+                          <select id="opt-seat" data-evt="points_seat_wind_select" data-loc="options">
+                            <option value="1" selected>Este</option>
+                            <option value="2">Sur</option>
+                            <option value="3">Oeste</option>
+                            <option value="4">Norte</option>
+                          </select>
+                        </label>
+                      </td>
+                      <td>
+                        <label class="opt-select opt-select--inline">Viento de la ronda
+                          <select id="opt-round" data-evt="points_round_wind_select" data-loc="options">
+                            <option value="1" selected>Este</option>
+                            <option value="2">Sur</option>
+                            <option value="3">Oeste</option>
+                            <option value="4">Norte</option>
+                          </select>
+                        </label>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </form>
+            </div>
+
+            <div class="calc-card">
+              <div class="calc-card-head">
+                <h3>Mano</h3>
+                <div class="calc-card-actions">
+                  <button type="button" id="calc-random" class="calc-reset" data-evt="points_random_click" data-loc="hand">Aleatoria</button>
+                  <button type="button" id="calc-reset" class="calc-reset" data-evt="points_reset_click" data-loc="hand">Reiniciar</button>
+                  <button type="button" id="calc-share" class="calc-reset" data-evt="points_share_click" data-loc="hand">Compartir mano</button>
+                </div>
+              </div>
+              <div id="calc-hand" class="calc-hand"></div>
+              <div id="calc-result" class="calc-result"></div>
+            </div>
+          </div>
+
+          <div class="calc-right">
+            <div class="calc-card">
+              <div class="calc-card-head">
+                <h3>Agrega fichas a la mano</h3>
+                <button type="button" id="calc-toggle-examples" class="calc-reset" data-evt="points_examples_toggle_click" data-loc="examples" aria-expanded="true" aria-controls="calc-examples">Ocultar ejemplos</button>
+              </div>
+              <div id="calc-examples" class="calc-controls">
+                <button type="button" data-example="chicken" data-evt="points_example_click" data-evt-value="chicken" data-loc="examples">Chicken</button>
+                <button type="button" data-example="sequence" data-evt="points_example_click" data-evt-value="sequence" data-loc="examples">Todo Chows</button>
+                <button type="button" data-example="halfflush" data-evt="points_example_click" data-evt-value="halfflush" data-loc="examples">Half Flush</button>
+                <button type="button" data-example="alltriplets" data-evt="points_example_click" data-evt-value="alltriplets" data-loc="examples">Todo Pungs</button>
+                <button type="button" data-example="sevenpairs" data-evt="points_example_click" data-evt-value="sevenpairs" data-loc="examples">Siete Parejas</button>
+                <button type="button" data-example="fullflush" data-evt="points_example_click" data-evt-value="fullflush" data-loc="examples">Full Flush</button>
+                <button type="button" data-example="threedragons" data-evt="points_example_click" data-evt-value="threedragons" data-loc="examples">Tres Dragones Mayores</button>
+                <button type="button" data-example="allhonors" data-evt="points_example_click" data-evt-value="allhonors" data-loc="examples">Todo Honores</button>
+                <button type="button" data-example="allterminals" data-evt="points_example_click" data-evt-value="allterminals" data-loc="examples">Todo Terminales</button>
+                <button type="button" data-example="thirteen" data-evt="points_example_click" data-evt-value="thirteen" data-loc="examples">13 Orphans</button>
+                <button type="button" data-example="fourwinds" data-evt="points_example_click" data-evt-value="fourwinds" data-loc="examples">Cuatro Vientos Mayores</button>
+                <button type="button" data-example="ninegates" data-evt="points_example_click" data-evt-value="ninegates" data-loc="examples">Nine Gates</button>
+              </div>
+              <div id="calc-palette"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="calc-disclaimer">Esta calculadora usa una regla de faan habitual en Hong Kong, con un límite de 13 faan. Las reglas de tu mesa pueden ser distintas. Úsala para aprender, no como árbitro.</p>
+      </div>
+    </section>
+
+    <!-- PLAY BANNER: under the calculator -->
+    <section class="points-hero-section" aria-labelledby="points-hero-title">
+      <div class="container">
+        <div class="points-hero">
+          <img src="/assets/logo.webp" alt="" width="140" height="145" class="points-hero-cat" draggable="false">
+          <h2 id="points-hero-title" class="points-hero-title">Aprende a contar puntos jugando</h2>
+          <p class="points-hero-text">Siéntate a jugar contra tres jugadores de la computadora. Un entrenador te explica cada descarte, y cada victoria muestra cómo se contaron sus faan.</p>
+          <a href="/es/jugar-mahjong-online/" class="btn points-hero-btn" data-evt="play_link_points" data-loc="calculator_banner">Juega mahjong gratis</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BASICS -->
+    <section id="basics" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">Cómo se cuentan los puntos</h2>
+        </div>
+        <p class="points-lead">
+          En el mahjong de Hong Kong, una mano ganadora suele tener 14 fichas: cuatro grupos (llamados <strong>combinaciones</strong>) y una pareja (llamada <strong>ojos</strong>). Un grupo puede ser un <em>chow</em>, tres fichas consecutivas del mismo palo (por ejemplo, 4-5-6 de Círculos), un <em>pung</em>, tres fichas iguales, o un <em>kong</em>, cuatro fichas iguales. La pareja siempre son dos fichas iguales. Un juego de Hong Kong tiene tres palos numerados (Caracteres, Círculos, Bambú), las fichas de honor (Vientos y Dragones) y las fichas extra de Flores y Estaciones. Hay cuatro de cada ficha y una de cada una de las 8 fichas extra de flores y estaciones, en total 144 fichas. Cuando tienes una mano ganadora, cuentas los <strong>faan (番)</strong> que dan jugadas como las de un solo palo, las manos de Todo Pungs o los pungs de dragón. La mayoría de las mesas piden un mínimo de <strong>3 faan</strong> para ganar. El máximo es la <strong>mano límite</strong>, normalmente 13 faan. 
+        </p>
+        <p class="points-lead">
+          Estas reglas vienen de <a href="https://en.wikipedia.org/wiki/Hong_Kong_mahjong_scoring_rules" data-track="points_wikipedia_click">Wikipedia</a>. ¿Eres nuevo en el juego? Empieza con <a href="/es/como-jugar-mahjong/" data-track="points_rules_page_click">las reglas del mahjong de Hong Kong</a>. Descarga nuestra <a href="/assets/lucky-cat-mahjong-rules.pdf" data-track="points_pdf_click">hoja de reglas en PDF, lista para imprimir</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCORING -->
+    <section id="scoring" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">Todas las formas de sumar faan</h2>
+        </div>
+        <p class="points-lead">Los faan del mismo grupo de color no se acumulan. Cuenta solo el valor más alto de ese grupo.</p>
+
+        <div class="faan-block">
+          <h3>Situación</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>Extra</th><th>Faan</th><th>Qué significa</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Autorobo<span class="faan-cn"> (自摸)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Robaste tú mismo la ficha ganadora del muro.</td></tr>
+                <tr><td><span class="faan-name">Mano Oculta<span class="faan-cn"> (門前清)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Nunca tomaste una ficha de otro jugador, salvo para ganar.</td></tr>
+                <tr><td><span class="faan-name">Ganar con la Última Ficha<span class="faan-cn"> (海底撈月)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Ganar con la última ficha que se roba o se descarta.</td></tr>
+                <tr><td><span class="faan-name">Robar el Kong<span class="faan-cn"> (搶槓)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Ganar robando la ficha que otro jugador usó para mostrar un kong.</td></tr>
+                <tr class="family-kong"><td><span class="faan-name">Ganar por Kong<span class="faan-cn"> (槓上開花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Ganar con la ficha de reposición que se roba tras un kong.</td></tr>
+                <tr class="family-kong"><td><span class="faan-name">Ganar por Kong Doble<span class="faan-cn"> (槓上槓)</span></span></td><td class="faan-value">8</td><td class="faan-desc">Ganar con una ficha de reposición robada tras un kong que, a su vez, salió de otro kong.</td></tr>
+                <tr class="family-opening"><td><span class="faan-name">Heavenly Hand<span class="faan-cn"> (天糊)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">El repartidor gana con una mano completa desde el reparto inicial.</td></tr>
+                <tr class="family-opening"><td><span class="faan-name">Earthly Hand<span class="faan-cn"> (地糊)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">Un jugador que no es el repartidor gana con el primer descarte del repartidor.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>Jugadas de la mano</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>Jugada</th><th>Faan</th><th>Qué significa</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Chicken Hand<span class="faan-cn"> (雞糊)</span></span></td><td class="faan-value">0</td><td class="faan-desc">Cuatro grupos y una pareja de palos mezclados, con chows, pungs o ambos.</td></tr>
+                <tr><td><span class="faan-name">Todo Chows<span class="faan-cn"> (平糊)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Cuatro chows y una pareja.</td></tr>
+                <tr><td><span class="faan-name">Siete Parejas<span class="faan-cn"> (七對子)</span></span></td><td class="faan-value">4</td><td class="faan-desc">Siete parejas distintas, 14 fichas en total. Solo vale en algunas mesas.</td></tr>
+                <tr><td><span class="faan-name">Todo Honores<span class="faan-cn"> (字一色)</span></span></td><td class="faan-value">10</td><td class="faan-desc">Solo vientos y dragones.</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">Todo Pungs<span class="faan-cn"> (對對糊)</span></span></td><td class="faan-value">3</td><td class="faan-desc">Los cuatro grupos son pungs o kongs, más una pareja.</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">Todo Pungs Ocultos<span class="faan-cn"> (門清對對糊)</span></span></td><td class="faan-value">10</td><td class="faan-desc">Los cuatro grupos son pungs o kongs que robaste tú mismo. Un descarte solo puede darte la victoria si completa la pareja; si completa un grupo, la mano pasa a ser Todo Pungs.</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">Cuatro Kongs<span class="faan-cn"> (十八羅漢)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">Cuatro kongs más una pareja (18 fichas).</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">Half Flush<span class="faan-cn"> (混一色)</span></span></td><td class="faan-value">3</td><td class="faan-desc">Un solo palo, mezclado con fichas de honor (vientos o dragones).</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">Full Flush<span class="faan-cn"> (清一色)</span></span></td><td class="faan-value">7</td><td class="faan-desc">Un solo palo, sin fichas de honor.</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">Nine Gates<span class="faan-cn"> (九蓮寶燈)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">Una mano de un solo palo con la forma 1-1-1-2-3-4-5-6-7-8-9-9-9 más una ficha cualquiera de ese palo. Tiene que ser oculta.</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">Mixed Orphans<span class="faan-cn"> (混老頭)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Todas las fichas son 1, 9 o de honor. Ninguna ficha de palo del 2 al 8.</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">Todo Terminales<span class="faan-cn"> (清老頭)</span></span></td><td class="faan-value">10</td><td class="faan-desc">Todas las fichas son 1 o 9. Ninguna ficha de palo del 2 al 8 y ninguna de honor.</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">Thirteen Orphans<span class="faan-cn"> (十三么)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">Una de cada 1, cada 9 y cada ficha de honor, más una ficha repetida de cualquiera de ellas.</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">Pung / Kong de Dragón<span class="faan-cn"> (箭刻)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Un pung o kong de dragón rojo, verde o blanco (+1 por cada uno).</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">Tres Dragones Menores<span class="faan-cn"> (小三元)</span></span></td><td class="faan-value">5</td><td class="faan-desc">Pungs o kongs de dos dragones más una pareja del tercer dragón.</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">Tres Dragones Mayores<span class="faan-cn"> (大三元)</span></span></td><td class="faan-value">8</td><td class="faan-desc">Pungs o kongs de los tres dragones (rojo, verde y blanco).</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">Viento del Asiento / de la Ronda<span class="faan-cn"> (門風 / 圈風)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Un pung o kong del viento de tu asiento o del viento de la ronda (+1 por cada uno).</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">Cuatro Vientos Menores<span class="faan-cn"> (小四喜)</span></span></td><td class="faan-value">6</td><td class="faan-desc">Pungs o kongs de tres vientos más una pareja del cuarto viento.</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">Cuatro Vientos Mayores<span class="faan-cn"> (大四喜)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">Pungs o kongs de los cuatro vientos.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>Flores y Estaciones</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>Ficha extra</th><th>Faan</th><th>Qué significa</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Sin Flores<span class="faan-cn"> (無花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">No tienes ninguna ficha de flor ni de estación.</td></tr>
+                <tr><td><span class="faan-name">Flor del Asiento<span class="faan-cn"> (正花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Tienes la flor que corresponde a tu asiento.</td></tr>
+                <tr><td><span class="faan-name">Estación del Asiento<span class="faan-cn"> (正季)</span></span></td><td class="faan-value">1</td><td class="faan-desc">Tienes la estación que corresponde a tu asiento.</td></tr>
+                <tr><td><span class="faan-name">Cuatro Flores<span class="faan-cn"> (四花齊)</span></span></td><td class="faan-value">2</td><td class="faan-desc">Tienes las cuatro fichas de flor. No se acumula con Flor del Asiento.</td></tr>
+                <tr><td><span class="faan-name">Cuatro Estaciones<span class="faan-cn"> (四季齊)</span></span></td><td class="faan-value">2</td><td class="faan-desc">Tienes las cuatro fichas de estación. No se acumula con Estación del Asiento.</td></tr>
+                <tr><td><span class="faan-name">Seven Robbing One<span class="faan-cn"> (七搶一)</span></span></td><td class="faan-value">5</td><td class="faan-desc">Con 7 fichas extra puedes declarar una victoria automática, tengas la mano que tengas. Puedes robar la última ficha extra cuando la roba otro jugador.</td></tr>
+                <tr><td><span class="faan-name">Eight Immortals Crossing the Sea<span class="faan-cn"> (八仙過海)</span></span></td><td class="faan-value faan-limit">Límite</td><td class="faan-desc">Victoria automática con las 8 flores y estaciones, tengas la mano que tengas.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="points-note">El “límite” es lo máximo que puede pagar una sola mano. Muchas mesas de Hong Kong lo fijan en 10 o 13 faan. Confirma el límite con tu grupo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED TIPS -->
+    <section id="tips" class="points-section" data-view="points_tips">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">Consejos avanzados</h2>
+        </div>
+        <p class="points-lead">Los hábitos de los mejores jugadores.</p>
+        <div class="tips-grid">
+          <article class="tip-card">
+            <h3>Aprende todas las jugadas y los puntos por situación</h3>
+            <p>Para ganar necesitas 3 faan, y los pequeños se van sumando: Autorobo, Mano Oculta, Sin Flores o Flor del Asiento valen 1 faan cada uno. Conoce todas las jugadas y extras de las tablas de arriba, incluso las raras como Ganar con la Última Ficha, Ganar por Kong y Robar el Kong.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Mantén la mano oculta</h3>
+            <p>Cada ficha que tomas de un descarte te hace perder el faan de Mano Oculta y le muestra a la mesa lo que estás armando. Algunas manos solo cuentan si las mantienes ocultas: Todo Pungs Ocultos, Siete Parejas, Thirteen Orphans y Nine Gates.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Apuesta por un palo</h3>
+            <p>Cuando tengas siete o más fichas de un palo, descarta las de los otros dos. Half Flush gana más manos que cualquier otra jugada, y Full Flush paga más que Todo Pungs.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Sé selectivo con los chows</h3>
+            <p>Un chow te ata a un palo, revela tu estrategia y te hace perder el faan de Mano Oculta. Como regla general, haz chow solo cuando tengas 8 o más fichas de ese palo, contando las de honor.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Guarda tus parejas y tus fichas de honor</h3>
+            <p>Una pareja todavía puede convertirse en pung. Guarda siempre un dragón o el viento de la ronda que nadie haya mostrado aún. Descarta fichas de honor solo cuando ya hayan salido una o dos copias. La excepción es cuando buscas una mano oculta de escaleras.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Conoce los descartes seguros</h3>
+            <p>De más a menos seguro: una ficha de la que alguien ya hizo pung, una ficha que otro jugador descartó, una ficha de otro palo que alguien tomó para un chow, o una ficha a tres de distancia en el mismo palo (la regla 1-4-7).</p>
+          </article>
+          <article class="tip-card">
+            <h3>Adáptate a tus rivales</h3>
+            <p>Los grupos expuestos dicen mucho de las manos de tus rivales. No te metas en un palo que otros jugadores están juntando, sobre todo el de tu izquierda. Evita darles fichas para chow. Adáptate según lo que descartan.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Sabe cuándo ir por manos especiales</h3>
+            <p>Las manos grandes son las que más pagan: Thirteen Orphans da más puntos por partida que cualquier otra jugada, seguida de Todo Pungs Ocultos y Full Flush, aunque Thirteen Orphans y Todo Pungs Ocultos ganan en muchas menos manos.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Pon tus fichas al revés</h3>
+            <p>Pon tus fichas al revés para marcar las que necesitas para un pung o las que vas a descartar. Así te resulta más fácil llevar la cuenta.</p>
+          </article>
+          <article class="tip-card">
+            <h3>Mantén tu mano flexible para cambiar de plan</h3>
+            <p>No te cierres en una mano demasiado pronto. Mantén tus fichas flexibles para poder pasar de una jugada a otra, por ejemplo de Half Flush a Full Flush. Mantén la mano oculta y evita chows, pungs y kongs innecesarios.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section id="statistics" class="points-section" data-view="points_statistics">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">Estadísticas</h2>
+        </div>
+        <p class="points-lead">Datos de más de 100,000 partidas y 1,949,960 manos jugadas en nuestro <a href="/es/jugar-mahjong-online/" data-track="points_statistics_game_click">juego en línea</a>.</p>
+        <div class="faan-block">
+          <h3>Las jugadas que más ganan</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-patterns">
+              <thead><tr><th>Jugada</th><th>Faan</th><th>Manos ganadas</th><th>Victorias por mano</th><th>Partidas con esta jugada</th><th>Puntos esperados</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Half Flush<span class="faan-cn"> (混一色)</span></span></td><td class="faan-value">3</td><td class="faan-value">461,142</td><td class="faan-value">23.65%</td><td class="faan-value">58.0%</td><td class="faan-value">327.8</td></tr>
+                <tr><td><span class="faan-name">Full Flush<span class="faan-cn"> (清一色)</span></span></td><td class="faan-value">7</td><td class="faan-value">269,568</td><td class="faan-value">13.82%</td><td class="faan-value">44.5%</td><td class="faan-value">533.4</td></tr>
+                <tr><td><span class="faan-name">Todo Pungs<span class="faan-cn"> (對對糊)</span></span></td><td class="faan-value">3</td><td class="faan-value">197,087</td><td class="faan-value">10.11%</td><td class="faan-value">35.7%</td><td class="faan-value">323.3</td></tr>
+                <tr><td><span class="faan-name">Siete Parejas<span class="faan-cn"> (七對子)</span></span></td><td class="faan-value">4</td><td class="faan-value">167,874</td><td class="faan-value">8.61%</td><td class="faan-value">33.2%</td><td class="faan-value">43.6</td></tr>
+                <tr><td><span class="faan-name">Todo Chows<span class="faan-cn"> (平糊)</span></span></td><td class="faan-value">1</td><td class="faan-value">158,526</td><td class="faan-value">8.13%</td><td class="faan-value">29.2%</td><td class="faan-value">125.3</td></tr>
+                <tr><td><span class="faan-name">Chicken Hand<span class="faan-cn"> (雞糊)</span></span></td><td class="faan-value">0</td><td class="faan-value">40,605</td><td class="faan-value">2.08%</td><td class="faan-value">9.2%</td><td class="faan-value">2.7</td></tr>
+                <tr><td><span class="faan-name">Todo Pungs Ocultos<span class="faan-cn"> (門清對對糊)</span></span></td><td class="faan-value">10</td><td class="faan-value">35,415</td><td class="faan-value">1.82%</td><td class="faan-value">8.4%</td><td class="faan-value">624.9</td></tr>
+                <tr><td><span class="faan-name">Thirteen Orphans<span class="faan-cn"> (十三么)</span></span></td><td class="faan-value">13</td><td class="faan-value">26,121</td><td class="faan-value">1.34%</td><td class="faan-value">6.2%</td><td class="faan-value">806.7</td></tr>
+                <tr><td><span class="faan-name">Mixed Orphans<span class="faan-cn"> (混老頭)</span></span></td><td class="faan-value">1</td><td class="faan-value">15,722</td><td class="faan-value">0.81%</td><td class="faan-value">3.8%</td><td class="faan-value">76.3</td></tr>
+                <tr><td><span class="faan-name">Tres Dragones Menores<span class="faan-cn"> (小三元)</span></span></td><td class="faan-value">5</td><td class="faan-value">3,126</td><td class="faan-value">0.16%</td><td class="faan-value">0.8%</td><td class="faan-value">46.2</td></tr>
+                <tr><td><span class="faan-name">Todo Honores<span class="faan-cn"> (字一色)</span></span></td><td class="faan-value">10</td><td class="faan-value">2,098</td><td class="faan-value">0.11%</td><td class="faan-value">0.5%</td><td class="faan-value">61.7</td></tr>
+                <tr><td><span class="faan-name">Tres Dragones Mayores<span class="faan-cn"> (大三元)</span></span></td><td class="faan-value">8</td><td class="faan-value">1,103</td><td class="faan-value">0.057%</td><td class="faan-value">0.3%</td><td class="faan-value">28.3</td></tr>
+                <tr><td><span class="faan-name">Cuatro Vientos Menores<span class="faan-cn"> (小四喜)</span></span></td><td class="faan-value">6</td><td class="faan-value">402</td><td class="faan-value">0.021%</td><td class="faan-value">0.1%</td><td class="faan-value">10.6</td></tr>
+                <tr><td><span class="faan-name">Todo Terminales<span class="faan-cn"> (清老頭)</span></span></td><td class="faan-value">10</td><td class="faan-value">215</td><td class="faan-value">0.011%</td><td class="faan-value">0.054%</td><td class="faan-value">2.3</td></tr>
+                <tr><td><span class="faan-name">Cuatro Vientos Mayores<span class="faan-cn"> (大四喜)</span></span></td><td class="faan-value">13</td><td class="faan-value">109</td><td class="faan-value">0.006%</td><td class="faan-value">0.027%</td><td class="faan-value">3.3</td></tr>
+                <tr><td><span class="faan-name">Nine Gates<span class="faan-cn"> (九蓮寶燈)</span></span></td><td class="faan-value">13</td><td class="faan-value">101</td><td class="faan-value">0.005%</td><td class="faan-value">0.025%</td><td class="faan-value">3.0</td></tr>
+                <tr><td><span class="faan-name">Cuatro Kongs<span class="faan-cn"> (十八羅漢)</span></span></td><td class="faan-value">13</td><td class="faan-value">2</td><td class="faan-value">0.000%</td><td class="faan-value">0.001%</td><td class="faan-value">0.1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>Extras: con qué frecuencia salen</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-bonus">
+              <thead><tr><th>Extra</th><th>Faan</th><th>Victorias</th><th>Porcentaje de victorias</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Autorobo<span class="faan-cn"> (自摸)</span></span></td><td class="faan-value">1</td><td class="faan-value">376,300</td><td class="faan-value">28.9%</td></tr>
+                <tr><td><span class="faan-name">Estación del Asiento<span class="faan-cn"> (正季)</span></span></td><td class="faan-value">1</td><td class="faan-value">280,749</td><td class="faan-value">21.6%</td></tr>
+                <tr><td><span class="faan-name">Flor del Asiento<span class="faan-cn"> (正花)</span></span></td><td class="faan-value">1</td><td class="faan-value">280,394</td><td class="faan-value">21.5%</td></tr>
+                <tr><td><span class="faan-name">Sin Flores<span class="faan-cn"> (無花)</span></span></td><td class="faan-value">1</td><td class="faan-value">245,850</td><td class="faan-value">18.9%</td></tr>
+                <tr><td><span class="faan-name">Mano Oculta<span class="faan-cn"> (門前清)</span></span></td><td class="faan-value">1</td><td class="faan-value">211,995</td><td class="faan-value">16.3%</td></tr>
+                <tr><td><span class="faan-name">Ganar con la Última Ficha<span class="faan-cn"> (海底撈月)</span></span></td><td class="faan-value">1</td><td class="faan-value">26,022</td><td class="faan-value">2.0%</td></tr>
+                <tr><td><span class="faan-name">Ganar por Kong<span class="faan-cn"> (槓上開花)</span></span></td><td class="faan-value">1</td><td class="faan-value">5,556</td><td class="faan-value">0.43%</td></tr>
+                <tr><td><span class="faan-name">Cuatro Estaciones<span class="faan-cn"> (四季齊)</span></span></td><td class="faan-value">2</td><td class="faan-value">3,313</td><td class="faan-value">0.25%</td></tr>
+                <tr><td><span class="faan-name">Cuatro Flores<span class="faan-cn"> (四花齊)</span></span></td><td class="faan-value">2</td><td class="faan-value">3,078</td><td class="faan-value">0.24%</td></tr>
+                <tr><td><span class="faan-name">Seven Robbing One<span class="faan-cn"> (七搶一)</span></span></td><td class="faan-value">5</td><td class="faan-value">2,506</td><td class="faan-value">0.19%</td></tr>
+                <tr><td><span class="faan-name">Robar el Kong<span class="faan-cn"> (搶槓)</span></span></td><td class="faan-value">1</td><td class="faan-value">1,546</td><td class="faan-value">0.12%</td></tr>
+                <tr><td><span class="faan-name">Ganar por Kong Doble<span class="faan-cn"> (槓上槓)</span></span></td><td class="faan-value">8</td><td class="faan-value">88</td><td class="faan-value">0.0068%</td></tr>
+                <tr><td><span class="faan-name">Eight Immortals Crossing the Sea<span class="faan-cn"> (八仙過海)</span></span></td><td class="faan-value">13</td><td class="faan-value">24</td><td class="faan-value">0.0018%</td></tr>
+                <tr><td><span class="faan-name">Earthly Hand<span class="faan-cn"> (地糊)</span></span></td><td class="faan-value">13</td><td class="faan-value">17</td><td class="faan-value">0.0013%</td></tr>
+                <tr><td><span class="faan-name">Heavenly Hand<span class="faan-cn"> (天糊)</span></span></td><td class="faan-value">13</td><td class="faan-value">6</td><td class="faan-value">0.0005%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>Cuántos turnos se tarda en ganar</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-turns">
+              <thead><tr><th>Turnos</th><th>Victorias</th><th>Faan por victoria</th><th>Puntos por victoria</th><th>Con autorobo</th></tr></thead>
+              <tbody>
+                <tr><td class="faan-name">0 a 8</td><td class="faan-value">5.0%</td><td class="faan-value">4.10</td><td class="faan-value">161</td><td class="faan-value">36.6%</td></tr>
+                <tr><td class="faan-name">9 a 11</td><td class="faan-value">9.6%</td><td class="faan-value">4.77</td><td class="faan-value">338</td><td class="faan-value">32.3%</td></tr>
+                <tr><td class="faan-name">12 a 14</td><td class="faan-value">18.7%</td><td class="faan-value">5.27</td><td class="faan-value">508</td><td class="faan-value">29.5%</td></tr>
+                <tr><td class="faan-name">15 a 17</td><td class="faan-value">26.6%</td><td class="faan-value">5.71</td><td class="faan-value">714</td><td class="faan-value">28.3%</td></tr>
+                <tr><td class="faan-name">18 a 20</td><td class="faan-value">27.4%</td><td class="faan-value">6.10</td><td class="faan-value">957</td><td class="faan-value">28.8%</td></tr>
+                <tr><td class="faan-name">21 o más</td><td class="faan-value">12.7%</td><td class="faan-value">6.43</td><td class="faan-value">930</td><td class="faan-value">22.6%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAYOUT -->
+    <section id="payout" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">De faan a puntos</h2>
+        </div>
+        <p class="points-lead">Cómo convertir faan en puntos según los dos métodos más comunes.</p>
+        <div class="payout-table">
+          <div class="faan-table-wrap">
+            <table class="faan-table payout-faan-table">
+              <colgroup>
+                <col class="payout-col">
+                <col class="payout-col">
+                <col class="payout-col">
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>Faan</th>
+                  <th>Half spicy</th>
+                  <th>Full spicy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="faan-value payout-faan-num">3</td><td class="faan-value">8</td><td class="faan-value">8</td></tr>
+                <tr><td class="faan-value payout-faan-num">4</td><td class="faan-value">16</td><td class="faan-value">16</td></tr>
+                <tr><td class="faan-value payout-faan-num">5</td><td class="faan-value">24</td><td class="faan-value">32</td></tr>
+                <tr><td class="faan-value payout-faan-num">6</td><td class="faan-value">32</td><td class="faan-value">64</td></tr>
+                <tr><td class="faan-value payout-faan-num">7</td><td class="faan-value">48</td><td class="faan-value">128</td></tr>
+                <tr><td class="faan-value payout-faan-num">8</td><td class="faan-value">64</td><td class="faan-value">256</td></tr>
+                <tr><td class="faan-value payout-faan-num">9</td><td class="faan-value">96</td><td class="faan-value">512</td></tr>
+                <tr><td class="faan-value payout-faan-num">10</td><td class="faan-value">128</td><td class="faan-value">1,024</td></tr>
+                <tr><td class="faan-value payout-faan-num">11</td><td class="faan-value">192</td><td class="faan-value">2,048</td></tr>
+                <tr><td class="faan-value payout-faan-num">12</td><td class="faan-value">256</td><td class="faan-value">4,096</td></tr>
+                <tr><td class="faan-value payout-faan-num">13</td><td class="faan-value faan-limit">384</td><td class="faan-value faan-limit">8,192</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="points-note">Con <em>autorobo</em>, cada rival le paga al ganador los puntos base. En algunas variantes, con <em>autorobo</em> cada rival paga en cambio la mitad de los puntos base. Con un <em>descarte</em>, el jugador que descartó la ficha ganadora paga los puntos base. Los límites exactos de faan y el reparto de los pagos son reglas de cada casa.</p>
+      </div>
+    </section>
+    <!-- FAQ: the same questions and answers as the FAQPage in the JSON-LD above, which must match what the page shows. -->
+    <section id="faq" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">Preguntas frecuentes</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>¿Qué es un faan en el mahjong de Hong Kong?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">El faan (番) es la unidad de puntuación del mahjong de Hong Kong. Tu mano ganadora suma faan por jugadas como las de un solo palo, Todo Pungs, los dragones y las manos especiales. Luego el total de faan se convierte en los puntos o fichas que te pagan los demás jugadores.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>¿Cuántos faan necesitas para ganar en el mahjong?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">La mayoría de las mesas de Hong Kong piden un mínimo de 3 faan para declarar una victoria, aunque algunas juegan con un mínimo de 1 faan o de 0 faan (Chicken Hand). Confirma siempre el mínimo antes de empezar.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>¿Qué es una mano límite en el mahjong de Hong Kong?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">Una mano límite cobra el pago máximo, normalmente 13 faan. Algunos ejemplos son Thirteen Orphans, Cuatro Vientos Mayores, Nine Gates y Cuatro Kongs.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>¿Cómo se calculan los puntos del mahjong a partir de los faan?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">Los faan se convierten en puntos con una tabla que va duplicando. A partir del mínimo de 3 faan, cada faan extra duplica más o menos el pago base hasta llegar al límite de la mesa.</div>
+          </details>
+        </div>
+        <!-- The same banner as the end of the rules page. The class points-cta stays: js/points-guide.js reports this button's views and clicks (points_cta_view, points_cta_click). -->
+        <aside class="guide-cta points-cta" aria-label="Jugar mahjong">
+          <p class="guide-cta-title">Juega mahjong en línea</p>
+          <p>Diseñado para jugarse en cualquier dispositivo.</p>
+          <a href="/es/jugar-mahjong-online/" class="btn btn-primary">Juega gratis</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="footer-logo" width="40" height="42" loading="lazy" decoding="async" draggable="false">
+        </picture>
+        <span>Lucky Cat Mahjong</span>
+      </div>
+      <p class="footer-links footer-guides"><a href="/es/jugar-mahjong-online/" class="footer-link" data-evt="play_link_footer" data-loc="footer" data-label="Play Mahjong">Jugar mahjong</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/como-jugar-mahjong/" class="footer-link" data-evt="rules_link_footer" data-loc="footer" data-label="Mahjong Rules">Reglas</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/puntos-mahjong-hong-kong/" class="footer-link" data-evt="points_link_footer" data-loc="footer" data-label="Points Guide">Guía de puntos</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/test-de-personalidad-mahjong/" class="footer-link" data-evt="quiz_link_footer" data-loc="footer" data-label="Personality Quiz">Test de personalidad</a></p>
+      <p class="footer-links footer-languages"><a href="/hong-kong-mahjong-scoring/" class="footer-link" lang="en-US" hreflang="en" data-evt="language_link_footer" data-loc="footer">English</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hk/hong-kong-mahjong/" class="footer-link" lang="zh-HK" hreflang="zh-HK" data-evt="language_link_footer" data-loc="footer">中文(香港)</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hans/hong-kong-mahjong/" class="footer-link" lang="zh-Hans" hreflang="zh-Hans" data-evt="language_link_footer" data-loc="footer">简体中文</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ja/hong-kong-mahjong/" class="footer-link" lang="ja" hreflang="ja" data-evt="language_link_footer" data-loc="footer">日本語</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/hong-kong-mahjong/" class="footer-link" lang="ko" hreflang="ko" data-evt="language_link_footer" data-loc="footer">한국어</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/vi/cach-tinh-diem-mat-chuoc-hong-kong/" class="footer-link" lang="vi" hreflang="vi" data-evt="language_link_footer" data-loc="footer">Tiếng Việt</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/id/poin-mahjong-hongkong/" class="footer-link" lang="id" hreflang="id" data-evt="language_link_footer" data-loc="footer">Bahasa Indonesia</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ms/mata-mahjong-hong-kong/" class="footer-link" lang="ms" hreflang="ms" data-evt="language_link_footer" data-loc="footer">Bahasa Melayu</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/hong-kong-mahjong/" class="footer-link" lang="km" hreflang="km" data-evt="language_link_footer" data-loc="footer">ខ្មែរ</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ar/hong-kong-mahjong/" class="footer-link" lang="ar" hreflang="ar" data-evt="language_link_footer" data-loc="footer">العربية</a></p>
+      <p class="footer-links"><a href="/terms-and-conditions/" class="footer-link" data-evt="terms_link_footer" data-loc="footer">Terms and Conditions</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/privacy-policy/" class="footer-link" data-evt="privacy_link_footer" data-loc="footer">Privacy Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/refund-policy/" class="footer-link" data-evt="refund_link_footer" data-loc="footer">Refund Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><button type="button" data-evt="cookie_settings_footer" data-loc="footer" class="footer-link js-cookie-settings">Cookie Settings</button></p>
+      <p class="footer-copy">&copy; <span id="year"></span> Lucky Cat Mahjong</p>
+    </div>
+  </footer>
+
+</body>
+</html>

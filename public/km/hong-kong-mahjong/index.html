@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ពិន្ទុម៉ាចុងហុងកុង៖ ហ្វានជាអ្វី? ម៉ាស៊ីនគិតឥតគិតថ្លៃ</title>
+  <meta name="description" content="ហ្វានជាអ្វី? ហ្វានគឺជាពិន្ទុរបស់ដៃឈ្នះក្នុងម៉ាចុងហុងកុង ហើយត្រូវការ 3 ហ្វានដើម្បីឈ្នះ។ រាប់ដៃណាមួយដោយម៉ាស៊ីនគិតហ្វានឥតគិតថ្លៃ។">
+  <meta name="keywords" content="ម៉ាចុង, ម៉ាចុងហុងកុង, ពិន្ទុម៉ាចុង, របៀបរាប់ពិន្ទុម៉ាចុង, ហ្វាន, ការរាប់ហ្វាន, ម៉ាស៊ីនគិតហ្វាន, តារាងហ្វាន, ដៃម៉ាចុង, ច្បាប់ម៉ាចុង, រៀនម៉ាចុង, mahjong, hong kong mahjong, mahjong scoring, mahjong points, mahjong faan, faan calculator, mahjong cambodia, 香港麻雀計番">
+  <meta name="author" content="Lucky Cat Mahjong">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#C41E3A">
+
+  <link rel="canonical" href="https://luckycatmahjong.com/km/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/">
+  <link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ko" href="https://luckycatmahjong.com/ko/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/">
+  <link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/">
+  <link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="km" href="https://luckycatmahjong.com/km/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ar" href="https://luckycatmahjong.com/ar/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="es" href="https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Lucky Cat Mahjong">
+  <meta property="og:title" content="ពិន្ទុម៉ាចុងហុងកុង៖ ហ្វានជាអ្វី? ម៉ាស៊ីនគិតឥតគិតថ្លៃ | Lucky Cat Mahjong">
+  <meta property="og:description" content="ហ្វានជាអ្វី? ហ្វានគឺជាពិន្ទុរបស់ដៃឈ្នះក្នុងម៉ាចុងហុងកុង ហើយត្រូវការ 3 ហ្វានដើម្បីឈ្នះ។ រាប់ដៃណាមួយដោយម៉ាស៊ីនគិតហ្វានឥតគិតថ្លៃ។">
+  <meta property="og:url" content="https://luckycatmahjong.com/km/hong-kong-mahjong/">
+  <meta property="og:locale" content="km_KH">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_HK">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="ar_AE">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta property="og:image:alt" content="និមិត្តសញ្ញា Lucky Cat Mahjong">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ពិន្ទុម៉ាចុងហុងកុង៖ ហ្វានជាអ្វី? ម៉ាស៊ីនគិតឥតគិតថ្លៃ | Lucky Cat Mahjong">
+  <meta name="twitter:description" content="ហ្វានជាអ្វី? ហ្វានគឺជាពិន្ទុរបស់ដៃឈ្នះក្នុងម៉ាចុងហុងកុង ហើយត្រូវការ 3 ហ្វានដើម្បីឈ្នះ។ រាប់ដៃណាមួយដោយម៉ាស៊ីនគិតហ្វានឥតគិតថ្លៃ។">
+  <meta name="twitter:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="និមិត្តសញ្ញា Lucky Cat Mahjong">
+
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/logo.png" type="image/png" sizes="1024x1063">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.1bbdd0278e.css">
+  <link rel="stylesheet" href="/css/styles.c23359e0ab.css">
+  <link rel="stylesheet" href="/css/points.2de56a65ec.css">
+
+  <script>
+    // Google Analytics runs on the live site only. On localhost and private network
+    // addresses (192.168.x.x, 10.x.x.x, 172.16-31.x.x, .local) gtag does nothing, so
+    // testing never adds events. There, each call is kept in window.lcmLocalEvents
+    // instead, so a test can read what would have been sent.
+    window.dataLayer = window.dataLayer || [];
+    var localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/i.test(location.hostname);
+    function gtag(){ if (!localHost) dataLayer.push(arguments); else (window.lcmLocalEvents = window.lcmLocalEvents || []).push([].slice.call(arguments)); }
+    // js/analytics-id.js loads with defer, so it doesn't hold up the first paint. It runs
+    // before the page's other deferred scripts (they run in order) and its onload runs
+    // this, so the IDs and the cookie choice still come before the page view and every
+    // event. Google's own script (about 180 KB) is fetched once the page has loaded, so it
+    // doesn't compete with the logo and the stylesheet; calls made before then wait in
+    // dataLayer and are sent when it arrives.
+    window.lcmStartAnalytics = function lcmStartAnalytics() {
+      if (window.lcmAnalyticsStarted) return;
+      window.lcmAnalyticsStarted = true;
+      // The visitor and session IDs and the cookie choice (js/analytics-id.js), before the page view.
+      if (window.lcmAnalytics) window.lcmAnalytics.start(gtag);
+      if (!localHost) {
+        gtag("js", new Date());
+        gtag("config", "G-B514HH987M");
+        var loadGtag = function () {
+          var gaScript = document.createElement("script");
+          gaScript.async = true;
+          gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-B514HH987M";
+          document.head.appendChild(gaScript);
+        };
+        if (document.readyState === "complete") loadGtag();
+        else window.addEventListener("load", loadGtag);
+      }
+    }
+  </script>
+  <script src="/js/bundle-8dcf6bcd72.js" defer onerror="lcmStartAnalytics()"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://luckycatmahjong.com/km/hong-kong-mahjong/#article",
+        "headline": "មគ្គុទ្ទេសក៍ពិន្ទុម៉ាចុង៖ របៀបរាប់ពិន្ទុម៉ាចុងហុងកុង",
+        "description": "មគ្គុទ្ទេសក៍ពិន្ទុម៉ាចុងហុងកុងឥតគិតថ្លៃ៖ បញ្ចូលដៃរបស់អ្នក ដើម្បីរាប់ហ្វាន និងលំនាំឈ្នះ ព្រមទាំងមគ្គុទ្ទេសក៍ងាយៗអំពីគ្រាប់ ដៃពិសេស និងច្បាប់បង់ប្រាក់។",
+        "image": "https://luckycatmahjong.com/assets/logo.png",
+        "inLanguage": "km",
+        "about": [
+          "ពិន្ទុម៉ាចុង",
+          "ការរាប់ពិន្ទុម៉ាចុងហុងកុង"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Lucky Cat Mahjong",
+          "url": "https://luckycatmahjong.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Lucky Cat Mahjong",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://luckycatmahjong.com/assets/logo.png"
+          }
+        },
+        "mainEntityOfPage": "https://luckycatmahjong.com/km/hong-kong-mahjong/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "ទំព័រដើម",
+            "item": "https://luckycatmahjong.com/km/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "មគ្គុទ្ទេសក៍ពិន្ទុម៉ាចុង",
+            "item": "https://luckycatmahjong.com/km/hong-kong-mahjong/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "តើហ្វានក្នុងម៉ាចុងហុងកុងជាអ្វី?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ហ្វាន (番) គឺជាឯកតារាប់ពិន្ទុក្នុងម៉ាចុងហុងកុង។ ដៃឈ្នះរបស់អ្នកទទួលបានហ្វានពីលំនាំដូចជា ប្រភេទតែមួយ ពុងទាំងអស់ នាគ និងដៃពិសេស។ បន្ទាប់មក ហ្វានសរុបត្រូវបានប្តូរទៅជាពិន្ទុ ឬបន្ទះដែលអ្នកលេងផ្សេងទៀតបង់។"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "តើត្រូវការប៉ុន្មានហ្វានដើម្បីឈ្នះម៉ាចុង?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "តុហុងកុងភាគច្រើនតម្រូវឱ្យមានយ៉ាងតិច 3 ហ្វាន ទើបប្រកាសឈ្នះបាន ប៉ុន្តែតុខ្លះលេងអប្បបរមា 1 ហ្វាន ឬ 0 ហ្វាន (Chicken Hand)។ ត្រូវសួរពីអប្បបរមាជានិច្ច មុនពេលចាប់ផ្តើម។"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "តើដៃអតិបរមាក្នុងម៉ាចុងហុងកុងជាអ្វី?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ដៃអតិបរមាទទួលបានការបង់ប្រាក់ខ្ពស់បំផុត ជាទូទៅ 13 ហ្វាន។ ឧទាហរណ៍មាន Thirteen Orphans ខ្យល់បួនធំ Nine Gates និងកុងបួន។"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "តើពិន្ទុម៉ាចុងគិតពីហ្វានយ៉ាងដូចម្តេច?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ហ្វានត្រូវបានប្តូរទៅជាពិន្ទុដោយប្រើតារាងគុណពីរ។ ចាប់ពីអប្បបរមា 3 ហ្វាន ហ្វាននីមួយៗដែលបន្ថែមធ្វើឱ្យការបង់ប្រាក់គោលកើនប្រហែលទ្វេដង រហូតដល់អតិបរមារបស់តុ។"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>window.LCM_WORDS = {"Add {tile}":"បន្ថែម {tile}","{n} faan":"{n} ហ្វាន","{tile} — drag to reorder, tap to remove":"{tile} — អូសដើម្បីប្តូរលំដាប់ ចុចដើម្បីដកចេញ","1 tile":"1 គ្រាប់","{n} tiles":"{n} គ្រាប់","{count} (incomplete hand)":"{count} (ដៃមិនទាន់ពេញលេញ)","+ {n} bonus tiles":"+ គ្រាប់បន្ថែម {n}","Press {keys} to paste your hand seed.":"ចុច {keys} ដើម្បីបិទភ្ជាប់លេខកូដដៃរបស់អ្នក។","That isn't a hand seed or a playback file.":"នោះមិនមែនជាលេខកូដដៃ ឬឯកសារមើលឡើងវិញទេ។","Click random, show examples, or add tiles to make a hand and see its score":"ចុចចៃដន្យ បង្ហាញឧទាហរណ៍ ឬបន្ថែមគ្រាប់ ដើម្បីបង្កើតដៃមួយ ហើយមើលពិន្ទុរបស់វា","{n} faan (limit hand)":"{n} ហ្វាន (ដៃអតិបរមា)","Below the {n}-faan minimum to win":"តិចជាងអប្បបរមា {n} ហ្វាន ដើម្បីឈ្នះ","{points} points":"{points} ពិន្ទុ","Payout table":"តារាងបង់ប្រាក់","Full spicy":"Full spicy","Half spicy":"Half spicy","Total":"សរុប","Share hand":"ចែករំលែកដៃ","Copied Link":"បានចម្លងតំណ","Copy failed":"ចម្លងមិនបាន","Hide examples":"លាក់ឧទាហរណ៍","Show examples":"បង្ហាញឧទាហរណ៍","One Character":"តួអក្សរ 1","Two Character":"តួអក្សរ 2","Three Character":"តួអក្សរ 3","Four Character":"តួអក្សរ 4","Five Character":"តួអក្សរ 5","Six Character":"តួអក្សរ 6","Seven Character":"តួអក្សរ 7","Eight Character":"តួអក្សរ 8","Nine Character":"តួអក្សរ 9","One Circle":"រង្វង់ 1","Two Circle":"រង្វង់ 2","Three Circle":"រង្វង់ 3","Four Circle":"រង្វង់ 4","Five Circle":"រង្វង់ 5","Six Circle":"រង្វង់ 6","Seven Circle":"រង្វង់ 7","Eight Circle":"រង្វង់ 8","Nine Circle":"រង្វង់ 9","One Bamboo":"ឫស្សី 1","Two Bamboo":"ឫស្សី 2","Three Bamboo":"ឫស្សី 3","Four Bamboo":"ឫស្សី 4","Five Bamboo":"ឫស្សី 5","Six Bamboo":"ឫស្សី 6","Seven Bamboo":"ឫស្សី 7","Eight Bamboo":"ឫស្សី 8","Nine Bamboo":"ឫស្សី 9","East Wind":"ខ្យល់ខាងកើត","South Wind":"ខ្យល់ខាងត្បូង","West Wind":"ខ្យល់ខាងលិច","North Wind":"ខ្យល់ខាងជើង","Red Dragon":"នាគក្រហម","Green Dragon":"នាគបៃតង","White Dragon":"នាគស","Plum":"ផ្កាព្រូន","Orchid":"ផ្កាអ័រគីដេ","Chrysanthe-mum":"ផ្កាគ្រីសាន់ធីម","Bamboo":"ផ្កាឫស្សី","Spring":"និទាឃរដូវ","Summer":"រដូវក្តៅ","Autumn":"សរទរដូវ","Winter":"រដូវរងា","All Terminals":"ចុងទាំងអស់","Mixed Orphans":"Mixed Orphans","Seat and Round Wind":"ខ្យល់កៅអី និងខ្យល់ជុំ","Seat Wind":"ខ្យល់កៅអី","Round Wind":"ខ្យល់ជុំ","Seven Pairs":"ប្រាំពីរគូ","All Honors":"កិត្តិយសទាំងអស់","Full Flush":"Full Flush","Half Flush":"Half Flush","Concealed Triplets":"ពុងបិទទាំងអស់","All Triplets":"ពុងទាំងអស់","Four Quads":"កុងបួន","All Sequences":"ឆៅទាំងអស់","Big Three Dragons":"នាគបីធំ","Small Three Dragons":"នាគបីតូច","Dragon Triplet":"ពុងនាគ","Dragon Quad":"កុងនាគ","Big Four Winds":"ខ្យល់បួនធំ","Small Four Winds":"ខ្យល់បួនតូច","Eight Immortals Crossing the Sea":"Eight Immortals Crossing the Sea","Seven Robbing One":"Seven Robbing One","No Flowers":"គ្មានផ្កា","Four Flowers":"ផ្កាបួន","Seat Flower":"ផ្កាកៅអី","Four Seasons":"រដូវបួន","Seat Season":"រដូវកៅអី","Heavenly Hand":"Heavenly Hand","Earthly Hand":"Earthly Hand","Self-Draw":"ចាប់ខ្លួនឯង","Concealed":"ដៃបិទ","Win on Last Tile":"ឈ្នះលើគ្រាប់ចុងក្រោយ","Robbing the Kong":"ឆក់កុង","Win by Double Kong":"ឈ្នះដោយកុងទ្វេ","Win by Kong":"ឈ្នះដោយកុង","Thirteen Orphans":"Thirteen Orphans","Nine Gates":"Nine Gates","Chicken Hand":"Chicken Hand","Characters":"តួអក្សរ","Circles":"រង្វង់","Bamboos":"ឫស្សី","Honors":"គ្រាប់កិត្តិយស","Flowers & Seasons":"ផ្កា និងរដូវ"};</script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="/km/" class="header-brand" aria-label="ទំព័រដើម Lucky Cat Mahjong">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="header-logo" width="36" height="37" decoding="async" draggable="false">
+        </picture>
+        <span class="header-brand-name">Lucky Cat Mahjong</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="បើក ឬបិទម៉ឺនុយ" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/km/community/" class="nav-link" data-label="Community"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 13.7c2.6 0 4.5 1.8 4.5 4.3"/></svg>សហគមន៍</a></li>
+        <li><a href="/km/how-to-play-mahjong/" class="nav-link" data-label="Rules"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-14c-4 0-6.5.5-8 2z"/><path d="M12 6.5v14"/></svg>ច្បាប់</a></li>
+        <li><a href="/km/hong-kong-mahjong/" class="nav-link" data-label="Points Guide"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7"/><path d="M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg>មគ្គុទ្ទេសក៍ពិន្ទុ</a></li>
+        <li><a href="/km/mahjong-personality-quiz/" class="nav-link" data-label="Personality Quiz"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M19 15v4M17 17h4"/></svg>តេស្តបុគ្គលិកលក្ខណៈ</a></li>
+        <li><a href="/km/play-mahjong/" class="nav-link" data-label="Play Mahjong"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.6" cy="8.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="8.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="8.6" cy="15.4" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15.4" r="1.3" fill="currentColor" stroke="none"/></svg>លេងម៉ាចុង</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- CALCULATOR -->
+    <section id="calculator" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h1 class="section-heading">មគ្គុទ្ទេសក៍ពិន្ទុម៉ាចុង</h1>
+        </div>
+        <div class="calc">
+          <div class="calc-left">
+            <div class="calc-card calc-bonuses">
+              <div class="calc-card-head">
+                <h3>ពិន្ទុតាមស្ថានភាព</h3>
+                <button type="button" id="calc-reset-options" class="calc-reset" data-evt="points_reset_options_click" data-loc="options">កំណត់ឡើងវិញ</button>
+              </div>
+              <form id="calc-options" class="calc-options">
+                <table class="calc-options-table">
+                  <tbody>
+                    <tr>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-selfdraw" data-evt="points_self_draw_click" data-loc="options"><span>ចាប់ខ្លួនឯង</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-concealed" data-evt="points_concealed_click" data-loc="options"><span>ដៃបិទ</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-lasttile" data-evt="points_last_tile_click" data-loc="options"><span>ឈ្នះលើគ្រាប់ចុងក្រោយ</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-robkong" data-evt="points_rob_kong_click" data-loc="options"><span>ឆក់កុង</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-kongwin" data-evt="points_kong_win_click" data-loc="options"><span>ឈ្នះដោយកុង</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-double-kong" data-evt="points_double_kong_click" data-loc="options"><span>ឈ្នះដោយកុងទ្វេ</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-include-flowers" data-evt="points_no_flowers_click" data-loc="options"><span>រាប់ផ្កាផង</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-unlimited" data-evt="points_unlimited_click" data-loc="options"><span>ហ្វានគ្មានដែនកំណត់</span></label></td>
+                    </tr>
+                    <tr class="calc-options-winds">
+                      <td>
+                        <label class="opt-select opt-select--inline">ខ្យល់កៅអី
+                          <select id="opt-seat" data-evt="points_seat_wind_select" data-loc="options">
+                            <option value="1" selected>ខាងកើត</option>
+                            <option value="2">ខាងត្បូង</option>
+                            <option value="3">ខាងលិច</option>
+                            <option value="4">ខាងជើង</option>
+                          </select>
+                        </label>
+                      </td>
+                      <td>
+                        <label class="opt-select opt-select--inline">ខ្យល់ជុំ
+                          <select id="opt-round" data-evt="points_round_wind_select" data-loc="options">
+                            <option value="1" selected>ខាងកើត</option>
+                            <option value="2">ខាងត្បូង</option>
+                            <option value="3">ខាងលិច</option>
+                            <option value="4">ខាងជើង</option>
+                          </select>
+                        </label>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </form>
+            </div>
+
+            <div class="calc-card">
+              <div class="calc-card-head">
+                <h3>ដៃ</h3>
+                <div class="calc-card-actions">
+                  <button type="button" id="calc-random" class="calc-reset" data-evt="points_random_click" data-loc="hand">ចៃដន្យ</button>
+                  <button type="button" id="calc-reset" class="calc-reset" data-evt="points_reset_click" data-loc="hand">កំណត់ឡើងវិញ</button>
+                  <button type="button" id="calc-share" class="calc-reset" data-evt="points_share_click" data-loc="hand">ចែករំលែកដៃ</button>
+                </div>
+              </div>
+              <div id="calc-hand" class="calc-hand"></div>
+              <div id="calc-result" class="calc-result"></div>
+            </div>
+          </div>
+
+          <div class="calc-right">
+            <div class="calc-card">
+              <div class="calc-card-head">
+                <h3>បន្ថែមគ្រាប់ទៅដៃ</h3>
+                <button type="button" id="calc-toggle-examples" class="calc-reset" data-evt="points_examples_toggle_click" data-loc="examples" aria-expanded="true" aria-controls="calc-examples">លាក់ឧទាហរណ៍</button>
+              </div>
+              <div id="calc-examples" class="calc-controls">
+                <button type="button" data-example="chicken" data-evt="points_example_click" data-evt-value="chicken" data-loc="examples">Chicken</button>
+                <button type="button" data-example="sequence" data-evt="points_example_click" data-evt-value="sequence" data-loc="examples">ឆៅ</button>
+                <button type="button" data-example="halfflush" data-evt="points_example_click" data-evt-value="halfflush" data-loc="examples">Half Flush</button>
+                <button type="button" data-example="alltriplets" data-evt="points_example_click" data-evt-value="alltriplets" data-loc="examples">ពុងទាំងអស់</button>
+                <button type="button" data-example="sevenpairs" data-evt="points_example_click" data-evt-value="sevenpairs" data-loc="examples">ប្រាំពីរគូ</button>
+                <button type="button" data-example="fullflush" data-evt="points_example_click" data-evt-value="fullflush" data-loc="examples">Full Flush</button>
+                <button type="button" data-example="threedragons" data-evt="points_example_click" data-evt-value="threedragons" data-loc="examples">នាគបី</button>
+                <button type="button" data-example="allhonors" data-evt="points_example_click" data-evt-value="allhonors" data-loc="examples">កិត្តិយសទាំងអស់</button>
+                <button type="button" data-example="allterminals" data-evt="points_example_click" data-evt-value="allterminals" data-loc="examples">ចុងទាំងអស់</button>
+                <button type="button" data-example="thirteen" data-evt="points_example_click" data-evt-value="thirteen" data-loc="examples">13 Orphans</button>
+                <button type="button" data-example="fourwinds" data-evt="points_example_click" data-evt-value="fourwinds" data-loc="examples">ខ្យល់បួន</button>
+                <button type="button" data-example="ninegates" data-evt="points_example_click" data-evt-value="ninegates" data-loc="examples">Nine Gates</button>
+              </div>
+              <div id="calc-palette"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="calc-disclaimer">ម៉ាស៊ីនគិតនេះប្រើច្បាប់រាប់ហ្វានហុងកុងទូទៅ ដែលមានអតិបរមា 13 ហ្វាន។ ច្បាប់នៅតុរបស់អ្នកអាចខុសពីនេះ។ ប្រើវាជាជំនួយក្នុងការរៀន មិនមែនជាអាជ្ញាកណ្តាលទេ។</p>
+      </div>
+    </section>
+
+    <!-- PLAY BANNER: under the calculator -->
+    <section class="points-hero-section" aria-labelledby="points-hero-title">
+      <div class="container">
+        <div class="points-hero">
+          <img src="/assets/logo.webp" alt="" width="140" height="145" class="points-hero-cat" draggable="false">
+          <h2 id="points-hero-title" class="points-hero-title">រៀនរាប់ពិន្ទុតាមរយៈការលេង</h2>
+          <p class="points-hero-text">អង្គុយលេងជាមួយអ្នកលេងកុំព្យូទ័របីនាក់។ គ្រូបង្វឹកពន្យល់រាល់ការបោះចោល ហើយរាល់ការឈ្នះបង្ហាញពីរបៀបរាប់ហ្វាន។</p>
+          <a href="/km/play-mahjong/" class="btn points-hero-btn" data-evt="play_link_points" data-loc="calculator_banner">លេងម៉ាចុងឥតគិតថ្លៃ</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BASICS -->
+    <section id="basics" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">របៀបរាប់ពិន្ទុ</h2>
+        </div>
+        <p class="points-lead">
+          ក្នុងម៉ាចុងហុងកុង ដៃដែលឈ្នះជាធម្មតាមានបួនឈុត (ហៅថា <strong>ឈុត</strong>) បូកមួយគូ (ហៅថា <strong>ភ្នែក</strong>) សរុប 14 គ្រាប់។ ឈុតមួយគឺ <em>ឆៅ</em> ដែលជាបីគ្រាប់តគ្នាក្នុងប្រភេទតែមួយ (ឧ. រង្វង់ 4-5-6) ឬ <em>ពុង</em> ដែលជាបីគ្រាប់ដូចគ្នា ឬ <em>កុង</em> ដែលជាបួនគ្រាប់ដូចគ្នា។ គូគឺពីរគ្រាប់ដូចគ្នាជានិច្ច។ ម៉ាចុងហុងកុងមួយឈុតមានបីប្រភេទលេខ (តួអក្សរ រង្វង់ ឫស្សី) គ្រាប់កិត្តិយស (ខ្យល់ និងនាគ) និងគ្រាប់បន្ថែម ផ្កា និងរដូវ។ គ្រាប់នីមួយៗមានបួន ហើយផ្កា និងរដូវបន្ថែមទាំង 8 មានមួយៗ សរុប 144 គ្រាប់។ ពេលអ្នកមានដៃឈ្នះ អ្នករាប់ <strong>ហ្វាន (番)</strong> ដែលបានពីលំនាំ ដូចជាដៃប្រភេទតែមួយ ដៃពុងទាំងអស់ ឬពុងនាគ។ តុភាគច្រើនតម្រូវយ៉ាងតិច <strong>3 ហ្វាន</strong> ដើម្បីឈ្នះ។ ខ្ពស់បំផុតគឺ <strong>ដៃអតិបរមា</strong> ជាធម្មតា 13 ហ្វាន។ 
+        </p>
+        <p class="points-lead">
+          ច្បាប់ទាំងនេះយកពី <a href="https://en.wikipedia.org/wiki/Hong_Kong_mahjong_scoring_rules" data-track="points_wikipedia_click">Wikipedia</a>។ ទើបតែស្គាល់ហ្គេមនេះមែនទេ? ចាប់ផ្តើមជាមួយ <a href="/km/how-to-play-mahjong/" data-track="points_rules_page_click">ច្បាប់ម៉ាចុងហុងកុង</a>។ ទាញយក <a href="/assets/lucky-cat-mahjong-rules.pdf" data-track="points_pdf_click">សន្លឹកច្បាប់ PDF សម្រាប់បោះពុម្ព</a> របស់យើង។
+        </p>
+      </div>
+    </section>
+
+    <!-- SCORING -->
+    <section id="scoring" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">គ្រប់វិធីរកពិន្ទុ</h2>
+        </div>
+        <p class="points-lead">ហ្វានក្នុងក្រុមពណ៌តែមួយមិនបូកបញ្ចូលគ្នាទេ។ រាប់តែតម្លៃខ្ពស់បំផុតក្នុងក្រុមនោះ។</p>
+
+        <div class="faan-block">
+          <h3>តាមស្ថានភាព</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>បន្ថែម</th><th>ហ្វាន</th><th>អត្ថន័យ</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">ចាប់ខ្លួនឯង<span class="faan-cn"> (自摸)</span></span></td><td class="faan-value">1</td><td class="faan-desc">អ្នកចាប់គ្រាប់ឈ្នះរបស់អ្នកពីជញ្ជាំងដោយខ្លួនឯង។</td></tr>
+                <tr><td><span class="faan-name">ដៃបិទ<span class="faan-cn"> (門前清)</span></span></td><td class="faan-value">1</td><td class="faan-desc">អ្នកមិនដែលយកគ្រាប់របស់អ្នកលេងផ្សេងទេ លើកលែងតែដើម្បីឈ្នះ។</td></tr>
+                <tr><td><span class="faan-name">ឈ្នះលើគ្រាប់ចុងក្រោយ<span class="faan-cn"> (海底撈月)</span></span></td><td class="faan-value">1</td><td class="faan-desc">ឈ្នះលើគ្រាប់ចុងក្រោយបង្អស់ដែលចាប់ ឬបោះចោល។</td></tr>
+                <tr><td><span class="faan-name">ឆក់កុង<span class="faan-cn"> (搶槓)</span></span></td><td class="faan-value">1</td><td class="faan-desc">ឈ្នះដោយឆក់គ្រាប់ដែលអ្នកលេងម្នាក់ទៀតប្រើបន្ថែមលើកុងបើកមុខ។</td></tr>
+                <tr class="family-kong"><td><span class="faan-name">ឈ្នះដោយកុង<span class="faan-cn"> (槓上開花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">ឈ្នះលើគ្រាប់ជំនួសដែលចាប់បន្ទាប់ពីកុង។</td></tr>
+                <tr class="family-kong"><td><span class="faan-name">ឈ្នះដោយកុងទ្វេ<span class="faan-cn"> (槓上槓)</span></span></td><td class="faan-value">8</td><td class="faan-desc">ឈ្នះលើគ្រាប់ជំនួសដែលចាប់បន្ទាប់ពីកុងមួយ ដែលកុងនោះខ្លួនឯងក៏បានមកពីគ្រាប់ជំនួសនៃកុងមួយទៀត។</td></tr>
+                <tr class="family-opening"><td><span class="faan-name">Heavenly Hand<span class="faan-cn"> (天糊)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">អ្នកចែកឈ្នះដោយដៃពេញលេញពីការចែកដំបូង។</td></tr>
+                <tr class="family-opening"><td><span class="faan-name">Earthly Hand<span class="faan-cn"> (地糊)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">អ្នកលេងដែលមិនមែនជាអ្នកចែក ឈ្នះលើគ្រាប់បោះចោលដំបូងរបស់អ្នកចែក។</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>លំនាំដៃ</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>លំនាំ</th><th>ហ្វាន</th><th>អត្ថន័យ</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Chicken Hand<span class="faan-cn"> (雞糊)</span></span></td><td class="faan-value">0</td><td class="faan-desc">បួនឈុត និងមួយគូ ក្នុងប្រភេទចម្រុះ ដោយប្រើឆៅ ពុង ឬទាំងពីរ។</td></tr>
+                <tr><td><span class="faan-name">ឆៅទាំងអស់<span class="faan-cn"> (平糊)</span></span></td><td class="faan-value">1</td><td class="faan-desc">ឆៅបួនឈុត បូកមួយគូ។</td></tr>
+                <tr><td><span class="faan-name">ប្រាំពីរគូ<span class="faan-cn"> (七對子)</span></span></td><td class="faan-value">4</td><td class="faan-desc">ប្រាំពីរគូខុសៗគ្នា សរុប 14 គ្រាប់។ ជាដៃត្រឹមត្រូវតែនៅតុខ្លះប៉ុណ្ណោះ។</td></tr>
+                <tr><td><span class="faan-name">កិត្តិយសទាំងអស់<span class="faan-cn"> (字一色)</span></span></td><td class="faan-value">10</td><td class="faan-desc">តែខ្យល់ និងនាគប៉ុណ្ណោះ។</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">ពុងទាំងអស់<span class="faan-cn"> (對對糊)</span></span></td><td class="faan-value">3</td><td class="faan-desc">ឈុតទាំងបួនជាពុង ឬកុង បូកមួយគូ។</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">ពុងបិទទាំងអស់<span class="faan-cn"> (門清對對糊)</span></span></td><td class="faan-value">10</td><td class="faan-desc">ឈុតទាំងបួនជាពុង ឬកុងដែលអ្នកចាប់ដោយខ្លួនឯង។ គ្រាប់បោះចោលអាចឱ្យឈ្នះដៃនេះបាន លុះត្រាតែវាបំពេញគូ។ បើវាបំពេញឈុតមួយ ដៃនោះក្លាយជាពុងទាំងអស់។</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">កុងបួន<span class="faan-cn"> (十八羅漢)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">កុងបួន បូកមួយគូ (18 គ្រាប់)។</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">Half Flush<span class="faan-cn"> (混一色)</span></span></td><td class="faan-value">3</td><td class="faan-desc">ប្រភេទតែមួយ លាយជាមួយគ្រាប់កិត្តិយស (ខ្យល់ ឬនាគ)។</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">Full Flush<span class="faan-cn"> (清一色)</span></span></td><td class="faan-value">7</td><td class="faan-desc">ប្រភេទតែមួយ គ្មានគ្រាប់កិត្តិយស។</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">Nine Gates<span class="faan-cn"> (九蓮寶燈)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">ដៃប្រភេទតែមួយ តាមលំនាំ 1-1-1-2-3-4-5-6-7-8-9-9-9 បូកមួយគ្រាប់បន្ថែម។ ត្រូវតែបិទ។</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">Mixed Orphans<span class="faan-cn"> (混老頭)</span></span></td><td class="faan-value">1</td><td class="faan-desc">គ្រប់គ្រាប់ជាលេខ 1, 9 ឬគ្រាប់កិត្តិយស។ គ្មានគ្រាប់លេខ 2–8 ទេ។</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">ចុងទាំងអស់<span class="faan-cn"> (清老頭)</span></span></td><td class="faan-value">10</td><td class="faan-desc">គ្រប់គ្រាប់ជាលេខ 1 ឬ 9។ គ្មានគ្រាប់លេខ 2–8 និងគ្មានគ្រាប់កិត្តិយសទេ។</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">Thirteen Orphans<span class="faan-cn"> (十三么)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">គ្រាប់លេខ 1, 9 និងគ្រាប់កិត្តិយសនីមួយៗមួយគ្រាប់ បូកមួយគ្រាប់ទៀតដែលដូចនឹងគ្រាប់ណាមួយក្នុងចំណោមនោះ។</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">ពុង / កុងនាគ<span class="faan-cn"> (箭刻)</span></span></td><td class="faan-value">1</td><td class="faan-desc">ពុង ឬកុងនៃនាគក្រហម បៃតង ឬស (+1 សម្រាប់នីមួយៗ)។</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">នាគបីតូច<span class="faan-cn"> (小三元)</span></span></td><td class="faan-value">5</td><td class="faan-desc">ពុង ឬកុងនៃនាគពីរ បូកនាគទីបីមួយគូ។</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">នាគបីធំ<span class="faan-cn"> (大三元)</span></span></td><td class="faan-value">8</td><td class="faan-desc">ពុង ឬកុងនៃនាគទាំងបី (ក្រហម បៃតង ស)។</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">ខ្យល់កៅអី / ខ្យល់ជុំ<span class="faan-cn"> (門風 / 圈風)</span></span></td><td class="faan-value">1</td><td class="faan-desc">ពុង ឬកុងនៃខ្យល់កៅអីរបស់អ្នក ឬខ្យល់ជុំ (+1 សម្រាប់នីមួយៗ)។</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">ខ្យល់បួនតូច<span class="faan-cn"> (小四喜)</span></span></td><td class="faan-value">6</td><td class="faan-desc">ពុង ឬកុងនៃខ្យល់បី បូកខ្យល់ទីបួនមួយគូ។</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">ខ្យល់បួនធំ<span class="faan-cn"> (大四喜)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">ពុង ឬកុងនៃខ្យល់ទាំងបួន។</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>ផ្កា និងរដូវ</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>គ្រាប់បន្ថែម</th><th>ហ្វាន</th><th>អត្ថន័យ</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">គ្មានផ្កា<span class="faan-cn"> (無花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">គ្មានគ្រាប់ផ្កា ឬរដូវទេ។</td></tr>
+                <tr><td><span class="faan-name">ផ្កាកៅអី<span class="faan-cn"> (正花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">មានផ្កាដែលត្រូវនឹងកៅអីរបស់អ្នក។</td></tr>
+                <tr><td><span class="faan-name">រដូវកៅអី<span class="faan-cn"> (正季)</span></span></td><td class="faan-value">1</td><td class="faan-desc">មានរដូវដែលត្រូវនឹងកៅអីរបស់អ្នក។</td></tr>
+                <tr><td><span class="faan-name">ផ្កាបួន<span class="faan-cn"> (四花齊)</span></span></td><td class="faan-value">2</td><td class="faan-desc">មានគ្រាប់ផ្កាទាំងបួន។ មិនបូកបញ្ចូលជាមួយផ្កាកៅអីទេ។</td></tr>
+                <tr><td><span class="faan-name">រដូវបួន<span class="faan-cn"> (四季齊)</span></span></td><td class="faan-value">2</td><td class="faan-desc">មានគ្រាប់រដូវទាំងបួន។ មិនបូកបញ្ចូលជាមួយរដូវកៅអីទេ។</td></tr>
+                <tr><td><span class="faan-name">Seven Robbing One<span class="faan-cn"> (七搶一)</span></span></td><td class="faan-value">5</td><td class="faan-desc">អាចប្រកាសឈ្នះភ្លាមៗជាមួយគ្រាប់បន្ថែម 7 ទោះដៃយ៉ាងណាក៏ដោយ។ អាចឆក់គ្រាប់បន្ថែមចុងក្រោយ ពេលអ្នកលេងម្នាក់ទៀតចាប់បានវា។</td></tr>
+                <tr><td><span class="faan-name">Eight Immortals Crossing the Sea<span class="faan-cn"> (八仙過海)</span></span></td><td class="faan-value faan-limit">អតិបរមា</td><td class="faan-desc">ឈ្នះភ្លាមៗជាមួយផ្កា និងរដូវទាំង 8 ទោះដៃយ៉ាងណាក៏ដោយ។</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="points-note">«អតិបរមា» គឺជាចំនួនខ្ពស់បំផុតដែលដៃមួយអាចបង់បាន។ តុហុងកុងជាច្រើនកំណត់អតិបរមាត្រឹម 10 ឬ 13 ហ្វាន។ សូមបញ្ជាក់អតិបរមាជាមួយក្រុមរបស់អ្នក។</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED TIPS -->
+    <section id="tips" class="points-section" data-view="points_tips">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">គន្លឹះកម្រិតខ្ពស់</h2>
+        </div>
+        <p class="points-lead">ទម្លាប់របស់អ្នកលេងពូកែបំផុត។</p>
+        <div class="tips-grid">
+          <article class="tip-card">
+            <h3>រៀនគ្រប់លំនាំដៃ និងហ្វានតាមស្ថានភាព</h3>
+            <p>ការឈ្នះត្រូវការ 3 ហ្វាន ហើយហ្វានតូចៗបូកបញ្ចូលគ្នា៖ ចាប់ខ្លួនឯង ដៃបិទ គ្មានផ្កា ឬផ្កាកៅអីរបស់អ្នក មាន 1 ហ្វានម្នាក់ៗ។ ស្គាល់គ្រប់លំនាំដៃ និងហ្វានបន្ថែមក្នុងតារាងខាងលើ រួមទាំងលំនាំកម្រដូចជា ឈ្នះលើគ្រាប់ចុងក្រោយ ឈ្នះដោយកុង និងឆក់កុង។</p>
+          </article>
+          <article class="tip-card">
+            <h3>រក្សាដៃបិទ</h3>
+            <p>រាល់គ្រាប់ដែលអ្នកយកពីគ្រាប់បោះចោល ធ្វើឱ្យអ្នកបាត់ 1 ហ្វានសម្រាប់ដៃបិទ ហើយបង្ហាញតុថាអ្នកកំពុងបង្កើតអ្វី។ ដៃខ្លះត្រូវតែបិទទើបរាប់បាន៖ ពុងបិទទាំងអស់ ប្រាំពីរគូ Thirteen Orphans និង Nine Gates។</p>
+          </article>
+          <article class="tip-card">
+            <h3>ផ្តោតលើប្រភេទតែមួយ</h3>
+            <p>ពេលអ្នកកាន់គ្រាប់ប្រភេទតែមួយចាប់ពីប្រាំពីរគ្រាប់ឡើងទៅ ចូរបោះចោលគ្រាប់នៃប្រភេទពីរទៀត។ Half Flush ឈ្នះដៃច្រើនជាងលំនាំផ្សេងទៀតទាំងអស់ ហើយ Full Flush បង់ច្រើនជាងពុងទាំងអស់។</p>
+          </article>
+          <article class="tip-card">
+            <h3>ប្រយ័ត្នពេលយកឆៅ</h3>
+            <p>ឆៅមួយចាក់សោប្រភេទរបស់អ្នក បង្ហាញយុទ្ធសាស្ត្រដៃរបស់អ្នក ហើយធ្វើឱ្យបាត់ 1 ហ្វានសម្រាប់ដៃបិទ។ ជាគោលការណ៍ទូទៅ យកឆៅតែពេលអ្នកមានគ្រាប់ប្រភេទនោះចាប់ពី 8 គ្រាប់ឡើងទៅ រួមទាំងគ្រាប់កិត្តិយស។</p>
+          </article>
+          <article class="tip-card">
+            <h3>រក្សាគូ និងគ្រាប់កិត្តិយសរបស់អ្នក</h3>
+            <p>គូមួយនៅតែអាចក្លាយជាពុង។ តែងតែរក្សានាគ ឬខ្យល់ជុំដែលគ្មាននរណាបង្ហាញនៅឡើយ។ បោះចោលគ្រាប់កិត្តិយស តែពេលវាចេញរួចមួយ ឬពីរគ្រាប់។ ករណីលើកលែងគឺពេលលេងឆៅបិទ។</p>
+          </article>
+          <article class="tip-card">
+            <h3>ស្គាល់គ្រាប់បោះចោលដែលមានសុវត្ថិភាព</h3>
+            <p>សុវត្ថិភាពបំផុតមុនគេ៖ គ្រាប់ដែលមាននរណាម្នាក់បានយកធ្វើពុងរួច គ្រាប់ដែលអ្នកលេងម្នាក់ទៀតបានបោះចោល គ្រាប់ក្នុងប្រភេទផ្សេងដែលមាននរណាម្នាក់បានយកពីឆៅ ឬគ្រាប់ដែលឃ្លាតបីលេខក្នុងប្រភេទមួយ (ច្បាប់ 1-4-7)។</p>
+          </article>
+          <article class="tip-card">
+            <h3>បត់បែនតាមគូប្រកួត</h3>
+            <p>ឈុតបើកមុខប្រាប់ច្រើនអំពីដៃរបស់គូប្រកួត។ កុំលេងប្រភេទដែលអ្នកលេងផ្សេងកំពុងប្រមូលតែមួយមុខ ជាពិសេសអ្នកនៅខាងឆ្វេងអ្នក។ កុំបោះគ្រាប់ឱ្យគេយកធ្វើឆៅ។ បត់បែនតាមលំនាំនៃគ្រាប់បោះចោល។</p>
+          </article>
+          <article class="tip-card">
+            <h3>ដឹងពេលណាត្រូវលេងរកដៃពិសេស</h3>
+            <p>ដៃធំៗបង់ច្រើនបំផុត៖ Thirteen Orphans រកពិន្ទុក្នុងមួយហ្គេមច្រើនជាងលំនាំផ្សេងទៀតទាំងអស់ បន្ទាប់មកពុងបិទទាំងអស់ និង Full Flush ទោះបី Thirteen Orphans និងពុងបិទទាំងអស់ឈ្នះក្នុងចំនួនដៃតិចជាងឆ្ងាយក៏ដោយ។</p>
+          </article>
+          <article class="tip-card">
+            <h3>ផ្កាប់គ្រាប់របស់អ្នកបញ្ច្រាស</h3>
+            <p>ផ្កាប់គ្រាប់របស់អ្នកបញ្ច្រាស ដើម្បីសម្គាល់គ្រាប់ដែលអ្នកត្រូវការធ្វើពុង ឬត្រូវបោះចោល។ វាធ្វើឱ្យងាយតាមដាន។</p>
+          </article>
+          <article class="tip-card">
+            <h3>រក្សាដៃឱ្យបត់បែន ដើម្បីប្តូរទិស</h3>
+            <p>កុំចាក់សោលើដៃតែមួយលឿនពេក។ រក្សាគ្រាប់របស់អ្នកឱ្យបត់បែន ដើម្បីអាចប្តូរពីលំនាំដៃមួយទៅលំនាំមួយទៀត ដូចជាពី Half Flush ទៅ Full Flush។ រក្សាដៃបិទ ហើយជៀសវាងឆៅ ពុង និងកុងដែលមិនចាំបាច់។</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section id="statistics" class="points-section" data-view="points_statistics">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">ស្ថិតិ</h2>
+        </div>
+        <p class="points-lead">យកពីហ្គេមជាង 100,000 និង 1,949,960 ដៃដែលបានលេងក្នុង<a href="/km/play-mahjong/" data-track="points_statistics_game_click">ហ្គេមអនឡាញ</a>របស់យើង។</p>
+        <div class="faan-block">
+          <h3>លំនាំដៃដែលឈ្នះញឹកញាប់បំផុត</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-patterns">
+              <thead><tr><th>លំនាំ</th><th>ហ្វាន</th><th>ដៃដែលឈ្នះ</th><th>ការឈ្នះក្នុងមួយដៃ</th><th>ហ្គេមដែលបានពិន្ទុ</th><th>ពិន្ទុរំពឹងទុក</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">Half Flush<span class="faan-cn"> (混一色)</span></span></td><td class="faan-value">3</td><td class="faan-value">461,142</td><td class="faan-value">23.65%</td><td class="faan-value">58.0%</td><td class="faan-value">327.8</td></tr>
+                <tr><td><span class="faan-name">Full Flush<span class="faan-cn"> (清一色)</span></span></td><td class="faan-value">7</td><td class="faan-value">269,568</td><td class="faan-value">13.82%</td><td class="faan-value">44.5%</td><td class="faan-value">533.4</td></tr>
+                <tr><td><span class="faan-name">ពុងទាំងអស់<span class="faan-cn"> (對對糊)</span></span></td><td class="faan-value">3</td><td class="faan-value">197,087</td><td class="faan-value">10.11%</td><td class="faan-value">35.7%</td><td class="faan-value">323.3</td></tr>
+                <tr><td><span class="faan-name">ប្រាំពីរគូ<span class="faan-cn"> (七對子)</span></span></td><td class="faan-value">4</td><td class="faan-value">167,874</td><td class="faan-value">8.61%</td><td class="faan-value">33.2%</td><td class="faan-value">43.6</td></tr>
+                <tr><td><span class="faan-name">ឆៅទាំងអស់<span class="faan-cn"> (平糊)</span></span></td><td class="faan-value">1</td><td class="faan-value">158,526</td><td class="faan-value">8.13%</td><td class="faan-value">29.2%</td><td class="faan-value">125.3</td></tr>
+                <tr><td><span class="faan-name">Chicken Hand<span class="faan-cn"> (雞糊)</span></span></td><td class="faan-value">0</td><td class="faan-value">40,605</td><td class="faan-value">2.08%</td><td class="faan-value">9.2%</td><td class="faan-value">2.7</td></tr>
+                <tr><td><span class="faan-name">ពុងបិទទាំងអស់<span class="faan-cn"> (門清對對糊)</span></span></td><td class="faan-value">10</td><td class="faan-value">35,415</td><td class="faan-value">1.82%</td><td class="faan-value">8.4%</td><td class="faan-value">624.9</td></tr>
+                <tr><td><span class="faan-name">Thirteen Orphans<span class="faan-cn"> (十三么)</span></span></td><td class="faan-value">13</td><td class="faan-value">26,121</td><td class="faan-value">1.34%</td><td class="faan-value">6.2%</td><td class="faan-value">806.7</td></tr>
+                <tr><td><span class="faan-name">Mixed Orphans<span class="faan-cn"> (混老頭)</span></span></td><td class="faan-value">1</td><td class="faan-value">15,722</td><td class="faan-value">0.81%</td><td class="faan-value">3.8%</td><td class="faan-value">76.3</td></tr>
+                <tr><td><span class="faan-name">នាគបីតូច<span class="faan-cn"> (小三元)</span></span></td><td class="faan-value">5</td><td class="faan-value">3,126</td><td class="faan-value">0.16%</td><td class="faan-value">0.8%</td><td class="faan-value">46.2</td></tr>
+                <tr><td><span class="faan-name">កិត្តិយសទាំងអស់<span class="faan-cn"> (字一色)</span></span></td><td class="faan-value">10</td><td class="faan-value">2,098</td><td class="faan-value">0.11%</td><td class="faan-value">0.5%</td><td class="faan-value">61.7</td></tr>
+                <tr><td><span class="faan-name">នាគបីធំ<span class="faan-cn"> (大三元)</span></span></td><td class="faan-value">8</td><td class="faan-value">1,103</td><td class="faan-value">0.057%</td><td class="faan-value">0.3%</td><td class="faan-value">28.3</td></tr>
+                <tr><td><span class="faan-name">ខ្យល់បួនតូច<span class="faan-cn"> (小四喜)</span></span></td><td class="faan-value">6</td><td class="faan-value">402</td><td class="faan-value">0.021%</td><td class="faan-value">0.1%</td><td class="faan-value">10.6</td></tr>
+                <tr><td><span class="faan-name">ចុងទាំងអស់<span class="faan-cn"> (清老頭)</span></span></td><td class="faan-value">10</td><td class="faan-value">215</td><td class="faan-value">0.011%</td><td class="faan-value">0.054%</td><td class="faan-value">2.3</td></tr>
+                <tr><td><span class="faan-name">ខ្យល់បួនធំ<span class="faan-cn"> (大四喜)</span></span></td><td class="faan-value">13</td><td class="faan-value">109</td><td class="faan-value">0.006%</td><td class="faan-value">0.027%</td><td class="faan-value">3.3</td></tr>
+                <tr><td><span class="faan-name">Nine Gates<span class="faan-cn"> (九蓮寶燈)</span></span></td><td class="faan-value">13</td><td class="faan-value">101</td><td class="faan-value">0.005%</td><td class="faan-value">0.025%</td><td class="faan-value">3.0</td></tr>
+                <tr><td><span class="faan-name">កុងបួន<span class="faan-cn"> (十八羅漢)</span></span></td><td class="faan-value">13</td><td class="faan-value">2</td><td class="faan-value">0.000%</td><td class="faan-value">0.001%</td><td class="faan-value">0.1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>ហ្វានបន្ថែម៖ កើតឡើងញឹកញាប់ប៉ុណ្ណា</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-bonus">
+              <thead><tr><th>បន្ថែម</th><th>ហ្វាន</th><th>ការឈ្នះ</th><th>ចំណែកនៃការឈ្នះ</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">ចាប់ខ្លួនឯង<span class="faan-cn"> (自摸)</span></span></td><td class="faan-value">1</td><td class="faan-value">376,300</td><td class="faan-value">28.9%</td></tr>
+                <tr><td><span class="faan-name">រដូវកៅអី<span class="faan-cn"> (正季)</span></span></td><td class="faan-value">1</td><td class="faan-value">280,749</td><td class="faan-value">21.6%</td></tr>
+                <tr><td><span class="faan-name">ផ្កាកៅអី<span class="faan-cn"> (正花)</span></span></td><td class="faan-value">1</td><td class="faan-value">280,394</td><td class="faan-value">21.5%</td></tr>
+                <tr><td><span class="faan-name">គ្មានផ្កា<span class="faan-cn"> (無花)</span></span></td><td class="faan-value">1</td><td class="faan-value">245,850</td><td class="faan-value">18.9%</td></tr>
+                <tr><td><span class="faan-name">ដៃបិទ<span class="faan-cn"> (門前清)</span></span></td><td class="faan-value">1</td><td class="faan-value">211,995</td><td class="faan-value">16.3%</td></tr>
+                <tr><td><span class="faan-name">ឈ្នះលើគ្រាប់ចុងក្រោយ<span class="faan-cn"> (海底撈月)</span></span></td><td class="faan-value">1</td><td class="faan-value">26,022</td><td class="faan-value">2.0%</td></tr>
+                <tr><td><span class="faan-name">ឈ្នះដោយកុង<span class="faan-cn"> (槓上開花)</span></span></td><td class="faan-value">1</td><td class="faan-value">5,556</td><td class="faan-value">0.43%</td></tr>
+                <tr><td><span class="faan-name">រដូវបួន<span class="faan-cn"> (四季齊)</span></span></td><td class="faan-value">2</td><td class="faan-value">3,313</td><td class="faan-value">0.25%</td></tr>
+                <tr><td><span class="faan-name">ផ្កាបួន<span class="faan-cn"> (四花齊)</span></span></td><td class="faan-value">2</td><td class="faan-value">3,078</td><td class="faan-value">0.24%</td></tr>
+                <tr><td><span class="faan-name">Seven Robbing One<span class="faan-cn"> (七搶一)</span></span></td><td class="faan-value">5</td><td class="faan-value">2,506</td><td class="faan-value">0.19%</td></tr>
+                <tr><td><span class="faan-name">ឆក់កុង<span class="faan-cn"> (搶槓)</span></span></td><td class="faan-value">1</td><td class="faan-value">1,546</td><td class="faan-value">0.12%</td></tr>
+                <tr><td><span class="faan-name">ឈ្នះដោយកុងទ្វេ<span class="faan-cn"> (槓上槓)</span></span></td><td class="faan-value">8</td><td class="faan-value">88</td><td class="faan-value">0.0068%</td></tr>
+                <tr><td><span class="faan-name">Eight Immortals Crossing the Sea<span class="faan-cn"> (八仙過海)</span></span></td><td class="faan-value">13</td><td class="faan-value">24</td><td class="faan-value">0.0018%</td></tr>
+                <tr><td><span class="faan-name">Earthly Hand<span class="faan-cn"> (地糊)</span></span></td><td class="faan-value">13</td><td class="faan-value">17</td><td class="faan-value">0.0013%</td></tr>
+                <tr><td><span class="faan-name">Heavenly Hand<span class="faan-cn"> (天糊)</span></span></td><td class="faan-value">13</td><td class="faan-value">6</td><td class="faan-value">0.0005%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>ត្រូវការប៉ុន្មានវេនដើម្បីឈ្នះ</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-turns">
+              <thead><tr><th>វេន</th><th>ការឈ្នះ</th><th>ហ្វានក្នុងមួយការឈ្នះ</th><th>ពិន្ទុក្នុងមួយការឈ្នះ</th><th>ចាប់ខ្លួនឯង</th></tr></thead>
+              <tbody>
+                <tr><td class="faan-name">0 ដល់ 8</td><td class="faan-value">5.0%</td><td class="faan-value">4.10</td><td class="faan-value">161</td><td class="faan-value">36.6%</td></tr>
+                <tr><td class="faan-name">9 ដល់ 11</td><td class="faan-value">9.6%</td><td class="faan-value">4.77</td><td class="faan-value">338</td><td class="faan-value">32.3%</td></tr>
+                <tr><td class="faan-name">12 ដល់ 14</td><td class="faan-value">18.7%</td><td class="faan-value">5.27</td><td class="faan-value">508</td><td class="faan-value">29.5%</td></tr>
+                <tr><td class="faan-name">15 ដល់ 17</td><td class="faan-value">26.6%</td><td class="faan-value">5.71</td><td class="faan-value">714</td><td class="faan-value">28.3%</td></tr>
+                <tr><td class="faan-name">18 ដល់ 20</td><td class="faan-value">27.4%</td><td class="faan-value">6.10</td><td class="faan-value">957</td><td class="faan-value">28.8%</td></tr>
+                <tr><td class="faan-name">21 ឬច្រើនជាងនេះ</td><td class="faan-value">12.7%</td><td class="faan-value">6.43</td><td class="faan-value">930</td><td class="faan-value">22.6%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAYOUT -->
+    <section id="payout" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">ពីហ្វានទៅពិន្ទុ</h2>
+        </div>
+        <p class="points-lead">របៀបប្តូរហ្វានទៅជាពិន្ទុ តាមវិធីទូទៅបំផុតពីរ។</p>
+        <div class="payout-table">
+          <div class="faan-table-wrap">
+            <table class="faan-table payout-faan-table">
+              <colgroup>
+                <col class="payout-col">
+                <col class="payout-col">
+                <col class="payout-col">
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>ហ្វាន</th>
+                  <th>Half spicy</th>
+                  <th>Full spicy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="faan-value payout-faan-num">3</td><td class="faan-value">8</td><td class="faan-value">8</td></tr>
+                <tr><td class="faan-value payout-faan-num">4</td><td class="faan-value">16</td><td class="faan-value">16</td></tr>
+                <tr><td class="faan-value payout-faan-num">5</td><td class="faan-value">24</td><td class="faan-value">32</td></tr>
+                <tr><td class="faan-value payout-faan-num">6</td><td class="faan-value">32</td><td class="faan-value">64</td></tr>
+                <tr><td class="faan-value payout-faan-num">7</td><td class="faan-value">48</td><td class="faan-value">128</td></tr>
+                <tr><td class="faan-value payout-faan-num">8</td><td class="faan-value">64</td><td class="faan-value">256</td></tr>
+                <tr><td class="faan-value payout-faan-num">9</td><td class="faan-value">96</td><td class="faan-value">512</td></tr>
+                <tr><td class="faan-value payout-faan-num">10</td><td class="faan-value">128</td><td class="faan-value">1,024</td></tr>
+                <tr><td class="faan-value payout-faan-num">11</td><td class="faan-value">192</td><td class="faan-value">2,048</td></tr>
+                <tr><td class="faan-value payout-faan-num">12</td><td class="faan-value">256</td><td class="faan-value">4,096</td></tr>
+                <tr><td class="faan-value payout-faan-num">13</td><td class="faan-value faan-limit">384</td><td class="faan-value faan-limit">8,192</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="points-note">ពេល<em>ចាប់ខ្លួនឯង</em> គូប្រកួតម្នាក់ៗបង់ពិន្ទុមូលដ្ឋានឱ្យអ្នកឈ្នះ។ ក្នុងបែបខ្លះ ពេល<em>ចាប់ខ្លួនឯង</em> គូប្រកួតម្នាក់ៗបង់តែពាក់កណ្តាលពិន្ទុមូលដ្ឋានវិញ។ ពេលឈ្នះលើ<em>គ្រាប់បោះចោល</em> អ្នកដែលបោះគ្រាប់ឈ្នះបង់ពិន្ទុមូលដ្ឋាន។ អតិបរមាហ្វាន និងការបែងចែកការបង់ប្រាក់ពិតប្រាកដ គឺជាច្បាប់តុ។</p>
+      </div>
+    </section>
+    <!-- FAQ: the same questions and answers as the FAQPage in the JSON-LD above, which must match what the page shows. -->
+    <section id="faq" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">សំណួរញឹកញាប់</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>តើហ្វានក្នុងម៉ាចុងហុងកុងជាអ្វី?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">ហ្វាន (番) គឺជាឯកតារាប់ពិន្ទុក្នុងម៉ាចុងហុងកុង។ ដៃឈ្នះរបស់អ្នកទទួលបានហ្វានពីលំនាំដូចជា ប្រភេទតែមួយ ពុងទាំងអស់ នាគ និងដៃពិសេស។ បន្ទាប់មក ហ្វានសរុបត្រូវបានប្តូរទៅជាពិន្ទុ ឬបន្ទះដែលអ្នកលេងផ្សេងទៀតបង់។</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>តើត្រូវការប៉ុន្មានហ្វានដើម្បីឈ្នះម៉ាចុង?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">តុហុងកុងភាគច្រើនតម្រូវឱ្យមានយ៉ាងតិច 3 ហ្វាន ទើបប្រកាសឈ្នះបាន ប៉ុន្តែតុខ្លះលេងអប្បបរមា 1 ហ្វាន ឬ 0 ហ្វាន (Chicken Hand)។ ត្រូវសួរពីអប្បបរមាជានិច្ច មុនពេលចាប់ផ្តើម។</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>តើដៃអតិបរមាក្នុងម៉ាចុងហុងកុងជាអ្វី?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">ដៃអតិបរមាទទួលបានការបង់ប្រាក់ខ្ពស់បំផុត ជាទូទៅ 13 ហ្វាន។ ឧទាហរណ៍មាន Thirteen Orphans ខ្យល់បួនធំ Nine Gates និងកុងបួន។</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>តើពិន្ទុម៉ាចុងគិតពីហ្វានយ៉ាងដូចម្តេច?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">ហ្វានត្រូវបានប្តូរទៅជាពិន្ទុដោយប្រើតារាងគុណពីរ។ ចាប់ពីអប្បបរមា 3 ហ្វាន ហ្វាននីមួយៗដែលបន្ថែមធ្វើឱ្យការបង់ប្រាក់គោលកើនប្រហែលទ្វេដង រហូតដល់អតិបរមារបស់តុ។</div>
+          </details>
+        </div>
+        <!-- The same banner as the end of the rules page. The class points-cta stays: js/points-guide.js reports this button's views and clicks (points_cta_view, points_cta_click). -->
+        <aside class="guide-cta points-cta" aria-label="លេងម៉ាចុង">
+          <p class="guide-cta-title">លេងម៉ាចុងអនឡាញ</p>
+          <p>រចនាឡើងសម្រាប់លេងលើគ្រប់ឧបករណ៍។</p>
+          <a href="/km/play-mahjong/" class="btn btn-primary">លេងឥតគិតថ្លៃ</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="footer-logo" width="40" height="42" loading="lazy" decoding="async" draggable="false">
+        </picture>
+        <span>Lucky Cat Mahjong</span>
+      </div>
+      <p class="footer-links footer-guides"><a href="/km/play-mahjong/" class="footer-link" data-evt="play_link_footer" data-loc="footer" data-label="Play Mahjong">លេងម៉ាចុង</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/how-to-play-mahjong/" class="footer-link" data-evt="rules_link_footer" data-loc="footer" data-label="Mahjong Rules">ច្បាប់</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/hong-kong-mahjong/" class="footer-link" data-evt="points_link_footer" data-loc="footer" data-label="Points Guide">មគ្គុទ្ទេសក៍ពិន្ទុ</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/mahjong-personality-quiz/" class="footer-link" data-evt="quiz_link_footer" data-loc="footer" data-label="Personality Quiz">តេស្តបុគ្គលិកលក្ខណៈ</a></p>
+      <p class="footer-links footer-languages"><a href="/hong-kong-mahjong-scoring/" class="footer-link" lang="en-US" hreflang="en" data-evt="language_link_footer" data-loc="footer">English</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hk/hong-kong-mahjong/" class="footer-link" lang="zh-HK" hreflang="zh-HK" data-evt="language_link_footer" data-loc="footer">中文(香港)</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hans/hong-kong-mahjong/" class="footer-link" lang="zh-Hans" hreflang="zh-Hans" data-evt="language_link_footer" data-loc="footer">简体中文</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ja/hong-kong-mahjong/" class="footer-link" lang="ja" hreflang="ja" data-evt="language_link_footer" data-loc="footer">日本語</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/hong-kong-mahjong/" class="footer-link" lang="ko" hreflang="ko" data-evt="language_link_footer" data-loc="footer">한국어</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/vi/cach-tinh-diem-mat-chuoc-hong-kong/" class="footer-link" lang="vi" hreflang="vi" data-evt="language_link_footer" data-loc="footer">Tiếng Việt</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/id/poin-mahjong-hongkong/" class="footer-link" lang="id" hreflang="id" data-evt="language_link_footer" data-loc="footer">Bahasa Indonesia</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ms/mata-mahjong-hong-kong/" class="footer-link" lang="ms" hreflang="ms" data-evt="language_link_footer" data-loc="footer">Bahasa Melayu</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ar/hong-kong-mahjong/" class="footer-link" lang="ar" hreflang="ar" data-evt="language_link_footer" data-loc="footer">العربية</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/puntos-mahjong-hong-kong/" class="footer-link" lang="es" hreflang="es" data-evt="language_link_footer" data-loc="footer">Español</a></p>
+      <p class="footer-links"><a href="/terms-and-conditions/" class="footer-link" data-evt="terms_link_footer" data-loc="footer">Terms and Conditions</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/privacy-policy/" class="footer-link" data-evt="privacy_link_footer" data-loc="footer">Privacy Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/refund-policy/" class="footer-link" data-evt="refund_link_footer" data-loc="footer">Refund Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><button type="button" data-evt="cookie_settings_footer" data-loc="footer" class="footer-link js-cookie-settings">Cookie Settings</button></p>
+      <p class="footer-copy">&copy; <span id="year"></span> Lucky Cat Mahjong</p>
+    </div>
+  </footer>
+
+</body>
+</html>

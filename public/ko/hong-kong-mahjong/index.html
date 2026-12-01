@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>홍콩 마작 점수 계산: 판이란? 무료 판 계산기</title>
+  <meta name="description" content="판이란? 홍콩 마작에서 화료한 손의 점수로, 화료하려면 3판이 필요합니다. 무료 판 계산기로 어떤 손이든 세고 지불표도 확인하세요.">
+  <meta name="keywords" content="홍콩 마작, 홍콩 마작 점수, 홍콩 마작 점수 계산, 마작 점수 계산, 마작 점수, 마작 판, 마작 판 계산, 마작 계산기, 마작 점수 계산기, 판 계산기, 마작 족보, 홍콩 마작 족보, 마작 점수표, 광동 마작, 홍콩 마작 규칙, 마작 배우기, 香港麻雀計番, hong kong mahjong">
+  <meta name="author" content="Lucky Cat Mahjong">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="theme-color" content="#C41E3A">
+
+  <link rel="canonical" href="https://luckycatmahjong.com/ko/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/">
+  <link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ko" href="https://luckycatmahjong.com/ko/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/">
+  <link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/">
+  <link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="km" href="https://luckycatmahjong.com/km/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="ar" href="https://luckycatmahjong.com/ar/hong-kong-mahjong/">
+  <link rel="alternate" hreflang="es" href="https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/">
+  <link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Lucky Cat Mahjong">
+  <meta property="og:title" content="홍콩 마작 점수 계산: 판이란? 무료 판 계산기 | Lucky Cat Mahjong">
+  <meta property="og:description" content="판이란? 홍콩 마작에서 화료한 손의 점수로, 화료하려면 3판이 필요합니다. 무료 판 계산기로 어떤 손이든 세고 지불표도 확인하세요.">
+  <meta property="og:url" content="https://luckycatmahjong.com/ko/hong-kong-mahjong/">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_HK">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta property="og:locale:alternate" content="id_ID">
+  <meta property="og:locale:alternate" content="ms_MY">
+  <meta property="og:locale:alternate" content="km_KH">
+  <meta property="og:locale:alternate" content="ar_AE">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta property="og:image:alt" content="Lucky Cat Mahjong 로고">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="홍콩 마작 점수 계산: 판이란? 무료 판 계산기 | Lucky Cat Mahjong">
+  <meta name="twitter:description" content="판이란? 홍콩 마작에서 화료한 손의 점수로, 화료하려면 3판이 필요합니다. 무료 판 계산기로 어떤 손이든 세고 지불표도 확인하세요.">
+  <meta name="twitter:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Lucky Cat Mahjong 로고">
+
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/logo.png" type="image/png" sizes="1024x1063">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.1bbdd0278e.css">
+  <link rel="stylesheet" href="/css/styles.c23359e0ab.css">
+  <link rel="stylesheet" href="/css/points.2de56a65ec.css">
+
+  <script>
+    // Google Analytics runs on the live site only. On localhost and private network
+    // addresses (192.168.x.x, 10.x.x.x, 172.16-31.x.x, .local) gtag does nothing, so
+    // testing never adds events. There, each call is kept in window.lcmLocalEvents
+    // instead, so a test can read what would have been sent.
+    window.dataLayer = window.dataLayer || [];
+    var localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/i.test(location.hostname);
+    function gtag(){ if (!localHost) dataLayer.push(arguments); else (window.lcmLocalEvents = window.lcmLocalEvents || []).push([].slice.call(arguments)); }
+    // js/analytics-id.js loads with defer, so it doesn't hold up the first paint. It runs
+    // before the page's other deferred scripts (they run in order) and its onload runs
+    // this, so the IDs and the cookie choice still come before the page view and every
+    // event. Google's own script (about 180 KB) is fetched once the page has loaded, so it
+    // doesn't compete with the logo and the stylesheet; calls made before then wait in
+    // dataLayer and are sent when it arrives.
+    window.lcmStartAnalytics = function lcmStartAnalytics() {
+      if (window.lcmAnalyticsStarted) return;
+      window.lcmAnalyticsStarted = true;
+      // The visitor and session IDs and the cookie choice (js/analytics-id.js), before the page view.
+      if (window.lcmAnalytics) window.lcmAnalytics.start(gtag);
+      if (!localHost) {
+        gtag("js", new Date());
+        gtag("config", "G-B514HH987M");
+        var loadGtag = function () {
+          var gaScript = document.createElement("script");
+          gaScript.async = true;
+          gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-B514HH987M";
+          document.head.appendChild(gaScript);
+        };
+        if (document.readyState === "complete") loadGtag();
+        else window.addEventListener("load", loadGtag);
+      }
+    }
+  </script>
+  <script src="/js/bundle-8dcf6bcd72.js" defer onerror="lcmStartAnalytics()"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://luckycatmahjong.com/ko/hong-kong-mahjong/#article",
+        "headline": "마작 점수 가이드: 홍콩 마작 점수 계산하는 법",
+        "description": "무료 홍콩 마작 점수 가이드. 손패를 넣으면 판과 화료 패턴을 계산해 줍니다. 패, 특별한 손, 지불 규칙도 초보자 눈높이로 설명합니다.",
+        "image": "https://luckycatmahjong.com/assets/logo.png",
+        "inLanguage": "ko",
+        "about": [
+          "마작 점수",
+          "홍콩 마작 점수 계산"
+        ],
+        "author": {
+          "@type": "Organization",
+          "name": "Lucky Cat Mahjong",
+          "url": "https://luckycatmahjong.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Lucky Cat Mahjong",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://luckycatmahjong.com/assets/logo.png"
+          }
+        },
+        "mainEntityOfPage": "https://luckycatmahjong.com/ko/hong-kong-mahjong/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "홈",
+            "item": "https://luckycatmahjong.com/ko/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "마작 점수 가이드",
+            "item": "https://luckycatmahjong.com/ko/hong-kong-mahjong/"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "홍콩 마작에서 판이란 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "판(番)은 홍콩 마작의 점수 단위입니다. 화료한 손패는 혼일색·청일색, 또이또이, 삼원패, 특수 역 같은 패턴으로 판을 얻습니다. 모은 판은 다른 사람들이 내는 점수나 칩으로 바뀝니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "마작에서 화료하려면 몇 판이 필요한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "홍콩 테이블은 대부분 최소 3판이 있어야 화료를 선언할 수 있지만, 최소 1판이나 0판(계호)으로 하는 곳도 있습니다. 시작하기 전에 꼭 최소 판수를 확인하세요."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "홍콩 마작에서 상한 손이란 무엇인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "만관 역은 가장 높은 지급액, 보통 13판을 받습니다. 국사무쌍, 대사희, 구련보등, 스깡쯔 등이 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "마작 점수는 판에서 어떻게 계산하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "판은 두 배씩 늘어나는 표로 점수가 됩니다. 최소 3판부터 1판이 늘 때마다 기본 지급액이 대략 두 배가 되며, 테이블 상한에서 멈춥니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>window.LCM_WORDS = {"Add {tile}":"{tile} 추가","{n} faan":"{n}판","{tile} — drag to reorder, tap to remove":"{tile}: 끌어서 순서 바꾸기, 눌러서 빼기","1 tile":"1장","{n} tiles":"{n}장","{count} (incomplete hand)":"{count} (미완성 손)","+ {n} bonus tiles":"+ 보너스 패 {n}장","Press {keys} to paste your hand seed.":"{keys}를 눌러 손패 시드를 붙여 넣으세요.","That isn't a hand seed or a playback file.":"손패 시드나 다시 보기 파일이 아닙니다.","Click random, show examples, or add tiles to make a hand and see its score":"무작위, 예시 보기를 누르거나 패를 추가해 손을 만들면 점수가 나옵니다","{n} faan (limit hand)":"{n}판 (상한 손)","Below the {n}-faan minimum to win":"화료 최소 {n}판에 못 미칩니다","{points} points":"{points}점","Payout table":"지불표","Full spicy":"풀 스파이시","Half spicy":"하프 스파이시","Total":"합계","Share hand":"손패 공유","Copied Link":"링크 복사됨","Copy failed":"복사 실패","Hide examples":"예시 숨기기","Show examples":"예시 보기","One Character":"1만","Two Character":"2만","Three Character":"3만","Four Character":"4만","Five Character":"5만","Six Character":"6만","Seven Character":"7만","Eight Character":"8만","Nine Character":"9만","One Circle":"1통","Two Circle":"2통","Three Circle":"3통","Four Circle":"4통","Five Circle":"5통","Six Circle":"6통","Seven Circle":"7통","Eight Circle":"8통","Nine Circle":"9통","One Bamboo":"1삭","Two Bamboo":"2삭","Three Bamboo":"3삭","Four Bamboo":"4삭","Five Bamboo":"5삭","Six Bamboo":"6삭","Seven Bamboo":"7삭","Eight Bamboo":"8삭","Nine Bamboo":"9삭","East Wind":"동풍","South Wind":"남풍","West Wind":"서풍","North Wind":"북풍","Red Dragon":"중","Green Dragon":"발","White Dragon":"백","Plum":"매화","Orchid":"난초","Chrysanthe-mum":"국화","Bamboo":"대나무","Spring":"봄","Summer":"여름","Autumn":"가을","Winter":"겨울","All Terminals":"청노두","Mixed Orphans":"혼노두","Seat and Round Wind":"자풍·장풍","Seat Wind":"자풍","Round Wind":"장풍","Seven Pairs":"치또이쯔","All Honors":"자일색","Full Flush":"청일색","Half Flush":"혼일색","Concealed Triplets":"스안커","All Triplets":"또이또이","Four Quads":"스깡쯔","All Sequences":"핑후","Big Three Dragons":"대삼원","Small Three Dragons":"소삼원","Dragon Triplet":"삼원패 커쯔","Dragon Quad":"삼원패 깡쯔","Big Four Winds":"대사희","Small Four Winds":"소사희","Eight Immortals Crossing the Sea":"팔선과해","Seven Robbing One":"칠창일","No Flowers":"꽃패 없음","Four Flowers":"매난국죽","Seat Flower":"정화","Four Seasons":"춘하추동","Seat Season":"정계","Heavenly Hand":"천화","Earthly Hand":"지화","Self-Draw":"쯔모","Concealed":"멘젠","Win on Last Tile":"해저로월","Robbing the Kong":"창깡","Win by Double Kong":"깡상깡","Win by Kong":"영상개화","Thirteen Orphans":"국사무쌍","Nine Gates":"구련보등","Chicken Hand":"계호","Characters":"만수","Circles":"통수","Bamboos":"삭수","Honors":"자패","Flowers & Seasons":"꽃패와 계절패"};</script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a href="/ko/" class="header-brand" aria-label="Lucky Cat Mahjong 홈">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="header-logo" width="36" height="37" decoding="async" draggable="false">
+        </picture>
+        <span class="header-brand-name">Lucky Cat Mahjong</span>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="메뉴 열기/닫기" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/ko/community/" class="nav-link" data-label="Community"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 13.7c2.6 0 4.5 1.8 4.5 4.3"/></svg>커뮤니티</a></li>
+        <li><a href="/ko/how-to-play-mahjong/" class="nav-link" data-label="Rules"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6.5C10.5 5 8 4.5 4 4.5v14c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-14c-4 0-6.5.5-8 2z"/><path d="M12 6.5v14"/></svg>규칙</a></li>
+        <li><a href="/ko/hong-kong-mahjong/" class="nav-link" data-label="Points Guide"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7"/><path d="M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/></svg>점수 가이드</a></li>
+        <li><a href="/ko/mahjong-personality-quiz/" class="nav-link" data-label="Personality Quiz"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M19 15v4M17 17h4"/></svg>성격 테스트</a></li>
+        <li><a href="/ko/play-mahjong/" class="nav-link" data-label="Play Mahjong"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="8.6" cy="8.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="8.6" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="8.6" cy="15.4" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.4" cy="15.4" r="1.3" fill="currentColor" stroke="none"/></svg>마작 하기</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- CALCULATOR -->
+    <section id="calculator" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h1 class="section-heading">마작 점수 가이드</h1>
+        </div>
+        <div class="calc">
+          <div class="calc-left">
+            <div class="calc-card calc-bonuses">
+              <div class="calc-card-head">
+                <h3>상황 판</h3>
+                <button type="button" id="calc-reset-options" class="calc-reset" data-evt="points_reset_options_click" data-loc="options">초기화</button>
+              </div>
+              <form id="calc-options" class="calc-options">
+                <table class="calc-options-table">
+                  <tbody>
+                    <tr>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-selfdraw" data-evt="points_self_draw_click" data-loc="options"><span>쯔모</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-concealed" data-evt="points_concealed_click" data-loc="options"><span>멘젠</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-lasttile" data-evt="points_last_tile_click" data-loc="options"><span>해저로월</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-robkong" data-evt="points_rob_kong_click" data-loc="options"><span>창깡</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-kongwin" data-evt="points_kong_win_click" data-loc="options"><span>영상개화</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-double-kong" data-evt="points_double_kong_click" data-loc="options"><span>깡상깡</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-include-flowers" data-evt="points_no_flowers_click" data-loc="options"><span>꽃패 포함</span></label></td>
+                      <td><label class="opt-check"><input type="checkbox" id="opt-unlimited" data-evt="points_unlimited_click" data-loc="options"><span>판 상한 없음</span></label></td>
+                    </tr>
+                    <tr class="calc-options-winds">
+                      <td>
+                        <label class="opt-select opt-select--inline">자풍
+                          <select id="opt-seat" data-evt="points_seat_wind_select" data-loc="options">
+                            <option value="1" selected>동</option>
+                            <option value="2">남</option>
+                            <option value="3">서</option>
+                            <option value="4">북</option>
+                          </select>
+                        </label>
+                      </td>
+                      <td>
+                        <label class="opt-select opt-select--inline">장풍
+                          <select id="opt-round" data-evt="points_round_wind_select" data-loc="options">
+                            <option value="1" selected>동</option>
+                            <option value="2">남</option>
+                            <option value="3">서</option>
+                            <option value="4">북</option>
+                          </select>
+                        </label>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </form>
+            </div>
+
+            <div class="calc-card">
+              <div class="calc-card-head">
+                <h3>손패</h3>
+                <div class="calc-card-actions">
+                  <button type="button" id="calc-random" class="calc-reset" data-evt="points_random_click" data-loc="hand">무작위</button>
+                  <button type="button" id="calc-reset" class="calc-reset" data-evt="points_reset_click" data-loc="hand">초기화</button>
+                  <button type="button" id="calc-share" class="calc-reset" data-evt="points_share_click" data-loc="hand">손패 공유</button>
+                </div>
+              </div>
+              <div id="calc-hand" class="calc-hand"></div>
+              <div id="calc-result" class="calc-result"></div>
+            </div>
+          </div>
+
+          <div class="calc-right">
+            <div class="calc-card">
+              <div class="calc-card-head">
+                <h3>손패에 패 추가</h3>
+                <button type="button" id="calc-toggle-examples" class="calc-reset" data-evt="points_examples_toggle_click" data-loc="examples" aria-expanded="true" aria-controls="calc-examples">예시 숨기기</button>
+              </div>
+              <div id="calc-examples" class="calc-controls">
+                <button type="button" data-example="chicken" data-evt="points_example_click" data-evt-value="chicken" data-loc="examples">계호</button>
+                <button type="button" data-example="sequence" data-evt="points_example_click" data-evt-value="sequence" data-loc="examples">핑후</button>
+                <button type="button" data-example="halfflush" data-evt="points_example_click" data-evt-value="halfflush" data-loc="examples">혼일색</button>
+                <button type="button" data-example="alltriplets" data-evt="points_example_click" data-evt-value="alltriplets" data-loc="examples">또이또이</button>
+                <button type="button" data-example="sevenpairs" data-evt="points_example_click" data-evt-value="sevenpairs" data-loc="examples">치또이쯔</button>
+                <button type="button" data-example="fullflush" data-evt="points_example_click" data-evt-value="fullflush" data-loc="examples">청일색</button>
+                <button type="button" data-example="threedragons" data-evt="points_example_click" data-evt-value="threedragons" data-loc="examples">대삼원</button>
+                <button type="button" data-example="allhonors" data-evt="points_example_click" data-evt-value="allhonors" data-loc="examples">자일색</button>
+                <button type="button" data-example="allterminals" data-evt="points_example_click" data-evt-value="allterminals" data-loc="examples">청노두</button>
+                <button type="button" data-example="thirteen" data-evt="points_example_click" data-evt-value="thirteen" data-loc="examples">국사무쌍</button>
+                <button type="button" data-example="fourwinds" data-evt="points_example_click" data-evt-value="fourwinds" data-loc="examples">대사희</button>
+                <button type="button" data-example="ninegates" data-evt="points_example_click" data-evt-value="ninegates" data-loc="examples">구련보등</button>
+              </div>
+              <div id="calc-palette"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="calc-disclaimer">이 계산기는 상한이 13판인, 흔히 쓰는 홍콩 마작 판 규칙을 따릅니다. 테이블 규칙은 다를 수 있습니다. 심판이 아니라 배우는 도구로 쓰세요.</p>
+      </div>
+    </section>
+
+    <!-- PLAY BANNER: under the calculator -->
+    <section class="points-hero-section" aria-labelledby="points-hero-title">
+      <div class="container">
+        <div class="points-hero">
+          <img src="/assets/logo.webp" alt="" width="140" height="145" class="points-hero-cat" draggable="false">
+          <h2 id="points-hero-title" class="points-hero-title">하면서 점수 배우기</h2>
+          <p class="points-hero-text">컴퓨터 세 명과 한 테이블에 앉아 보세요. 코치가 버림패를 하나하나 설명하고, 화료할 때마다 판을 어떻게 셌는지 보여 줍니다.</p>
+          <a href="/ko/play-mahjong/" class="btn points-hero-btn" data-evt="play_link_points" data-loc="calculator_banner">무료로 마작 하기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BASICS -->
+    <section id="basics" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">점수 계산의 원리</h2>
+        </div>
+        <p class="points-lead">
+          홍콩 마작에서 화료한 손은 보통 14장으로, <strong>몸통</strong> 4개와 <strong>머리</strong> 1개입니다. 몸통은 같은 종류의 연속된 3장인 <em>슌쯔</em>(예: 통수 4-5-6), 같은 패 3장인 <em>커쯔</em>, 같은 패 4장인 <em>깡쯔</em> 가운데 하나입니다. 머리는 언제나 같은 패 2장입니다. 홍콩 마작 패에는 수패 세 종류(만수, 통수, 삭수), 자패(바람패와 삼원패), 그리고 보너스인 꽃패와 계절패가 있습니다. 같은 패가 4장씩 있고 꽃패와 계절패 8장은 한 장씩이라, 모두 144장입니다. 화료하면 일색, 또이또이, 삼원패 커쯔 같은 패턴에 주는 <strong>판(番)</strong>을 셉니다. 대부분의 테이블은 화료에 최소 <strong>3판</strong>이 필요합니다. 최대는 <strong>상한 손</strong>으로, 보통 13판입니다. 
+        </p>
+        <p class="points-lead">
+          이 규칙은 <a href="https://en.wikipedia.org/wiki/Hong_Kong_mahjong_scoring_rules" data-track="points_wikipedia_click">위키백과</a>에서 가져왔습니다. 처음이신가요? <a href="/ko/how-to-play-mahjong/" data-track="points_rules_page_click">홍콩 마작 규칙</a>부터 읽어 보세요. <a href="/assets/lucky-cat-mahjong-rules.pdf" data-track="points_pdf_click">인쇄용 규칙표 PDF</a>도 내려받을 수 있습니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- SCORING -->
+    <section id="scoring" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">점수를 얻는 모든 방법</h2>
+        </div>
+        <p class="points-lead">같은 색 그룹의 판은 겹쳐 세지 않습니다. 그 그룹에서 가장 높은 것 하나만 셉니다.</p>
+
+        <div class="faan-block">
+          <h3>상황</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>보너스</th><th>판</th><th>설명</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">쯔모<span class="faan-cn"> (自摸)</span></span></td><td class="faan-value">1</td><td class="faan-desc">화료패를 직접 패산에서 뽑았습니다.</td></tr>
+                <tr><td><span class="faan-name">멘젠<span class="faan-cn"> (門前清)</span></span></td><td class="faan-value">1</td><td class="faan-desc">화료할 때 말고는 다른 사람의 패를 가져오지 않았습니다.</td></tr>
+                <tr><td><span class="faan-name">해저로월<span class="faan-cn"> (海底撈月)</span></span></td><td class="faan-value">1</td><td class="faan-desc">마지막으로 뽑거나 버려진 패로 화료합니다.</td></tr>
+                <tr><td><span class="faan-name">창깡<span class="faan-cn"> (搶槓)</span></span></td><td class="faan-value">1</td><td class="faan-desc">다른 사람이 가깡에 쓴 패를 가져와 화료합니다.</td></tr>
+                <tr class="family-kong"><td><span class="faan-name">영상개화<span class="faan-cn"> (槓上開花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">깡을 하고 보충한 패로 화료합니다.</td></tr>
+                <tr class="family-kong"><td><span class="faan-name">깡상깡<span class="faan-cn"> (槓上槓)</span></span></td><td class="faan-value">8</td><td class="faan-desc">깡의 보충패로 다시 깡을 하고, 그 보충패로 화료합니다.</td></tr>
+                <tr class="family-opening"><td><span class="faan-name">천화<span class="faan-cn"> (天糊)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">친이 처음 받은 패만으로 완성된 손으로 화료합니다.</td></tr>
+                <tr class="family-opening"><td><span class="faan-name">지화<span class="faan-cn"> (地糊)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">친이 아닌 사람이 친의 첫 버림패로 화료합니다.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>손 패턴</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>패턴</th><th>판</th><th>설명</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">계호<span class="faan-cn"> (雞糊)</span></span></td><td class="faan-value">0</td><td class="faan-desc">여러 종류가 섞인 몸통 4개와 머리. 슌쯔, 커쯔, 또는 둘 다 씁니다.</td></tr>
+                <tr><td><span class="faan-name">핑후<span class="faan-cn"> (平糊)</span></span></td><td class="faan-value">1</td><td class="faan-desc">슌쯔 4개와 머리.</td></tr>
+                <tr><td><span class="faan-name">치또이쯔<span class="faan-cn"> (七對子)</span></span></td><td class="faan-value">4</td><td class="faan-desc">서로 다른 일곱 쌍, 14장. 일부 테이블에서만 인정합니다.</td></tr>
+                <tr><td><span class="faan-name">자일색<span class="faan-cn"> (字一色)</span></span></td><td class="faan-value">10</td><td class="faan-desc">바람패와 삼원패만.</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">또이또이<span class="faan-cn"> (對對糊)</span></span></td><td class="faan-value">3</td><td class="faan-desc">몸통 4개가 모두 커쯔나 깡쯔이고, 머리가 하나.</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">스안커<span class="faan-cn"> (門清對對糊)</span></span></td><td class="faan-value">10</td><td class="faan-desc">몸통 4개가 모두 직접 뽑아 만든 커쯔나 깡쯔입니다. 버림패로는 머리를 완성할 때만 이 역으로 화료할 수 있고, 몸통을 완성하면 또이또이가 됩니다.</td></tr>
+                <tr class="family-triplets"><td><span class="faan-name">스깡쯔<span class="faan-cn"> (十八羅漢)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">깡쯔 4개와 머리(18장).</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">혼일색<span class="faan-cn"> (混一色)</span></span></td><td class="faan-value">3</td><td class="faan-desc">한 종류의 수패에 자패(바람패·삼원패)를 섞습니다.</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">청일색<span class="faan-cn"> (清一色)</span></span></td><td class="faan-value">7</td><td class="faan-desc">한 종류의 수패만, 자패 없음.</td></tr>
+                <tr class="family-flush"><td><span class="faan-name">구련보등<span class="faan-cn"> (九蓮寶燈)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">한 종류의 수패로 1-1-1-2-3-4-5-6-7-8-9-9-9 모양에 한 장을 더한 손. 멘젠이어야 합니다.</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">혼노두<span class="faan-cn"> (混老頭)</span></span></td><td class="faan-value">1</td><td class="faan-desc">모든 패가 1, 9, 자패입니다. 2~8 수패는 없습니다.</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">청노두<span class="faan-cn"> (清老頭)</span></span></td><td class="faan-value">10</td><td class="faan-desc">모든 패가 1이나 9입니다. 2~8 수패도 자패도 없습니다.</td></tr>
+                <tr class="family-terminals"><td><span class="faan-name">국사무쌍<span class="faan-cn"> (十三么)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">1·9 수패와 자패를 한 장씩, 그리고 그중 하나를 한 장 더.</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">삼원패 커쯔 / 깡쯔<span class="faan-cn"> (箭刻)</span></span></td><td class="faan-value">1</td><td class="faan-desc">중, 발, 백의 커쯔나 깡쯔(하나마다 +1).</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">소삼원<span class="faan-cn"> (小三元)</span></span></td><td class="faan-value">5</td><td class="faan-desc">삼원패 두 종류의 커쯔나 깡쯔와 나머지 하나의 머리.</td></tr>
+                <tr class="family-dragons"><td><span class="faan-name">대삼원<span class="faan-cn"> (大三元)</span></span></td><td class="faan-value">8</td><td class="faan-desc">삼원패 세 종류(중, 발, 백) 모두 커쯔나 깡쯔.</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">자풍 / 장풍<span class="faan-cn"> (門風 / 圈風)</span></span></td><td class="faan-value">1</td><td class="faan-desc">자풍이나 장풍의 커쯔나 깡쯔(하나마다 +1).</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">소사희<span class="faan-cn"> (小四喜)</span></span></td><td class="faan-value">6</td><td class="faan-desc">바람패 세 종류의 커쯔나 깡쯔와 나머지 하나의 머리.</td></tr>
+                <tr class="family-winds"><td><span class="faan-name">대사희<span class="faan-cn"> (大四喜)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">바람패 네 종류 모두 커쯔나 깡쯔.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>꽃패와 계절패</h3>
+          <div class="faan-table-wrap">
+            <table class="faan-table">
+              <thead><tr><th>보너스 패</th><th>판</th><th>설명</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">꽃패 없음<span class="faan-cn"> (無花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">꽃패도 계절패도 없습니다.</td></tr>
+                <tr><td><span class="faan-name">정화<span class="faan-cn"> (正花)</span></span></td><td class="faan-value">1</td><td class="faan-desc">자기 자리 번호와 같은 꽃패가 있습니다.</td></tr>
+                <tr><td><span class="faan-name">정계<span class="faan-cn"> (正季)</span></span></td><td class="faan-value">1</td><td class="faan-desc">자기 자리 번호와 같은 계절패가 있습니다.</td></tr>
+                <tr><td><span class="faan-name">매난국죽<span class="faan-cn"> (四花齊)</span></span></td><td class="faan-value">2</td><td class="faan-desc">꽃패 4장이 모두 있습니다. 정화와 겹쳐 세지 않습니다.</td></tr>
+                <tr><td><span class="faan-name">춘하추동<span class="faan-cn"> (四季齊)</span></span></td><td class="faan-value">2</td><td class="faan-desc">계절패 4장이 모두 있습니다. 정계와 겹쳐 세지 않습니다.</td></tr>
+                <tr><td><span class="faan-name">칠창일<span class="faan-cn"> (七搶一)</span></span></td><td class="faan-value">5</td><td class="faan-desc">보너스 패 7장이 모이면 손에 상관없이 바로 화료를 선언할 수 있습니다. 다른 사람이 마지막 보너스 패를 뽑으면 그 패를 가져올 수 있습니다.</td></tr>
+                <tr><td><span class="faan-name">팔선과해<span class="faan-cn"> (八仙過海)</span></span></td><td class="faan-value faan-limit">상한</td><td class="faan-desc">꽃패와 계절패 8장이 모두 모이면 손에 상관없이 바로 화료합니다.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="points-note">‘상한’은 한 손으로 받을 수 있는 최대치입니다. 홍콩의 많은 테이블은 상한을 10판이나 13판으로 정합니다. 함께 하는 사람들과 상한을 확인하세요.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVANCED TIPS -->
+    <section id="tips" class="points-section" data-view="points_tips">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">고급 팁</h2>
+        </div>
+        <p class="points-lead">가장 강한 플레이어들의 습관.</p>
+        <div class="tips-grid">
+          <article class="tip-card">
+            <h3>모든 손 패턴과 상황 보너스 익히기</h3>
+            <p>화료하려면 3판이 필요하고, 작은 판이 쌓입니다. 쯔모, 멘젠, 꽃패 없음, 정화는 각각 1판입니다. 해저로월, 영상개화, 창깡처럼 드문 것까지, 위 표의 모든 손 패턴과 보너스를 알아 두세요.</p>
+          </article>
+          <article class="tip-card">
+            <h3>멘젠 지키기</h3>
+            <p>버림패를 가져올 때마다 멘젠의 1판을 잃고, 무엇을 만드는지 테이블에 드러납니다. 스안커, 치또이쯔, 국사무쌍, 구련보등처럼 멘젠이어야만 인정되는 손도 있습니다.</p>
+          </article>
+          <article class="tip-card">
+            <h3>한 종류에 집중하기</h3>
+            <p>한 종류의 수패가 7장 이상이면 나머지 두 종류는 버리세요. 혼일색은 어떤 패턴보다 많이 화료하고, 청일색은 또이또이보다 많이 받습니다.</p>
+          </article>
+          <article class="tip-card">
+            <h3>치는 신중하게</h3>
+            <p>치를 하면 수패 종류가 굳어지고, 손의 전략이 드러나고, 멘젠의 1판을 잃습니다. 대략 자패를 포함해 그 종류의 패가 8장 이상일 때만 치를 하세요.</p>
+          </article>
+          <article class="tip-card">
+            <h3>머리와 자패 지키기</h3>
+            <p>머리는 아직 퐁이 될 수 있습니다. 아무도 내놓지 않은 삼원패나 장풍 패는 늘 지키세요. 자패는 한두 장이 나온 다음에만 버리세요. 멘젠으로 슌쯔 손을 노릴 때는 예외입니다.</p>
+          </article>
+          <article class="tip-card">
+            <h3>안전한 버림패 알기</h3>
+            <p>가장 안전한 것부터: 누군가 이미 퐁한 패, 다른 사람이 버린 패, 누군가 치로 가져간 종류와 다른 종류의 패, 또는 같은 종류에서 세 칸 떨어진 패(1-4-7 규칙).</p>
+          </article>
+          <article class="tip-card">
+            <h3>상대에 맞추기</h3>
+            <p>펼친 몸통은 상대의 손에 대해 많은 것을 알려 줍니다. 다른 사람이 모으는 종류, 특히 왼쪽 사람이 모으는 종류는 피하세요. 치를 하게 해 주는 패는 버리지 마세요. 버림패의 흐름을 보고 바꾸세요.</p>
+          </article>
+          <article class="tip-card">
+            <h3>특별한 손을 노릴 때 알기</h3>
+            <p>큰 손이 가장 많이 받습니다. 국사무쌍은 게임당 점수가 어떤 패턴보다 높고, 그다음이 스안커와 청일색입니다. 다만 국사무쌍과 스안커는 화료하는 국이 훨씬 적습니다.</p>
+          </article>
+          <article class="tip-card">
+            <h3>패를 거꾸로 세우기</h3>
+            <p>퐁할 패나 버릴 패를 표시하려면 패를 거꾸로 세워 두세요. 기억하기가 쉬워집니다.</p>
+          </article>
+          <article class="tip-card">
+            <h3>바꿀 수 있게 손을 유연하게</h3>
+            <p>너무 일찍 한 손으로 굳히지 마세요. 혼일색에서 청일색으로 가듯 다른 손 패턴으로 바꿀 수 있게 패를 유연하게 두세요. 멘젠을 지키고, 필요 없는 치, 퐁, 깡은 피하세요.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATISTICS -->
+    <section id="statistics" class="points-section" data-view="points_statistics">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">통계</h2>
+        </div>
+        <p class="points-lead">저희 <a href="/ko/play-mahjong/" data-track="points_statistics_game_click">온라인 게임</a>에서 둔 10만 게임 이상, 1,949,960국의 기록입니다.</p>
+        <div class="faan-block">
+          <h3>가장 자주 화료하는 손 패턴</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-patterns">
+              <thead><tr><th>패턴</th><th>판</th><th>화료 수</th><th>국당 화료율</th><th>나온 게임 비율</th><th>기대 점수</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">혼일색<span class="faan-cn"> (混一色)</span></span></td><td class="faan-value">3</td><td class="faan-value">461,142</td><td class="faan-value">23.65%</td><td class="faan-value">58.0%</td><td class="faan-value">327.8</td></tr>
+                <tr><td><span class="faan-name">청일색<span class="faan-cn"> (清一色)</span></span></td><td class="faan-value">7</td><td class="faan-value">269,568</td><td class="faan-value">13.82%</td><td class="faan-value">44.5%</td><td class="faan-value">533.4</td></tr>
+                <tr><td><span class="faan-name">또이또이<span class="faan-cn"> (對對糊)</span></span></td><td class="faan-value">3</td><td class="faan-value">197,087</td><td class="faan-value">10.11%</td><td class="faan-value">35.7%</td><td class="faan-value">323.3</td></tr>
+                <tr><td><span class="faan-name">치또이쯔<span class="faan-cn"> (七對子)</span></span></td><td class="faan-value">4</td><td class="faan-value">167,874</td><td class="faan-value">8.61%</td><td class="faan-value">33.2%</td><td class="faan-value">43.6</td></tr>
+                <tr><td><span class="faan-name">핑후<span class="faan-cn"> (平糊)</span></span></td><td class="faan-value">1</td><td class="faan-value">158,526</td><td class="faan-value">8.13%</td><td class="faan-value">29.2%</td><td class="faan-value">125.3</td></tr>
+                <tr><td><span class="faan-name">계호<span class="faan-cn"> (雞糊)</span></span></td><td class="faan-value">0</td><td class="faan-value">40,605</td><td class="faan-value">2.08%</td><td class="faan-value">9.2%</td><td class="faan-value">2.7</td></tr>
+                <tr><td><span class="faan-name">스안커<span class="faan-cn"> (門清對對糊)</span></span></td><td class="faan-value">10</td><td class="faan-value">35,415</td><td class="faan-value">1.82%</td><td class="faan-value">8.4%</td><td class="faan-value">624.9</td></tr>
+                <tr><td><span class="faan-name">국사무쌍<span class="faan-cn"> (十三么)</span></span></td><td class="faan-value">13</td><td class="faan-value">26,121</td><td class="faan-value">1.34%</td><td class="faan-value">6.2%</td><td class="faan-value">806.7</td></tr>
+                <tr><td><span class="faan-name">혼노두<span class="faan-cn"> (混老頭)</span></span></td><td class="faan-value">1</td><td class="faan-value">15,722</td><td class="faan-value">0.81%</td><td class="faan-value">3.8%</td><td class="faan-value">76.3</td></tr>
+                <tr><td><span class="faan-name">소삼원<span class="faan-cn"> (小三元)</span></span></td><td class="faan-value">5</td><td class="faan-value">3,126</td><td class="faan-value">0.16%</td><td class="faan-value">0.8%</td><td class="faan-value">46.2</td></tr>
+                <tr><td><span class="faan-name">자일색<span class="faan-cn"> (字一色)</span></span></td><td class="faan-value">10</td><td class="faan-value">2,098</td><td class="faan-value">0.11%</td><td class="faan-value">0.5%</td><td class="faan-value">61.7</td></tr>
+                <tr><td><span class="faan-name">대삼원<span class="faan-cn"> (大三元)</span></span></td><td class="faan-value">8</td><td class="faan-value">1,103</td><td class="faan-value">0.057%</td><td class="faan-value">0.3%</td><td class="faan-value">28.3</td></tr>
+                <tr><td><span class="faan-name">소사희<span class="faan-cn"> (小四喜)</span></span></td><td class="faan-value">6</td><td class="faan-value">402</td><td class="faan-value">0.021%</td><td class="faan-value">0.1%</td><td class="faan-value">10.6</td></tr>
+                <tr><td><span class="faan-name">청노두<span class="faan-cn"> (清老頭)</span></span></td><td class="faan-value">10</td><td class="faan-value">215</td><td class="faan-value">0.011%</td><td class="faan-value">0.054%</td><td class="faan-value">2.3</td></tr>
+                <tr><td><span class="faan-name">대사희<span class="faan-cn"> (大四喜)</span></span></td><td class="faan-value">13</td><td class="faan-value">109</td><td class="faan-value">0.006%</td><td class="faan-value">0.027%</td><td class="faan-value">3.3</td></tr>
+                <tr><td><span class="faan-name">구련보등<span class="faan-cn"> (九蓮寶燈)</span></span></td><td class="faan-value">13</td><td class="faan-value">101</td><td class="faan-value">0.005%</td><td class="faan-value">0.025%</td><td class="faan-value">3.0</td></tr>
+                <tr><td><span class="faan-name">스깡쯔<span class="faan-cn"> (十八羅漢)</span></span></td><td class="faan-value">13</td><td class="faan-value">2</td><td class="faan-value">0.000%</td><td class="faan-value">0.001%</td><td class="faan-value">0.1</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>보너스: 얼마나 자주 나오나</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-bonus">
+              <thead><tr><th>보너스</th><th>판</th><th>화료</th><th>화료 중 비율</th></tr></thead>
+              <tbody>
+                <tr><td><span class="faan-name">쯔모<span class="faan-cn"> (自摸)</span></span></td><td class="faan-value">1</td><td class="faan-value">376,300</td><td class="faan-value">28.9%</td></tr>
+                <tr><td><span class="faan-name">정계<span class="faan-cn"> (正季)</span></span></td><td class="faan-value">1</td><td class="faan-value">280,749</td><td class="faan-value">21.6%</td></tr>
+                <tr><td><span class="faan-name">정화<span class="faan-cn"> (正花)</span></span></td><td class="faan-value">1</td><td class="faan-value">280,394</td><td class="faan-value">21.5%</td></tr>
+                <tr><td><span class="faan-name">꽃패 없음<span class="faan-cn"> (無花)</span></span></td><td class="faan-value">1</td><td class="faan-value">245,850</td><td class="faan-value">18.9%</td></tr>
+                <tr><td><span class="faan-name">멘젠<span class="faan-cn"> (門前清)</span></span></td><td class="faan-value">1</td><td class="faan-value">211,995</td><td class="faan-value">16.3%</td></tr>
+                <tr><td><span class="faan-name">해저로월<span class="faan-cn"> (海底撈月)</span></span></td><td class="faan-value">1</td><td class="faan-value">26,022</td><td class="faan-value">2.0%</td></tr>
+                <tr><td><span class="faan-name">영상개화<span class="faan-cn"> (槓上開花)</span></span></td><td class="faan-value">1</td><td class="faan-value">5,556</td><td class="faan-value">0.43%</td></tr>
+                <tr><td><span class="faan-name">춘하추동<span class="faan-cn"> (四季齊)</span></span></td><td class="faan-value">2</td><td class="faan-value">3,313</td><td class="faan-value">0.25%</td></tr>
+                <tr><td><span class="faan-name">매난국죽<span class="faan-cn"> (四花齊)</span></span></td><td class="faan-value">2</td><td class="faan-value">3,078</td><td class="faan-value">0.24%</td></tr>
+                <tr><td><span class="faan-name">칠창일<span class="faan-cn"> (七搶一)</span></span></td><td class="faan-value">5</td><td class="faan-value">2,506</td><td class="faan-value">0.19%</td></tr>
+                <tr><td><span class="faan-name">창깡<span class="faan-cn"> (搶槓)</span></span></td><td class="faan-value">1</td><td class="faan-value">1,546</td><td class="faan-value">0.12%</td></tr>
+                <tr><td><span class="faan-name">깡상깡<span class="faan-cn"> (槓上槓)</span></span></td><td class="faan-value">8</td><td class="faan-value">88</td><td class="faan-value">0.0068%</td></tr>
+                <tr><td><span class="faan-name">팔선과해<span class="faan-cn"> (八仙過海)</span></span></td><td class="faan-value">13</td><td class="faan-value">24</td><td class="faan-value">0.0018%</td></tr>
+                <tr><td><span class="faan-name">지화<span class="faan-cn"> (地糊)</span></span></td><td class="faan-value">13</td><td class="faan-value">17</td><td class="faan-value">0.0013%</td></tr>
+                <tr><td><span class="faan-name">천화<span class="faan-cn"> (天糊)</span></span></td><td class="faan-value">13</td><td class="faan-value">6</td><td class="faan-value">0.0005%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="faan-block">
+          <h3>화료까지 걸리는 차례 수</h3>
+          <div class="faan-table-wrap stats-table-wrap">
+            <table class="faan-table stats-table stats-turns">
+              <thead><tr><th>차례</th><th>화료</th><th>화료당 판</th><th>화료당 점수</th><th>쯔모 비율</th></tr></thead>
+              <tbody>
+                <tr><td class="faan-name">0~8</td><td class="faan-value">5.0%</td><td class="faan-value">4.10</td><td class="faan-value">161</td><td class="faan-value">36.6%</td></tr>
+                <tr><td class="faan-name">9~11</td><td class="faan-value">9.6%</td><td class="faan-value">4.77</td><td class="faan-value">338</td><td class="faan-value">32.3%</td></tr>
+                <tr><td class="faan-name">12~14</td><td class="faan-value">18.7%</td><td class="faan-value">5.27</td><td class="faan-value">508</td><td class="faan-value">29.5%</td></tr>
+                <tr><td class="faan-name">15~17</td><td class="faan-value">26.6%</td><td class="faan-value">5.71</td><td class="faan-value">714</td><td class="faan-value">28.3%</td></tr>
+                <tr><td class="faan-name">18~20</td><td class="faan-value">27.4%</td><td class="faan-value">6.10</td><td class="faan-value">957</td><td class="faan-value">28.8%</td></tr>
+                <tr><td class="faan-name">21 이상</td><td class="faan-value">12.7%</td><td class="faan-value">6.43</td><td class="faan-value">930</td><td class="faan-value">22.6%</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAYOUT -->
+    <section id="payout" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">판에서 점수로</h2>
+        </div>
+        <p class="points-lead">가장 흔한 두 가지 방법으로 판을 점수로 바꾸는 법.</p>
+        <div class="payout-table">
+          <div class="faan-table-wrap">
+            <table class="faan-table payout-faan-table">
+              <colgroup>
+                <col class="payout-col">
+                <col class="payout-col">
+                <col class="payout-col">
+              </colgroup>
+              <thead>
+                <tr>
+                  <th>판</th>
+                  <th>하프 스파이시</th>
+                  <th>풀 스파이시</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="faan-value payout-faan-num">3</td><td class="faan-value">8</td><td class="faan-value">8</td></tr>
+                <tr><td class="faan-value payout-faan-num">4</td><td class="faan-value">16</td><td class="faan-value">16</td></tr>
+                <tr><td class="faan-value payout-faan-num">5</td><td class="faan-value">24</td><td class="faan-value">32</td></tr>
+                <tr><td class="faan-value payout-faan-num">6</td><td class="faan-value">32</td><td class="faan-value">64</td></tr>
+                <tr><td class="faan-value payout-faan-num">7</td><td class="faan-value">48</td><td class="faan-value">128</td></tr>
+                <tr><td class="faan-value payout-faan-num">8</td><td class="faan-value">64</td><td class="faan-value">256</td></tr>
+                <tr><td class="faan-value payout-faan-num">9</td><td class="faan-value">96</td><td class="faan-value">512</td></tr>
+                <tr><td class="faan-value payout-faan-num">10</td><td class="faan-value">128</td><td class="faan-value">1,024</td></tr>
+                <tr><td class="faan-value payout-faan-num">11</td><td class="faan-value">192</td><td class="faan-value">2,048</td></tr>
+                <tr><td class="faan-value payout-faan-num">12</td><td class="faan-value">256</td><td class="faan-value">4,096</td></tr>
+                <tr><td class="faan-value payout-faan-num">13</td><td class="faan-value faan-limit">384</td><td class="faan-value faan-limit">8,192</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <p class="points-note"><em>쯔모</em>면 상대 각자가 화료한 사람에게 기본 점수를 냅니다. 일부 규칙에서는 <em>쯔모</em>일 때 각자 기본 점수의 절반을 냅니다. <em>론</em>이면 화료패를 버린 사람이 기본 점수를 냅니다. 정확한 판 상한과 나누어 내는 방식은 테이블 규칙입니다.</p>
+      </div>
+    </section>
+    <!-- FAQ: the same questions and answers as the FAQPage in the JSON-LD above, which must match what the page shows. -->
+    <section id="faq" class="points-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2 class="section-heading">자주 묻는 질문</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>홍콩 마작에서 판이란 무엇인가요?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">판(番)은 홍콩 마작의 점수 단위입니다. 화료한 손패는 혼일색·청일색, 또이또이, 삼원패, 특수 역 같은 패턴으로 판을 얻습니다. 모은 판은 다른 사람들이 내는 점수나 칩으로 바뀝니다.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>마작에서 화료하려면 몇 판이 필요한가요?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">홍콩 테이블은 대부분 최소 3판이 있어야 화료를 선언할 수 있지만, 최소 1판이나 0판(계호)으로 하는 곳도 있습니다. 시작하기 전에 꼭 최소 판수를 확인하세요.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>홍콩 마작에서 상한 손이란 무엇인가요?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">만관 역은 가장 높은 지급액, 보통 13판을 받습니다. 국사무쌍, 대사희, 구련보등, 스깡쯔 등이 있습니다.</div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-question" data-evt="faq_question_click" data-loc="points_faq"><span>마작 점수는 판에서 어떻게 계산하나요?</span><svg class="faq-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <div class="faq-answer">판은 두 배씩 늘어나는 표로 점수가 됩니다. 최소 3판부터 1판이 늘 때마다 기본 지급액이 대략 두 배가 되며, 테이블 상한에서 멈춥니다.</div>
+          </details>
+        </div>
+        <!-- The same banner as the end of the rules page. The class points-cta stays: js/points-guide.js reports this button's views and clicks (points_cta_view, points_cta_click). -->
+        <aside class="guide-cta points-cta" aria-label="마작 하기">
+          <p class="guide-cta-title">온라인으로 마작 하기</p>
+          <p>어떤 기기에서든 할 수 있게 만들었습니다.</p>
+          <a href="/ko/play-mahjong/" class="btn btn-primary">무료로 하기</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <picture>
+          <source srcset="/assets/logo.webp" type="image/webp">
+          <img src="/assets/logo.png" alt="" class="footer-logo" width="40" height="42" loading="lazy" decoding="async" draggable="false">
+        </picture>
+        <span>Lucky Cat Mahjong</span>
+      </div>
+      <p class="footer-links footer-guides"><a href="/ko/play-mahjong/" class="footer-link" data-evt="play_link_footer" data-loc="footer" data-label="Play Mahjong">마작 하기</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/how-to-play-mahjong/" class="footer-link" data-evt="rules_link_footer" data-loc="footer" data-label="Mahjong Rules">규칙</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/hong-kong-mahjong/" class="footer-link" data-evt="points_link_footer" data-loc="footer" data-label="Points Guide">점수 가이드</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ko/mahjong-personality-quiz/" class="footer-link" data-evt="quiz_link_footer" data-loc="footer" data-label="Personality Quiz">성격 테스트</a></p>
+      <p class="footer-links footer-languages"><a href="/hong-kong-mahjong-scoring/" class="footer-link" lang="en-US" hreflang="en" data-evt="language_link_footer" data-loc="footer">English</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hk/hong-kong-mahjong/" class="footer-link" lang="zh-HK" hreflang="zh-HK" data-evt="language_link_footer" data-loc="footer">中文(香港)</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/zh-hans/hong-kong-mahjong/" class="footer-link" lang="zh-Hans" hreflang="zh-Hans" data-evt="language_link_footer" data-loc="footer">简体中文</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ja/hong-kong-mahjong/" class="footer-link" lang="ja" hreflang="ja" data-evt="language_link_footer" data-loc="footer">日本語</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/vi/cach-tinh-diem-mat-chuoc-hong-kong/" class="footer-link" lang="vi" hreflang="vi" data-evt="language_link_footer" data-loc="footer">Tiếng Việt</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/id/poin-mahjong-hongkong/" class="footer-link" lang="id" hreflang="id" data-evt="language_link_footer" data-loc="footer">Bahasa Indonesia</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ms/mata-mahjong-hong-kong/" class="footer-link" lang="ms" hreflang="ms" data-evt="language_link_footer" data-loc="footer">Bahasa Melayu</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/km/hong-kong-mahjong/" class="footer-link" lang="km" hreflang="km" data-evt="language_link_footer" data-loc="footer">ខ្មែរ</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/ar/hong-kong-mahjong/" class="footer-link" lang="ar" hreflang="ar" data-evt="language_link_footer" data-loc="footer">العربية</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/es/puntos-mahjong-hong-kong/" class="footer-link" lang="es" hreflang="es" data-evt="language_link_footer" data-loc="footer">Español</a></p>
+      <p class="footer-links"><a href="/terms-and-conditions/" class="footer-link" data-evt="terms_link_footer" data-loc="footer">Terms and Conditions</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/privacy-policy/" class="footer-link" data-evt="privacy_link_footer" data-loc="footer">Privacy Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><a href="/refund-policy/" class="footer-link" data-evt="refund_link_footer" data-loc="footer">Refund Policy</a><span class="footer-links-sep" aria-hidden="true">|</span><button type="button" data-evt="cookie_settings_footer" data-loc="footer" class="footer-link js-cookie-settings">Cookie Settings</button></p>
+      <p class="footer-copy">&copy; <span id="year"></span> Lucky Cat Mahjong</p>
+    </div>
+  </footer>
+
+</body>
+</html>

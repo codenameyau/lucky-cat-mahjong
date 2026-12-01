@@ -1,58 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+       >
   <url>
     <loc>https://luckycatmahjong.com/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
     <image:image>
       <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
       <image:title>Lucky Cat Mahjong</image:title>
-      <image:caption>Lucky Cat Mahjong: play free mahjong online, join mahjong events in NYC, and learn mahjong in a workshop or private lesson</image:caption>
+      <image:caption>Play free mahjong online. Mahjong events, lessons, and workshops in NYC.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
     <image:image>
       <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
       <image:title>Free Mahjong Game</image:title>
-      <image:caption>Play free mahjong online in your browser, with a coach that teaches you mahjong points and helps you win more hands</image:caption>
+      <image:caption>Play free mahjong online with a coach that teaches you how to play with points and helps you win more often</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/how-to-play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
     <image:image>
       <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
       <image:title>Hong Kong Mahjong Rules</image:title>
@@ -60,18 +36,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://luckycatmahjong.com/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <loc>https://luckycatmahjong.com/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
     <image:image>
       <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
       <image:title>Which Mahjong Tile Are You? Free Mahjong Personality Quiz</image:title>
@@ -79,8 +47,68 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luckycatmahjong.com/zh-hk/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/zh-hans/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ja/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ko/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/vi/trac-nghiem-tinh-cach-mat-chuoc/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/id/kuis-kepribadian-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ms/kuiz-personaliti-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/km/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ar/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/es/test-de-personalidad-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
     <loc>https://luckycatmahjong.com/events/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.75</priority>
     <image:image>
@@ -90,18 +118,54 @@
     </image:image>
   </url>
   <url>
+    <loc>https://luckycatmahjong.com/mahjong-lessons-nyc/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
+      <image:title>Mahjong Lessons in NYC</image:title>
+      <image:caption>Private mahjong lessons in New York City for groups of 4 to 8</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/mahjong-office-workshops-nyc/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
+      <image:title>Office Mahjong Workshops in NYC</image:title>
+      <image:caption>Corporate and office mahjong workshops for team building in New York City</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/mahjong-events-nyc/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
+      <image:title>Mahjong Events in NYC</image:title>
+      <image:caption>Mahjong community events, parties and pop-up events in New York City. Plan your next event with us.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/mahjong-collaborations/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
+      <image:title>Mahjong Collaborations in NYC</image:title>
+      <image:caption>Mahjong brand pop-ups, collaborations and sponsorships in New York City</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://luckycatmahjong.com/hong-kong-mahjong-scoring/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
     <image:image>
       <image:loc>https://luckycatmahjong.com/assets/logo.png</image:loc>
       <image:title>Mahjong Points Guide</image:title>
@@ -110,17 +174,9 @@
   </url>
   <url>
     <loc>https://luckycatmahjong.com/community/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
     <image:image>
       <image:loc>https://luckycatmahjong.com/media/2026-08-25/1c4f25f2-0246-4c40-9ef8-55fce892280b.webp</image:loc>
       <image:title>August 2026 Mahjong Tournament (Invitational)</image:title>
@@ -194,523 +250,319 @@
   </url>
   <url>
     <loc>https://luckycatmahjong.com/id/komunitas/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.42</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hk/community/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.42</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hans/community/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.42</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ja/community/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.42</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ko/community/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.42</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/vi/cong-dong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.42</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/es/comunidad/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.42</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/km/community/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.42</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ar/community/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.42</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ms/komuniti/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.42</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/community/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/community/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/community/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/komunitas/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/komuniti/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cong-dong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/community/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/id/main-mahjong-online/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.57</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/id/poin-mahjong-hongkong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.54</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/id/cara-bermain-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.54</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.54</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ja/hong-kong-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.54</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ko/hong-kong-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.54</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.54</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/es/puntos-mahjong-hong-kong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.54</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/km/hong-kong-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.54</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ar/hong-kong-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.54</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.54</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/hong-kong-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/poin-mahjong-hongkong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/mata-mahjong-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-tinh-diem-mat-chuoc-hong-kong/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/hong-kong-mahjong-scoring/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ja/how-to-play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ko/how-to-play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.51</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/es/como-jugar-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.51</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/km/how-to-play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.51</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ar/how-to-play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.51</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ms/cara-main-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/how-to-play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/cara-bermain-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/cara-main-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/cach-choi-mat-chuoc/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/how-to-play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hk/play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.57</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hans/play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.57</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ja/play-mahjong/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.57</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ko/play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.57</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/vi/choi-mat-chuoc-online/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.57</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/es/jugar-mahjong-online/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.57</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/km/play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.57</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ar/play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.57</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ms/main-mahjong-online/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.57</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/play-mahjong/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/main-mahjong-online/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/choi-mat-chuoc-online/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/play-mahjong/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/id/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hk/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/zh-hans/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ja/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ko/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/vi/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/es/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/km/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/ar/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ms/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/"/>
-  </url>
-  <url>
-    <loc>https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.48</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-  </url>
-  <url>
-    <loc>https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.48</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-  </url>
-  <url>
-    <loc>https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.48</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-  </url>
-  <url>
-    <loc>https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.48</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-  </url>
-  <url>
-    <loc>https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.48</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-  </url>
-  <url>
-    <loc>https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/</loc>
-    <lastmod>2026-11-25</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.48</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://luckycatmahjong.com/zh-hk/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://luckycatmahjong.com/zh-hans/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://luckycatmahjong.com/ja/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="id" href="https://luckycatmahjong.com/id/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="ms" href="https://luckycatmahjong.com/ms/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://luckycatmahjong.com/vi/which-mahjong-tiles-are-you/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://luckycatmahjong.com/which-mahjong-tiles-are-you/"/>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/privacy-policy/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/terms-and-conditions/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://luckycatmahjong.com/refund-policy/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>

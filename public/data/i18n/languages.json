@@ -1,0 +1,13 @@
+[
+  { "code": "en", "label": "EN", "name": "English", "htmlLang": "en-US", "pageLang": "en-US", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "US" },
+  { "code": "zh-hk", "label": "繁中", "name": "繁體中文（香港）", "htmlLang": "zh-HK", "pageLang": "zh-HK", "cjk": true, "sentenceGap": "", "rtl": false, "flag": "HK" },
+  { "code": "zh", "label": "简中", "name": "简体中文", "htmlLang": "zh-CN", "pageLang": "zh-Hans", "cjk": true, "sentenceGap": "", "rtl": false, "flag": "CN" },
+  { "code": "ja", "label": "日本語", "name": "日本語", "htmlLang": "ja", "pageLang": "ja", "cjk": true, "sentenceGap": "", "rtl": false, "flag": "JP" },
+  { "code": "ko", "label": "한국어", "name": "한국어", "htmlLang": "ko", "pageLang": "ko", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "KR" },
+  { "code": "id", "label": "ID", "name": "Bahasa Indonesia", "htmlLang": "id", "pageLang": "id", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "ID" },
+  { "code": "ms", "label": "MS", "name": "Bahasa Melayu", "htmlLang": "ms", "pageLang": "ms", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "MY" },
+  { "code": "vi", "label": "VI", "name": "Tiếng Việt", "htmlLang": "vi", "pageLang": "vi", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "VN" },
+  { "code": "km", "label": "ខ្មែរ", "name": "ខ្មែរ", "htmlLang": "km", "pageLang": "km", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "KH" },
+  { "code": "ar", "label": "عربي", "name": "العربية", "htmlLang": "ar", "pageLang": "ar", "cjk": false, "sentenceGap": " ", "rtl": true, "flag": "AE" },
+  { "code": "es", "label": "ES", "name": "Español", "htmlLang": "es", "pageLang": "es", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "ES" }
+]
