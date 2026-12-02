@@ -146,8 +146,6 @@
     "Beta": "베타",
     "Who plays what": "누가 어떤 전략을 쓰나",
     "Coach": "코치",
-    "See details": "자세히 보기",
-    "Hide details": "간단히 보기",
     "Not in use this game.": "이번 게임에서는 쓰지 않아요.",
     "the coach": "코치",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "컴퓨터 플레이어는 게임마다 무작위로 전략을 하나씩 받아요. 테이블의 전략을 누르면 그 전략이 코치가 되고, 그 선택은 저장돼요.",
@@ -771,11 +769,11 @@
       "summary": "{name|josa:은} 1, 9, 자패로 손을 만들어요: 국사무쌍, 그 패들의 커쯔나 쌍, 스안커, 치또이쯔, 그리고 예비로 혼일색이에요. 목표는 더 자주 화료하는 것이지만, 그래도 그 손들을 먼저 노려요. 배패마다 가장 값진 손을 고르는데, 큰 손보다 완성하기 쉬운 손을 더 높이 쳐요. 손이 정해지고 나면 다른 목표로 바꾸지 않고 그 목표를 지켜요. 수패를 버릴 때는 상대들이 원하지 않는 한 가지 무늬만 남기고, 국 후반에는 한 번 그 무늬의 혼일색으로 바꿀 수도 있어요. 어떤 패를 버릴지, 어떤 퐁과 깡을 할지는 신경망이 골라요.",
       "details": [
         "국마다 목표를 하나 고르고 차례마다 다시 확인해요: 국사무쌍; 1, 9, 자패의 커쯔(혼노두, 청노두, 자일색); 같은 손의 쌍 버전; 치또이쯔; 또는 어떤 패로든 스안커. 평균 점수가 가장 높은 것을 고르는데, 손이 주는 점수와 완성 확률(아직 살아 있는 패와 남은 뽑기)로 계산해요. 확률을 점수보다 더 높이 쳐서, 더 작아도 완성하기 쉬운 손이 앞설 수 있어요.",
-        "목표를 지켜요. 패를 두 장 버리기 전에는 다른 목표가 1.6배 값져야 목표를 넘겨받고, 그 뒤에는 3배 값지면서 텐파이에 2장 더 가까워야 해요. 국사무쌍은 한번 목표가 되면 텐파이까지 3장 이하로 남아 있는 동안 계속 유지해요.",
-        "혼일색 예비: 수패를 버릴 때 한 가지 무늬만 남기고 나머지 두 무늬를 먼저 버려요. 가장 도움이 되는 무늬를 남기는데, 그 무늬에서 자기가 가진 패와 왼쪽·오른쪽 플레이어가 보여 주는 패를 봐요. 그들이 버리는 무늬는 원하지 않는 무늬이고, 남기거나 울어 두는 무늬는 원하는 무늬예요. 패를 두 장 버린 뒤에는 그 무늬의 혼일색(그 무늬와 자패)이 지금 목표의 0.7배 이상 값지면 목표가 되고, 만들 수 있는 동안은 계속 그 목표를 지켜요.",
+        "목표를 지켜요. 패를 처음 한 장 버리기 전에는 다른 목표가 2배 값져야 목표를 넘겨받고, 그 뒤에는 4배 값지면서 텐파이에 2장 더 가까워야 해요. 국사무쌍은 한번 목표가 되면 텐파이까지 3장 이하로 남아 있는 동안 계속 유지해요.",
+        "혼일색 예비: 수패를 버릴 때 한 가지 무늬만 남기고 나머지 두 무늬를 먼저 버려요. 가장 도움이 되는 무늬를 남기는데, 그 무늬에서 자기가 가진 패와 왼쪽·오른쪽 플레이어가 보여 주는 패를 봐요. 그들이 버리는 무늬는 원하지 않는 무늬이고, 남기거나 울어 두는 무늬는 원하는 무늬예요. 패를 한 장 버린 뒤에는 그 무늬의 혼일색(그 무늬와 자패)이 지금 목표의 0.7배 이상 값지면 목표가 되고, 만들 수 있는 동안은 계속 그 목표를 지켜요.",
         "1, 9, 자패는 다른 모든 목표의 중심이에요. 가장 오래 남고, 그 쌍은 머리나 퐁이 돼요. 목표에 쓸 수 없는 패는 국 후반에 안전하게 칠 때도 먼저 버려요. 치또이쯔와 스안커에서는 외톨이 패를 먼저 버리고, 어떤 패든 쌍과 퐁은 남겨요.",
         "치는 절대 하지 않아요. 목표가 1, 9, 자패의 커쯔일 때는 그 패를 퐁이나 깡하고, 혼일색에서는 그 무늬의 패나 자패를 해요. 국사무쌍, 쌍 손, 스안커에서는 화료패 말고는 아무것도 가져오지 않아요. 버림패로 퐁하는 일은 드물어요. 패스보다 분명히 값질 때만 해요.",
-        "목표는 더 많은 손을 화료하는 것이고, 그래도 국사무쌍과 1, 9, 자패의 손을 먼저 노려요. 완성 쪽으로 크게 기울어요. 선택마다 점수에 화료 확률 보너스(확실한 화료면 3,000점)가 붙어서, 못 만들 가능성이 큰 더 큰 손보다 완성할 수 있는 손을 자주 골라요."
+        "목표는 더 많은 손을 화료하는 것이고, 그래도 국사무쌍과 1, 9, 자패의 손을 먼저 노려요. 완성 쪽으로 크게 기울어요. 선택마다 점수에 화료 확률 보너스(확실한 화료면 5,000점)가 붙어서, 못 만들 가능성이 큰 더 큰 손보다 완성할 수 있는 손을 자주 골라요."
       ]
     }
   },
@@ -935,6 +933,7 @@
     "Most Points": "최고 점수",
     "Win Streak": "연속 화료",
     "Total Wins": "총 화료 수",
+    "Achievements": "업적",
     "Achievements and leaderboards. Off: nothing is sent.": "업적과 리더보드. 끄면 아무것도 보내지 않아요.",
     "Game data": "게임 데이터",
     "Gameplay": "게임 플레이",
@@ -964,7 +963,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee는 뉴욕시 출신의 소프트웨어 엔지니어이자 마작 강사예요. 백엔드 시스템, 프런트엔드 웹 애플리케이션, 모바일 앱을 만들고, AI 모델을 설계하고 훈련하기도 해요. 게임을 설계하고 개발하며 사람들을 한자리에 모으는 일도 무척 좋아해요. 사용자 경험을 완벽하게 다듬는 데 큰 정성을 쏟아요.",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong은 누구나 홍콩 마작을 배우고 즐길 수 있도록 도와요. 컴퓨터 플레이어 세 명과 전체 게임을 하고, 하는 동안 코치가 수를 추천해 주며, 처음에는 짧은 레슨도 있어요. 앱은 무료이고 오프라인에서도 할 수 있어요.",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "오프라인 행사에도 놀러 오세요. 지역 가게들과 함께 특별하고 기억에 남는 마작 팝업 경험을 만들어요.",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "“가장 단단한 인연은 패 한 장 한 장으로 쌓여 가요.” — Jorge, Lucky Cat Mahjong 창립자",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“가장 단단한 인연은 패 한 장 한 장으로 쌓여 가요.” — Jorge, Lucky Cat 창립자",
+    "About Lucky Cat Mahjong": "Lucky Cat Mahjong 소개",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "음악: Kevin MacLeod(incompetech.com), Creative Commons: By Attribution 4.0 라이선스에 따라 사용해요."
   }
 }

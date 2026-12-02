@@ -147,8 +147,6 @@
     "Beta": "测试版",
     "Who plays what": "谁用什么策略",
     "Coach": "教练",
-    "See details": "查看详情",
-    "Hide details": "收起详情",
     "Not in use this game.": "本场未使用。",
     "the coach": "教练",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "每场游戏，每个电脑玩家都会随机得到一种策略。点击牌桌上的一种策略，把它设为你的教练，这个选择会被保存。",
@@ -745,11 +743,11 @@
       "summary": "{name} 用 1、9 和字牌做牌：十三幺、这些牌的刻子或对子、门清对对胡和七对子，并以混一色作后备。它的目标是胡得更多，但仍先做这些牌。每一局它挑最值钱的那副牌，胡牌机会比牌的大小更重要，牌局定下来以后它守住目标，不轻易换。打数牌时它留一门花色，也就是上下家都不要的那门；牌局后段它可能换一次，改做这门花色的混一色。打哪张牌、碰哪些、杠哪些由神经网络决定。",
       "details": [
         "每一局它挑一个目标，并每轮重新检查：十三幺；1、9 和字牌的刻子（混老头、清老头、字一色）；同样牌型的对子版本；七对子；或任意牌的门清对对胡。它挑平均得分最高的那个，按这副牌的分数和做成的机会来算（还没出现的牌和剩下的摸牌次数）。机会比分数更重要，所以更容易做成的小一点的牌可能排在前面。",
-        "它守住目标。打出两张牌之前，另一个目标要值 1.6 倍才换；之后要值 3 倍，并且离听牌近 2 张。十三幺一旦成为目标，只要离听牌不超过 3 张就一直做下去。",
-        "混一色后备：打数牌时，它留一门花色，先打另外两门。它留对它最有用的那门：自己手里这门的牌，加上上家和下家亮出来的情况。他们打出的花色是他们不要的；他们留着或吃碰的花色是他们要的。打出两张牌以后，这门花色的混一色（这门花色加字牌）值到当前目标的 0.7 倍时就成为目标，之后只要还做得成就一直做下去。",
+        "它守住目标。打出第一张牌之前，另一个目标要值 2 倍才换；之后要值 4 倍，并且离听牌近 2 张。十三幺一旦成为目标，只要离听牌不超过 3 张就一直做下去。",
+        "混一色后备：打数牌时，它留一门花色，先打另外两门。它留对它最有用的那门：自己手里这门的牌，加上上家和下家亮出来的情况。他们打出的花色是他们不要的；他们留着或吃碰的花色是他们要的。打出第一张牌以后，这门花色的混一色（这门花色加字牌）值到当前目标的 0.7 倍时就成为目标，之后只要还做得成就一直做下去。",
         "1、9 和字牌是其他每个目标的核心：它们留得最久，它们的对子会成为将或刻子。目标用不上的牌先打，即使牌局后段打安全牌时也一样。做七对子和门清对对胡时，这意味着单张先打，任意牌的对子和刻子都留着。",
         "它从不吃。目标是 1、9 和字牌的刻子时，它碰或杠这些牌；做混一色时，碰或杠这门花色的牌或字牌。做十三幺、对子牌型和门清对对胡时，它除了胡的那张，不要别人打出的任何牌。它很少碰别人的弃牌：只有碰明显比过更值钱时才碰。",
-        "它的目标：胡更多局，但仍先做十三幺和 1、9、字牌的大牌。它非常偏向把牌做成：每个选择的分数会按胡牌机会加分（必胡时加 3000 分），所以它常常选能做成的牌，而不是做不成的更大的牌。"
+        "它的目标：胡更多局，但仍先做十三幺和 1、9、字牌的大牌。它非常偏向把牌做成：每个选择的分数会按胡牌机会加分（必胡时加 5000 分），所以它常常选能做成的牌，而不是做不成的更大的牌。"
       ]
     }
   },
@@ -909,6 +907,7 @@
     "Most Points": "最高分",
     "Win Streak": "连胡",
     "Total Wins": "总胡牌数",
+    "Achievements": "成就",
     "Achievements and leaderboards. Off: nothing is sent.": "成就和排行榜。关闭时不发送任何内容。",
     "Game data": "游戏数据",
     "Gameplay": "游戏",
@@ -938,7 +937,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee 是来自纽约市的软件工程师和麻将老师。他开发后端系统、前端网页应用和手机应用，也设计和训练 AI 模型。Jorge 还热爱设计和开发游戏，喜欢把大家聚在一起。他非常重视打磨用户体验。",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong 帮助每个人学习和享受香港麻将。你可以和三位电脑玩家打一整场，一边打一边有教练提示，还有一节简短的入门课。本应用免费，离线也能玩。",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "欢迎来参加我们的线下活动，我们与本地商家合作，打造独特又难忘的麻将快闪体验。",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "“最牢固的情谊，往往是一张牌一张牌搭起来的。” — Jorge，Lucky Cat Mahjong 创始人",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“最牢固的情谊，往往是一张牌一张牌搭起来的。” — Jorge，Lucky Cat 创始人",
+    "About Lucky Cat Mahjong": "关于 Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "音乐：Kevin MacLeod (incompetech.com)，采用 Creative Commons: By Attribution 4.0 许可。"
   }
 }

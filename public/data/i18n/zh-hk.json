@@ -147,8 +147,6 @@
     "Beta": "測試版",
     "Who plays what": "邊個用咩打法",
     "Coach": "教練",
-    "See details": "睇詳情",
-    "Hide details": "收埋詳情",
     "Not in use this game.": "呢局冇人用。",
     "the coach": "教練",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "每局每個電腦玩家都會隨機分到一種打法。撳枱上一種打法，就揀佢做你嘅教練，呢個選擇會儲低。",
@@ -745,11 +743,11 @@
       "summary": "{name} 用一、九同字牌做牌：十三么、呢啲牌嘅碰或者對子、坎坎糊同七對子，並以混一色作後備。佢嘅目標係食多啲鋪糊，不過仍然先做呢啲牌。每一鋪佢揀當時最值錢嗰種牌，食糊機會比牌嘅大細更重要，牌局定咗型之後佢會守住目標，唔會輕易轉。打數牌嘅時候佢留一門花色，即係上家同下家都唔要嗰門；鋪尾佢可能轉多一次，改做呢門花色嘅混一色。打邊隻牌、碰邊啲、槓邊啲，由神經網絡決定。",
       "details": [
         "每一鋪佢揀一個目標，每一轉再檢查：十三么；一、九同字牌嘅碰（花么九、清么九、字一色）；同樣牌型嘅對子版本；七對子；或者任何牌嘅坎坎糊。佢揀平均得分最高嗰個，按呢副牌嘅分數同做成嘅機會嚟計（仲未出現嘅牌同剩低嘅摸牌次數）。機會比分數更重要，所以較易做成嘅細啲牌可能排前面。",
-        "佢會守住目標。打出兩隻牌之前，另一個目標要值 1.6 倍先轉；之後要值 3 倍，而且要近 2 隻叫糊。十三么一旦成為目標，只要差唔超過 3 隻叫糊，佢就一直做落去。",
-        "混一色後備：打數牌嘅時候，佢留一門花色，先打另外兩門。佢留對自己最有用嗰門：自己手上呢門嘅牌，加上上家同下家打出嚟嘅情況。佢哋打出嘅花色係佢哋唔要嘅；佢哋留住或者碰上嘅花色係佢哋要嘅。打出兩隻牌之後，呢門花色嘅混一色（呢門花色加字牌）值到而家目標嘅 0.7 倍就成為目標，之後只要仲做得成就一直做落去。",
+        "佢會守住目標。打出第一隻牌之前，另一個目標要值 2 倍先轉；之後要值 4 倍，而且要近 2 隻叫糊。十三么一旦成為目標，只要差唔超過 3 隻叫糊，佢就一直做落去。",
+        "混一色後備：打數牌嘅時候，佢留一門花色，先打另外兩門。佢留對自己最有用嗰門：自己手上呢門嘅牌，加上上家同下家打出嚟嘅情況。佢哋打出嘅花色係佢哋唔要嘅；佢哋留住或者碰上嘅花色係佢哋要嘅。打出第一隻牌之後，呢門花色嘅混一色（呢門花色加字牌）值到而家目標嘅 0.7 倍就成為目標，之後只要仲做得成就一直做落去。",
         "一、九同字牌係其他每個目標嘅核心：佢哋留得最耐，佢哋嘅對子會變成眼或者碰。目標用唔着嘅牌先打，就算鋪尾打安全牌都係咁。做七對子同坎坎糊嘅時候，即係單隻先打，任何牌嘅對子同碰都留住。",
         "佢從來唔上。目標係一、九同字牌嘅碰嘅時候，佢會碰或者槓呢啲牌；做混一色嘅時候，就碰或者槓呢門花色嘅牌或者字牌。做十三么、對子牌型同坎坎糊嘅時候，除咗糊牌，佢乜牌都唔要。佢好少碰別人打出嘅牌：只有碰明顯比過更值錢先會碰。",
-        "佢嘅目標：食多啲鋪糊，不過仍然先做十三么同一、九、字牌嘅大牌。佢好傾向將牌做成：每個選擇嘅分數會按食糊機會加分（實食嘅話加 3,000 分），所以佢常常揀做得成嗰副牌，而唔揀好大但做唔成嗰副。"
+        "佢嘅目標：食多啲鋪糊，不過仍然先做十三么同一、九、字牌嘅大牌。佢好傾向將牌做成：每個選擇嘅分數會按食糊機會加分（實食嘅話加 5,000 分），所以佢常常揀做得成嗰副牌，而唔揀好大但做唔成嗰副。"
       ]
     }
   },
@@ -909,6 +907,7 @@
     "Most Points": "最高分",
     "Win Streak": "連續食糊",
     "Total Wins": "食糊總數",
+    "Achievements": "成就",
     "Achievements and leaderboards. Off: nothing is sent.": "成就同排行榜。關：乜都唔會傳送。",
     "Game data": "遊戲數據",
     "Gameplay": "遊戲",
@@ -938,7 +937,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee 係嚟自紐約嘅軟件工程師同麻雀導師。佢開發後端系統、前端網頁應用程式同手機 App，亦會設計同訓練 AI 模型。Jorge 仲好鍾意設計同開發遊戲，將大家聚埋一齊。佢好著重將用戶體驗做到完美。",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong 希望幫每個人學識同享受香港麻雀。你會同三個電腦玩家打完整一局，一路打一路有教練建議點出牌，開頭仲有一課簡短教學。App 免費，冇網都玩得。",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "嚟參加我哋嘅實體活動啦！我哋同本地商戶合作，打造獨特又難忘嘅麻雀快閃體驗。",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "「最牢固嘅連繫，往往係一隻牌一隻牌咁砌出嚟。」— Jorge，Lucky Cat Mahjong 創辦人",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "「最牢固嘅連繫，往往係一隻牌一隻牌咁砌出嚟。」— Jorge，Lucky Cat 創辦人",
+    "About Lucky Cat Mahjong": "關於 Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "音樂：Kevin MacLeod（incompetech.com），按 Creative Commons: By Attribution 4.0 授權使用。"
   }
 }

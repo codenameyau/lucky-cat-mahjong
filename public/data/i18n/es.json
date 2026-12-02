@@ -16,7 +16,7 @@
     "Saved replays": "Repeticiones guardadas",
     "Replay Analysis": "Análisis de la repetición",
     "Resume": "Continuar",
-    "Coach settings": "Ajustes del entrenador",
+    "Coach settings": "Configuración del entrenador",
     "Keyboard shortcuts": "Atajos de teclado",
     "View replay": "Ver repetición",
     "View Analysis": "Ver análisis",
@@ -86,7 +86,7 @@
     "At the beginning, every player announces and sets aside every flower and season tile they drew, starting with the player sitting in East.": "Al principio, cada jugador anuncia y aparta todas las fichas de flor y de estación que robó, empezando por el jugador sentado en el Este.",
     "Both have the number 1, and you sit on East, seat number 1, so they match your seat and each scores 1 faan: +2 faan.": "Las dos tienen el número 1, y tú estás en el Este, el asiento número 1, así que corresponden a tu asiento y cada una suma 1 faan: +2 faan.",
     "Press Replace flowers. They go in front of you face up, and you draw a new tile for each from the end of the wall.": "Presiona Reponer flores. Quedan boca arriba delante de ti, y por cada una robas una ficha nueva del final del muro.",
-    "The player on East always goes first. That's you! Players take turns going counter-clockwise and drawing tiles clockwise.": "El jugador del Este siempre empieza. ¡Ese eres tú! Los turnos van en sentido antihorario y las fichas se roban en sentido horario.",
+    "The player on East always goes first. That's you! Players take turns going counter-clockwise and drawing tiles clockwise.": "El jugador del Este siempre empieza. ¡Ese eres tú! Los turnos van en sentido contrario a las manecillas del reloj y las fichas se roban en el sentido de las manecillas.",
     "The tiles in your hand are concealed: only you see them. Click Rules at the top to see every hand pattern and ways to score faan.": "Las fichas de tu mano están ocultas: solo tú las ves. Haz clic en Reglas, arriba, para ver todas las jugadas y las formas de sumar faan.",
     "We're going to learn the hand pattern for half flush, the most common way to win. Tap the 1 Character twice to discard it.": "Vamos a aprender la jugada Color Mixto, la forma más común de ganar. Toca dos veces el 1 de Caracteres para descartarlo.",
     "The player on your left threw 4 Bamboo. You hold 2 and 3 Bamboo, so you can make a chow: 3 tiles of one suit in a row.": "El jugador de tu izquierda descartó el 4 de Bambú. Tienes el 2 y el 3 de Bambú, así que puedes hacer un chow: 3 fichas seguidas del mismo palo.",
@@ -133,7 +133,7 @@
     "Close the results": "Cerrar los resultados",
     "Close the strategies": "Cerrar las estrategias",
     "Close Saved replays": "Cerrar Repeticiones guardadas",
-    "Close Coach settings": "Cerrar Ajustes del entrenador",
+    "Close Coach settings": "Cerrar Configuración del entrenador",
     "Close the keyboard shortcuts": "Cerrar los atajos de teclado",
     "Hand Patterns": "Jugadas de la mano",
     "Basics": "Básicas",
@@ -147,8 +147,6 @@
     "Beta": "Beta",
     "Who plays what": "Quién juega qué",
     "Coach": "Entrenador",
-    "See details": "Ver detalles",
-    "Hide details": "Ocultar detalles",
     "Not in use this game.": "No se usa en esta partida.",
     "the coach": "el entrenador",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "Cada jugador de la computadora recibe una estrategia al azar en cada partida. Haz clic en una estrategia de la mesa para que sea tu entrenador; esa elección se guarda.",
@@ -206,8 +204,8 @@
     "Notes": "Notas",
     "Close the notes": "Cerrar las notas",
     "Points": "Puntos",
-    "Chance to win": "Probabilidad de ganar",
-    "Coach score:": "Nota del entrenador:",
+    "Chance to win": "Prob. de ganar",
+    "Coach score:": "Calificación:",
     "Tier": "Nivel",
     "Feedback on your moves shows here.": "Aquí aparecen los comentarios sobre tus jugadas.",
     "Turn your phone upright to play.": "Pon tu celular en vertical para jugar.",
@@ -591,7 +589,7 @@
     ],
     "usualCall": "Lo habitual aquí sería {move|move}, pero el modelo espera menos de esa jugada.",
     "readReady": "Calcula que {seat|in:seats} tiene la mano lista ({p|pct} de probabilidad).",
-    "readDeal": "Calcula que esta ficha tiene {p|chance} de probabilidad de darle la victoria a alguien ahora mismo.",
+    "readDeal": "Calcula que esta ficha tiene {p|chance} de probabilidad de darle la victoria a alguien en este momento.",
     "readHand": "Si ganas, espera {hand|hand} ({p|pct} de probabilidad).",
     "great": "Gran descarte.",
     "good": "Buen descarte.",
@@ -850,7 +848,7 @@
       "."
     ],
     "callWouldReady": [
-      "Un {kind} {tile|del} te deja la mano lista tras el descarte (tu mano estaba {steps|steps})",
+      "Un {kind} {tile|del} te deja la mano lista después del descarte (tu mano estaba {steps|steps})",
       { "if": "opens", "then": ", pero abre tu mano y pierdes el faan de \u0001Mano Oculta\u0002" },
       "."
     ],
@@ -926,7 +924,7 @@
     "Win on Last Tile": { "desc": "Ganar con la última ficha del muro", "note": "El 2 de Círculos era la última ficha del muro." },
     "Robbing the Kong": { "desc": "Ganar con una ficha que se agrega a un kong", "note": "Alguien agregó un 2 de Círculos a su pung, y tú te lo llevaste." },
     "Win by Kong": { "desc": "Ganar con la ficha de reposición de un kong", "note": "Con tu kong de Dragón Blanco robaste el 2 de Círculos." },
-    "Win by Double Kong": { "desc": "Ganar tras dos kongs seguidos", "note": "La ficha del primer kong formó un segundo kong, y con ese robaste la ficha ganadora." },
+    "Win by Double Kong": { "desc": "Ganar después de dos kongs seguidos", "note": "La ficha del primer kong formó un segundo kong, y con ese robaste la ficha ganadora." },
     "Heavenly Hand": { "desc": "El repartidor gana con el reparto", "note": "Eres el repartidor y tus primeras 14 fichas ya ganan." },
     "Earthly Hand": { "desc": "Ganar con el primer descarte del repartidor", "note": "El primerísimo descarte del repartidor completa tu mano." },
     "No Flowers": { "desc": "Sin flores ni estaciones" },
@@ -946,7 +944,7 @@
         "Con el viento del asiento o de la ronda, o con la flor del asiento, la mano ya tiene faan, así que juega rápido. También cuenta las victorias con la última ficha y con un kong para llegar al mínimo de 3 faan.",
         "Si en sus primeros 8 turnos tiene 8 fichas de una mano de 7 faan o más (Color Puro, Trece Huérfanos, Nueve Puertas, Todo Honores, Todo Terminales, Cuatro Vientos Mayores, Tres Dragones Mayores o Huérfanos Mixtos), se aferra a esa mano y guarda esas fichas hasta que ya no se pueda ganar.",
         "Guarda las fichas de honor todo lo que puede. Primero se van las fichas numeradas que no lo alejan de estar listo, luego las fichas de honor sueltas, y las parejas de honor son las que más aguanta. Una ficha de honor suelta cuyas otras tres copias ya están en la mesa es la primera de todas en irse.",
-        "Al principio mantiene la mano oculta, salvo que un canto lo deje a dos o tres fichas de estar listo y pueda ganar rápido; entonces prefiere los pungs a los chows. Rara vez hace chow pronto, hasta saber si el jugador anterior le está pasando fichas o las necesita. Siempre hace pung de dragones y de vientos que puntúan, salvo que vaya por Trece Huérfanos.",
+        "Al principio mantiene la mano oculta, salvo que un canto lo deje a dos o tres fichas de estar listo y pueda ganar rápido; entonces prefiere los pungs a los chows. Rara vez hace chow al principio, hasta saber si el jugador anterior le está pasando fichas o las necesita. Siempre hace pung de dragones y de vientos que puntúan, salvo que vaya por Trece Huérfanos.",
         "No se defiende: nunca se retira y no le importa qué fichas les da a los demás. La única excepción es al final del muro, cuando todavía está a dos fichas o más de estar listo y no se ha aferrado a ninguna mano. Entonces deja de formar su mano y juega seguro: se guarda las fichas que darían chows y las fichas de honor que aún no han salido, guiándose por lo que cree que junta cada rival."
       ]
     },
@@ -972,11 +970,11 @@
       "summary": "{name} forma sus manos con 1, 9 y fichas de honor: Trece Huérfanos, pungs o parejas de esas fichas, Todo Pungs Ocultos y Siete Parejas, con un Color Mixto como respaldo. Su meta es ganar más seguido, sin dejar de ir primero por esas manos. En cada reparto elige la mano que más vale, y una mano más probable pesa más que una más grande; cuando la mano ya se definió, mantiene ese objetivo en vez de cambiarlo. Al descartar fichas de números se queda con un palo, el que sus vecinos no quieren, y ya avanzada la mano puede cambiar una vez a un Color Mixto de ese palo. Una red neuronal decide qué ficha se va y qué pungs y kongs tomar.",
       "details": [
         "En cada reparto elige un objetivo y lo revisa en cada turno: Trece Huérfanos; pungs de 1, 9 y fichas de honor (Huérfanos Mixtos, Todo Terminales, Todo Honores); las mismas manos con parejas; Siete Parejas; o Todo Pungs Ocultos de cualquier ficha. Elige el que vale más puntos en promedio, según lo que paga la mano y su probabilidad de completarse (las fichas que siguen vivas y los robos que quedan). La probabilidad pesa más que el pago, así que una mano más probable y más pequeña puede ir primero.",
-        "Mantiene su objetivo. Hasta que haya descartado dos fichas, otro objetivo debe valer 1.6 veces más para reemplazarlo; después, 3 veces más y 2 fichas más cerca de la mano lista. Trece Huérfanos, una vez que es el objetivo, se mantiene mientras esté a 3 fichas o menos de la mano lista.",
-        "Un Color Mixto de respaldo: cuando descarta fichas de números, se queda con un palo y descarta primero los otros dos. Se queda con el palo que más le ayuda: sus propias fichas de ese palo y lo que muestran los jugadores a su izquierda y a su derecha. Un palo que ellos descartan es uno que no quieren; uno que guardan o con el que hacen combinaciones es uno que sí quieren. Una vez que ha descartado dos fichas, un Color Mixto de ese palo (el palo y las fichas de honor) se vuelve el objetivo cuando vale al menos 0.7 veces lo que vale el actual, y luego se mantiene mientras se pueda completar.",
+        "Mantiene su objetivo. Hasta que haya descartado su primera ficha, otro objetivo debe valer 2 veces más para reemplazarlo; después, 4 veces más y 2 fichas más cerca de la mano lista. Trece Huérfanos, una vez que es el objetivo, se mantiene mientras esté a 3 fichas o menos de la mano lista.",
+        "Un Color Mixto de respaldo: cuando descarta fichas de números, se queda con un palo y descarta primero los otros dos. Se queda con el palo que más le ayuda: sus propias fichas de ese palo y lo que muestran los jugadores a su izquierda y a su derecha. Un palo que ellos descartan es uno que no quieren; uno que guardan o con el que hacen combinaciones es uno que sí quieren. Una vez que ha descartado su primera ficha, un Color Mixto de ese palo (el palo y las fichas de honor) se vuelve el objetivo cuando vale al menos 0.7 veces lo que vale el actual, y luego se mantiene mientras se pueda completar.",
         "Los 1, los 9 y las fichas de honor son el corazón de todos los demás objetivos: se quedan hasta el final, y sus parejas se convierten en los ojos o en pungs. Primero se van las fichas que el objetivo no puede usar, incluso al final de la mano, cuando juega seguro. En Siete Parejas y Todo Pungs Ocultos eso significa que primero se van las fichas sueltas, y se quedan las parejas y los pungs de cualquier ficha.",
         "Nunca hace chow. Hace pung o kong de un 1, un 9 o una ficha de honor cuando el objetivo son pungs de esas fichas, y en un Color Mixto, de una ficha de su palo o de una ficha de honor. En Trece Huérfanos, las manos de parejas y Todo Pungs Ocultos no toma ningún descarte salvo la ficha ganadora. Rara vez hace pung de un descarte: solo lo toma cuando eso vale claramente más que pasar.",
-        "Para qué sirve: ganar más manos, sin dejar de ir primero por Trece Huérfanos y por las manos de 1, 9 y fichas de honor. Se inclina fuerte por completar la mano: la puntuación de cada opción recibe un extra por su probabilidad de ganar (3,000 puntos por una victoria segura), así que muchas veces toma la mano que puede completar en lugar de una más grande que probablemente no logre."
+        "Para qué sirve: ganar más manos, sin dejar de ir primero por Trece Huérfanos y por las manos de 1, 9 y fichas de honor. Se inclina fuerte por completar la mano: la puntuación de cada opción recibe un extra por su probabilidad de ganar (5,000 puntos por una victoria segura), así que muchas veces toma la mano que puede completar en lugar de una más grande que probablemente no logre."
       ]
     }
   },
@@ -1001,7 +999,7 @@
     "Stats": "Estadísticas",
     "Leaderboard": "Clasificación",
     "Replays": "Repeticiones",
-    "Settings": "Ajustes",
+    "Settings": "Configuración",
     "A newer version is on the App Store.": "Hay una versión más nueva en el App Store.",
     "Update": "Actualizar",
     "Dismiss": "Cerrar",
@@ -1122,7 +1120,7 @@
     "Waiting to retry": "Esperando para reintentar",
     "No iCloud account": "No hay cuenta de iCloud",
     "iCloud is full: downloads only": "iCloud está lleno: solo descargas",
-    "Checking…": "Comprobando…",
+    "Checking…": "Verificando…",
     "Your iCloud data was deleted. Upload again?": "Se eliminaron tus datos de iCloud. ¿Subirlos otra vez?",
     "Upload again": "Subir otra vez",
     "Sign in": "Iniciar sesión",
@@ -1140,6 +1138,7 @@
     "Most Points": "Más puntos",
     "Win Streak": "Racha de victorias",
     "Total Wins": "Victorias totales",
+    "Achievements": "Logros",
     "Achievements and leaderboards. Off: nothing is sent.": "Logros y clasificaciones. Desactivado: no se envía nada.",
     "Game data": "Datos del juego",
     "Gameplay": "Juego",
@@ -1169,7 +1168,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee es ingeniero de software e instructor de mahjong de la ciudad de Nueva York. Crea sistemas backend, aplicaciones web frontend y apps móviles. También diseña y entrena modelos de IA. A Jorge también le encanta diseñar y desarrollar juegos y reunir a la gente. Le importa mucho perfeccionar la experiencia de usuario.",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong está aquí para ayudar a cualquiera a aprender y disfrutar del mahjong de Hong Kong. Juegas una partida completa contra tres jugadores de la computadora, con un entrenador que te sugiere jugadas sobre la marcha y una breve lección para empezar. La app es gratis y funciona sin conexión.",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "Ven a uno de nuestros eventos presenciales, donde colaboramos con negocios locales para crear experiencias pop-up de mahjong únicas e inolvidables.",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "“Algunas de las conexiones más fuertes se construyen ficha a ficha.” — Jorge, fundador de Lucky Cat Mahjong",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“Algunas de las conexiones más fuertes se construyen ficha a ficha.” — Jorge, fundador de Lucky Cat",
+    "About Lucky Cat Mahjong": "Acerca de Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "Música de Kevin MacLeod (incompetech.com), con licencia Creative Commons: By Attribution 4.0."
   }
 }

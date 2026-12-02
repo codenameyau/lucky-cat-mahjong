@@ -858,6 +858,7 @@
     "Most Points",
     "Win Streak",
     "Total Wins",
+    "Achievements",
     "Achievements and leaderboards. Off: nothing is sent.",
     "Game data",
     "Gameplay",
@@ -887,7 +888,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat",
+    "About Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0."
   ]
 }

@@ -147,8 +147,6 @@
     "Beta": "ベータ",
     "Who plays what": "誰がどの戦略か",
     "Coach": "コーチ",
-    "See details": "詳しく見る",
-    "Hide details": "詳細を隠す",
     "Not in use this game.": "この対局では使われていません。",
     "the coach": "コーチ",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "コンピューターの各プレイヤーには、対局ごとにランダムな戦略がつきます。卓の戦略をクリックするとそれがコーチになり、その選択は保存されます。",
@@ -776,11 +774,11 @@
       "summary": "{name}は1、9、字牌で手を作ります：国士無双、それらの牌の刻子か対子、四暗刻、七対子。混一色を予備に持ちます。目指すのは和了の回数を増やすことですが、それでもまずそれらの手を狙います。配牌ごとにいちばん価値のある手を選び、大きい手より和了しやすい手を重く見て、手が固まったら目標を変えずに守ります。数牌を捨てるときは1種類の色を残し、その色は上家と下家が必要としていない色です。終盤には一度だけ切り替えて、その色の混一色を狙うことがあります。どの牌を捨てるか、どのポンとカンをするかはニューラルネットワークが決めます。",
       "details": [
         "局ごとに目標を1つ選び、毎巡見直します：国士無双。1、9、字牌の刻子（混老頭、清老頭、字一色）。同じ手の対子の形。七対子。どの牌でもよい四暗刻。平均でいちばん点数になるもの、つまりその手の支払いに完成の確率を掛けたものを、まだ生きている牌と残りのツモから選びます。確率は点数より重く見るので、和了しやすい小さな手が先になることもあります。",
-        "目標は守ります。2枚捨てるまでは、ほかの目標が1.6倍の価値でないと乗り換えません。そのあとは3倍の価値で、しかも聴牌まで2枚近いことが必要です。国士無双は、いったん目標になると、聴牌まで3枚以内のあいだは続けます。",
-        "混一色の予備：数牌を捨てるときは1種類の色を残し、ほかの2種類を先に捨てます。残すのは自分にとっていちばん役に立つ色で、自分の手のその色の牌と、上家と下家の見せている牌から決めます。2人が捨てる色は不要な色で、持ち続けたり鳴いたりする色は必要な色です。2枚捨てたあとは、その色の混一色（その色と字牌）が今の目標の0.7倍以上の価値になれば目標になり、そのあとは完成できるかぎり続けます。",
+        "目標は守ります。1枚目を捨てるまでは、ほかの目標が2倍の価値でないと乗り換えません。そのあとは4倍の価値で、しかも聴牌まで2枚近いことが必要です。国士無双は、いったん目標になると、聴牌まで3枚以内のあいだは続けます。",
+        "混一色の予備：数牌を捨てるときは1種類の色を残し、ほかの2種類を先に捨てます。残すのは自分にとっていちばん役に立つ色で、自分の手のその色の牌と、上家と下家の見せている牌から決めます。2人が捨てる色は不要な色で、持ち続けたり鳴いたりする色は必要な色です。1枚捨てたあとは、その色の混一色（その色と字牌）が今の目標の0.7倍以上の価値になれば目標になり、そのあとは完成できるかぎり続けます。",
         "1、9、字牌はほかのどの目標でも中心です。いちばん長く残し、その対子は雀頭か刻子になります。目標に使えない牌から捨て、局の終盤に安全に打つときでもそうします。七対子と四暗刻では、孤立した牌から捨て、どの牌の対子も刻子も残すということです。",
         "チーはしません。目標が1、9、字牌の刻子のときはそれらをポンやカンし、混一色では残した色の牌か字牌をポンやカンします。国士無双、対子の手、四暗刻では、和了牌のほかは鳴きません。捨て牌をポンすることはめったになく、パスよりはっきり価値が高いときだけ鳴きます。",
-        "目指すもの：和了の回数を増やすこと。それでも国士無双と、1、9、字牌の手をまず狙います。完成をとても重視します。どの選択の評価にも和了の確率に応じたボーナスがつく（確実な和了なら3,000点）ので、完成しにくい大きな手より、完成できる手を選ぶことが多くなります。"
+        "目指すもの：和了の回数を増やすこと。それでも国士無双と、1、9、字牌の手をまず狙います。完成をとても重視します。どの選択の評価にも和了の確率に応じたボーナスがつく（確実な和了なら5,000点）ので、完成しにくい大きな手より、完成できる手を選ぶことが多くなります。"
       ]
     }
   },
@@ -940,6 +938,7 @@
     "Most Points": "最高得点",
     "Win Streak": "連続和了",
     "Total Wins": "総和了数",
+    "Achievements": "実績",
     "Achievements and leaderboards. Off: nothing is sent.": "実績とランキング。オフ：何も送信されません。",
     "Game data": "ゲームデータ",
     "Gameplay": "ゲームプレイ",
@@ -969,7 +968,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Leeはニューヨーク出身のソフトウェアエンジニアで、麻雀講師です。バックエンドシステム、フロントエンドのWebアプリ、モバイルアプリを開発し、AIモデルの設計と訓練も手がけています。ゲームを設計・開発して人と人をつなぐことも大好きです。ユーザー体験を磨き上げることを何より大切にしています。",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjongは、誰もが香港麻雀を覚えて楽しめるようにするためのアプリです。3人のCPUを相手に本対局を打ち、打ちながらコーチが手を提案してくれます。最初には短いレッスンもあります。アプリは無料で、オフラインでも遊べます。",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "対面イベントにもぜひお越しください。地元のお店と協力して、ユニークで心に残る麻雀のポップアップ体験をつくっています。",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "「最も強い絆は、牌を一枚ずつ重ねるように築かれていく。」— Jorge（Lucky Cat Mahjong創設者）",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "「最も強い絆は、牌を一枚ずつ重ねるように築かれていく。」— Jorge（Lucky Cat創設者）",
+    "About Lucky Cat Mahjong": "Lucky Cat Mahjongについて",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "音楽：Kevin MacLeod（incompetech.com）。Creative Commons: By Attribution 4.0 ライセンスのもとで使用しています。"
   }
 }

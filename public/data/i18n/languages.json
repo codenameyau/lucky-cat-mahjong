@@ -9,5 +9,5 @@
   { "code": "vi", "label": "VI", "name": "Tiếng Việt", "htmlLang": "vi", "pageLang": "vi", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "VN" },
   { "code": "km", "label": "ខ្មែរ", "name": "ខ្មែរ", "htmlLang": "km", "pageLang": "km", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "KH" },
   { "code": "ar", "label": "عربي", "name": "العربية", "htmlLang": "ar", "pageLang": "ar", "cjk": false, "sentenceGap": " ", "rtl": true, "flag": "AE" },
-  { "code": "es", "label": "ES", "name": "Español", "htmlLang": "es", "pageLang": "es", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "ES" }
+  { "code": "es", "label": "ES", "name": "Español", "htmlLang": "es-MX", "pageLang": "es-MX", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "MX" }
 ]

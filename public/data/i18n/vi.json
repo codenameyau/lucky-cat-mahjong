@@ -147,8 +147,6 @@
     "Beta": "Thử nghiệm",
     "Who plays what": "Ai dùng chiến thuật nào",
     "Coach": "Huấn luyện viên",
-    "See details": "Xem chi tiết",
-    "Hide details": "Ẩn chi tiết",
     "Not in use this game.": "Không dùng trong trận này.",
     "the coach": "huấn luyện viên",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "Mỗi trận, mỗi người chơi máy nhận một chiến thuật ngẫu nhiên. Bấm vào một chiến thuật trên bàn để chọn nó làm huấn luyện viên, và lựa chọn đó sẽ được lưu.",
@@ -802,11 +800,11 @@
       "summary": "{name} làm bài bằng quân 1, 9 và quân chữ: Thập tam yêu, bộ ba hoặc đôi của những quân đó, Khàn khàn và Thất đối, với Hỗn nhất sắc làm phương án dự phòng. Mục tiêu của nó là ù nhiều hơn, nhưng vẫn nhắm những bài đó trước. Mỗi ván nó chọn bài đáng giá nhất, coi bài dễ ù hơn quan trọng hơn bài lớn hơn, và khi bài đã định thì nó giữ mục tiêu thay vì đổi. Khi đánh quân số, nó giữ một chất, chất mà hai người bên cạnh không cần, và cuối ván nó có thể đổi một lần sang Hỗn nhất sắc ở chất đó. Một mạng nơ-ron quyết định đánh quân nào và phỗng, kong những quân nào.",
       "details": [
         "Mỗi ván nó chọn một mục tiêu và kiểm tra lại mỗi lượt: Thập tam yêu; bộ ba quân 1, 9 và quân chữ (Hỗn lão đầu, Thanh lão đầu, Tự nhất sắc); các bài đó ở dạng đôi; Thất đối; hoặc Khàn khàn bằng quân bất kỳ. Nó chọn bài đáng giá nhất tính trung bình, dựa trên điểm bài được trả và khả năng hoàn thành (các quân còn sống và số lần bốc còn lại). Khả năng hoàn thành được coi trọng hơn điểm, nên một bài nhỏ hơn nhưng dễ ù hơn có thể được chọn trước.",
-        "Nó giữ mục tiêu. Cho đến khi đánh ra hai quân, mục tiêu khác phải đáng giá gấp 1.6 lần mới thay được; sau đó phải gấp 3 lần và gần chờ ù hơn 2 quân. Thập tam yêu, một khi đã là mục tiêu, được giữ chừng nào còn cách chờ ù không quá 3 quân.",
-        "Phương án dự phòng Hỗn nhất sắc: khi đánh quân số, nó giữ một chất và đánh hai chất còn lại trước. Nó giữ chất có ích nhất cho nó: các quân của chính nó thuộc chất đó, và những gì người chơi bên trái và bên phải lộ ra. Chất mà họ đánh ra là chất họ không cần; chất họ giữ lại hoặc ăn, phỗng là chất họ cần. Sau khi đánh ra hai quân, Hỗn nhất sắc ở chất đó (chất đó cộng quân chữ) trở thành mục tiêu khi đáng giá ít nhất 0.7 lần bài đang làm, và sau đó nó giữ bài này chừng nào còn làm được.",
+        "Nó giữ mục tiêu. Cho đến khi đánh ra quân đầu tiên, mục tiêu khác phải đáng giá gấp 2 lần mới thay được; sau đó phải gấp 4 lần và gần chờ ù hơn 2 quân. Thập tam yêu, một khi đã là mục tiêu, được giữ chừng nào còn cách chờ ù không quá 3 quân.",
+        "Phương án dự phòng Hỗn nhất sắc: khi đánh quân số, nó giữ một chất và đánh hai chất còn lại trước. Nó giữ chất có ích nhất cho nó: các quân của chính nó thuộc chất đó, và những gì người chơi bên trái và bên phải lộ ra. Chất mà họ đánh ra là chất họ không cần; chất họ giữ lại hoặc ăn, phỗng là chất họ cần. Sau khi đánh ra quân đầu tiên, Hỗn nhất sắc ở chất đó (chất đó cộng quân chữ) trở thành mục tiêu khi đáng giá ít nhất 0.7 lần bài đang làm, và sau đó nó giữ bài này chừng nào còn làm được.",
         "Quân 1, 9 và quân chữ là cốt lõi của mọi mục tiêu khác: chúng được giữ lâu nhất, và các đôi của chúng sẽ thành mắt hoặc bộ phỗng. Quân nào mục tiêu không dùng được thì đánh trước, kể cả cuối ván khi nó đánh an toàn. Với Thất đối và Khàn khàn, điều đó có nghĩa là quân lẻ được đánh trước, còn đôi và bộ phỗng của bất kỳ quân nào đều được giữ.",
         "Nó không bao giờ ăn. Nó phỗng hoặc kong quân 1, 9 hoặc quân chữ khi mục tiêu là bộ ba của những quân đó, và với Hỗn nhất sắc thì phỗng hoặc kong quân thuộc chất của nó hoặc quân chữ. Với Thập tam yêu, các bài đôi và Khàn khàn, nó không lấy quân nào ngoài quân ù. Nó hiếm khi phỗng quân đánh ra: chỉ phỗng khi việc đó rõ ràng đáng giá hơn bỏ qua.",
-        "Mục tiêu của nó: ù nhiều ván hơn, vẫn ưu tiên Thập tam yêu và các bài quân 1, 9 và quân chữ. Nó nghiêng mạnh về việc hoàn thành bài: điểm của mỗi lựa chọn được cộng thưởng theo khả năng ù (3,000 điểm nếu chắc chắn ù), nên nó thường chọn bài mà nó có thể hoàn thành thay vì một bài lớn hơn mà nhiều khả năng không ù được."
+        "Mục tiêu của nó: ù nhiều ván hơn, vẫn ưu tiên Thập tam yêu và các bài quân 1, 9 và quân chữ. Nó nghiêng mạnh về việc hoàn thành bài: điểm của mỗi lựa chọn được cộng thưởng theo khả năng ù (5,000 điểm nếu chắc chắn ù), nên nó thường chọn bài mà nó có thể hoàn thành thay vì một bài lớn hơn mà nhiều khả năng không ù được."
       ]
     }
   },
@@ -966,6 +964,7 @@
     "Most Points": "Nhiều điểm nhất",
     "Win Streak": "Chuỗi thắng",
     "Total Wins": "Tổng số ván thắng",
+    "Achievements": "Thành tích",
     "Achievements and leaderboards. Off: nothing is sent.": "Thành tích và bảng xếp hạng. Tắt: không gửi gì cả.",
     "Game data": "Dữ liệu game",
     "Gameplay": "Trò chơi",
@@ -995,7 +994,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee là kỹ sư phần mềm và người dạy mạt chược đến từ thành phố New York. Anh xây dựng hệ thống backend, ứng dụng web frontend và ứng dụng di động, đồng thời thiết kế và huấn luyện các mô hình AI. Jorge còn rất thích thiết kế, phát triển game và kết nối mọi người với nhau. Anh rất chú trọng việc hoàn thiện trải nghiệm người dùng.",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong ra đời để giúp mọi người học và thưởng thức mạt chược Hồng Kông. Bạn chơi trọn một trận với ba người chơi máy, có huấn luyện viên gợi ý nước đi trong lúc chơi và một bài học ngắn để bắt đầu. Ứng dụng miễn phí và chơi được khi không có mạng.",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "Hãy đến với các sự kiện trực tiếp của chúng tôi, nơi chúng tôi hợp tác với các doanh nghiệp địa phương để tạo nên những buổi mạt chược pop-up độc đáo và đáng nhớ.",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "“Có những mối gắn kết bền chặt nhất được xây dựng từng quân bài một.” — Jorge, nhà sáng lập Lucky Cat Mahjong",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“Có những mối gắn kết bền chặt nhất được xây dựng từng quân bài một.” — Jorge, nhà sáng lập Lucky Cat",
+    "About Lucky Cat Mahjong": "Giới thiệu Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "Nhạc của Kevin MacLeod (incompetech.com), cấp phép theo Creative Commons: By Attribution 4.0."
   }
 }

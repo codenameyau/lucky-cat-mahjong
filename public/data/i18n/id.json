@@ -147,8 +147,6 @@
     "Beta": "Beta",
     "Who plays what": "Siapa memakai apa",
     "Coach": "Pelatih",
-    "See details": "Lihat detail",
-    "Hide details": "Sembunyikan detail",
     "Not in use this game.": "Tidak dipakai di permainan ini.",
     "the coach": "pelatih",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "Setiap pemain komputer mendapat strategi acak di setiap permainan. Klik strategi di meja untuk menjadikannya pelatihmu, dan pilihan itu disimpan.",
@@ -847,11 +845,11 @@
       "summary": "{name} membangun tangannya dari tile 1, 9, dan kehormatan: Tiga Belas Yatim, pung atau pasangan dari tile-tile itu, Semua Pung Tertutup, dan Tujuh Pasang, dengan Satu Jenis Campuran sebagai cadangan. Tujuannya menang lebih sering, tetapi tetap mengejar tangan-tangan itu lebih dulu. Setiap pembagian ia memilih tangan yang paling bernilai, dengan tangan yang lebih mungkin selesai dihargai lebih daripada yang lebih besar, dan setelah tangannya mantap ia bertahan pada target itu, tidak berpindah-pindah. Saat membuang tile angka, ia menyimpan satu jenis, yang tidak diinginkan pemain di kiri dan kanannya, dan di akhir tangan ia bisa berpindah sekali ke Satu Jenis Campuran dari jenis itu. Jaringan saraf memilih tile mana yang dibuang dan pung serta kong mana yang diambil.",
       "details": [
         "Di setiap pembagian ia memilih target dan memeriksanya lagi setiap giliran: Tiga Belas Yatim; pung tile 1, 9, dan kehormatan (Yatim Campuran, Semua Ujung, Semua Kehormatan); tangan yang sama dalam bentuk pasangan; Tujuh Pasang; atau Semua Pung Tertutup dari tile apa saja. Ia memilih yang bernilai poin rata-rata tertinggi, berdasarkan nilai tangan itu dan peluang selesainya (tile yang masih hidup dan sisa ambilan). Peluang dihargai lebih daripada nilai, jadi tangan kecil yang lebih mungkin selesai bisa didahulukan.",
-        "Ia bertahan pada targetnya. Sampai ia membuang dua tile, target lain harus bernilai 1,6 kali lipat untuk menggantikannya; setelah itu, 3 kali lipat dan lebih dekat 2 tile ke siap. Tiga Belas Yatim, begitu menjadi targetnya, tetap dipertahankan selama tinggal 3 tile atau kurang untuk siap.",
-        "Cadangan Satu Jenis Campuran: saat membuang tile angka, ia menyimpan satu jenis dan membuang dua jenis lainnya lebih dulu. Ia menyimpan jenis yang paling membantunya: tile miliknya sendiri dari jenis itu, dan apa yang diperlihatkan pemain di kiri dan kanannya. Jenis yang mereka buang adalah jenis yang tidak mereka inginkan; jenis yang mereka simpan atau jadikan set adalah yang mereka inginkan. Setelah ia membuang dua tile, Satu Jenis Campuran dari jenis itu (jenis itu ditambah tile kehormatan) menjadi target jika bernilai minimal 0,7 kali target yang sedang dikejar, dan sesudah itu ia bertahan di sana selama masih bisa dibuat.",
+        "Ia bertahan pada targetnya. Sampai ia membuang tile pertamanya, target lain harus bernilai 2 kali lipat untuk menggantikannya; setelah itu, 4 kali lipat dan lebih dekat 2 tile ke siap. Tiga Belas Yatim, begitu menjadi targetnya, tetap dipertahankan selama tinggal 3 tile atau kurang untuk siap.",
+        "Cadangan Satu Jenis Campuran: saat membuang tile angka, ia menyimpan satu jenis dan membuang dua jenis lainnya lebih dulu. Ia menyimpan jenis yang paling membantunya: tile miliknya sendiri dari jenis itu, dan apa yang diperlihatkan pemain di kiri dan kanannya. Jenis yang mereka buang adalah jenis yang tidak mereka inginkan; jenis yang mereka simpan atau jadikan set adalah yang mereka inginkan. Setelah ia membuang tile pertamanya, Satu Jenis Campuran dari jenis itu (jenis itu ditambah tile kehormatan) menjadi target jika bernilai minimal 0,7 kali target yang sedang dikejar, dan sesudah itu ia bertahan di sana selama masih bisa dibuat.",
         "Tile 1, 9, dan kehormatan adalah inti setiap target lainnya: tile-tile itu disimpan paling lama, dan pasangannya menjadi mata atau pung. Tile yang tidak dipakai target dibuang lebih dulu, bahkan di akhir tangan saat ia bermain aman. Untuk Tujuh Pasang dan Semua Pung Tertutup, artinya tile tunggal dibuang lebih dulu, dan pasangan serta pung dari tile apa saja disimpan.",
         "Ia tidak pernah chow. Ia pung atau kong tile 1, 9, atau kehormatan saat targetnya pung dari tile-tile itu, dan pada Satu Jenis Campuran tile dari jenisnya atau tile kehormatan. Untuk Tiga Belas Yatim, tangan pasangan, dan Semua Pung Tertutup, ia tidak mengambil apa pun kecuali tile kemenangan. Ia jarang pung dari buangan: hanya jika itu jelas lebih bernilai daripada lewat.",
-        "Tujuannya: menang lebih banyak tangan, dengan Tiga Belas Yatim dan tangan dari tile 1, 9, dan kehormatan tetap didahulukan. Ia sangat condong ke tangan yang bisa selesai: skor setiap pilihan mendapat bonus untuk peluang menangnya (3.000 poin untuk kemenangan pasti), jadi ia sering mengambil tangan yang bisa diselesaikannya daripada yang lebih besar yang kemungkinan besar tidak bisa."
+        "Tujuannya: menang lebih banyak tangan, dengan Tiga Belas Yatim dan tangan dari tile 1, 9, dan kehormatan tetap didahulukan. Ia sangat condong ke tangan yang bisa selesai: skor setiap pilihan mendapat bonus untuk peluang menangnya (5.000 poin untuk kemenangan pasti), jadi ia sering mengambil tangan yang bisa diselesaikannya daripada yang lebih besar yang kemungkinan besar tidak bisa."
       ]
     }
   },
@@ -1011,6 +1009,7 @@
     "Most Points": "Poin Terbanyak",
     "Win Streak": "Kemenangan Beruntun",
     "Total Wins": "Total Kemenangan",
+    "Achievements": "Pencapaian",
     "Achievements and leaderboards. Off: nothing is sent.": "Pencapaian dan papan peringkat. Mati: tidak ada yang dikirim.",
     "Game data": "Data permainan",
     "Gameplay": "Permainan",
@@ -1040,7 +1039,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee adalah insinyur perangkat lunak dan instruktur mahjong dari Kota New York. Ia membangun sistem backend, aplikasi web frontend, dan aplikasi seluler. Ia juga merancang dan melatih model AI. Jorge juga senang merancang dan mengembangkan game serta menyatukan orang-orang. Ia sangat peduli untuk menyempurnakan pengalaman pengguna.",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong hadir untuk membantu siapa saja belajar dan menikmati mahjong Hong Kong. Kamu bermain satu permainan penuh melawan tiga pemain komputer, dengan pelatih yang menyarankan langkah sambil bermain dan pelajaran singkat untuk memulai. Aplikasi ini gratis dan bisa dimainkan offline.",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "Datanglah ke salah satu acara tatap muka kami, tempat kami berkolaborasi dengan bisnis lokal untuk menghadirkan pengalaman pop-up mahjong yang unik dan berkesan.",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "“Sebagian hubungan terkuat dibangun satu tile demi satu tile.” — Jorge, Pendiri Lucky Cat Mahjong",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“Sebagian hubungan terkuat dibangun satu tile demi satu tile.” — Jorge, Pendiri Lucky Cat",
+    "About Lucky Cat Mahjong": "Tentang Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "Musik oleh Kevin MacLeod (incompetech.com), dilisensikan di bawah Creative Commons: By Attribution 4.0."
   }
 }

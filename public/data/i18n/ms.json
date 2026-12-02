@@ -146,8 +146,6 @@
     "Beta": "Beta",
     "Who plays what": "Siapa guna strategi apa",
     "Coach": "Jurulatih",
-    "See details": "Lihat butiran",
-    "Hide details": "Sorok butiran",
     "Not in use this game.": "Tidak digunakan dalam permainan ini.",
     "the coach": "jurulatih",
     "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "Setiap pemain komputer mendapat strategi rawak dalam setiap permainan. Klik satu strategi dalam jadual untuk menjadikannya jurulatih anda, dan pilihan itu disimpan.",
@@ -849,11 +847,11 @@
       "summary": "{name} membina tangan berdasarkan jubin 1, 9 dan kehormatan: Tiga Belas Yatim, pung atau pasangan jubin tersebut, Semua Pung Tertutup dan Tujuh Pasang, dengan Satu Jenis Campuran sebagai sandaran. Matlamatnya ialah menang lebih kerap, tetapi tetap mengejar tangan-tangan itu dahulu. Setiap pusingan ia memilih tangan yang paling bernilai, dengan tangan yang lebih mungkin siap dikira lebih penting daripada tangan yang lebih besar, dan apabila tangan sudah mantap ia kekal pada sasaran itu dan tidak bertukar. Semasa membuang jubin nombor, ia menyimpan satu jenis, iaitu jenis yang tidak dikehendaki oleh pemain sebelah, dan lewat dalam tangan ia boleh bertukar sekali ke Satu Jenis Campuran bagi jenis itu. Rangkaian neural memilih jubin mana yang dibuang dan pung serta kong mana yang diambil.",
       "details": [
         "Setiap pusingan ia memilih sasaran dan menyemaknya semula setiap giliran: Tiga Belas Yatim; pung jubin 1, 9 dan kehormatan (Yatim Campuran, Semua Hujung, Semua Kehormatan); tangan yang sama dalam bentuk pasangan; Tujuh Pasang; atau Semua Pung Tertutup dengan mana-mana jubin. Ia memilih yang paling bernilai dalam mata secara purata, berdasarkan bayaran tangan itu dan peluang untuk melengkapkannya (jubin yang masih ada dan tarikan yang tinggal). Peluang lebih penting daripada bayaran, jadi tangan yang lebih kecil tetapi lebih mungkin siap boleh diutamakan.",
-        "Ia berpegang pada sasarannya. Sehingga ia membuang dua jubin, sasaran lain mesti bernilai 1.6 kali ganda untuk menggantikannya; selepas itu, 3 kali ganda dan lebih dekat 2 jubin untuk sedia. Tiga Belas Yatim, apabila sudah menjadi sasaran, kekal selagi ia tinggal 3 jubin atau kurang untuk sedia.",
-        "Sandaran Satu Jenis Campuran: apabila membuang jubin nombor, ia menyimpan satu jenis dan membuang dua jenis lain dahulu. Ia menyimpan jenis yang paling membantu: jubin jenis itu dalam tangannya sendiri, serta apa yang ditunjukkan oleh pemain di kiri dan kanannya. Jenis yang mereka buang ialah jenis yang tidak mereka mahu; jenis yang mereka simpan atau meld ialah jenis yang mereka mahu. Selepas ia membuang dua jubin, Satu Jenis Campuran bagi jenis itu (jenis tersebut dan kehormatan) menjadi sasaran apabila nilainya sekurang-kurangnya 0.7 kali ganda sasaran semasa, dan kemudian ia kekal padanya selagi ia boleh dibuat.",
+        "Ia berpegang pada sasarannya. Sehingga ia membuang jubin pertamanya, sasaran lain mesti bernilai 2 kali ganda untuk menggantikannya; selepas itu, 4 kali ganda dan lebih dekat 2 jubin untuk sedia. Tiga Belas Yatim, apabila sudah menjadi sasaran, kekal selagi ia tinggal 3 jubin atau kurang untuk sedia.",
+        "Sandaran Satu Jenis Campuran: apabila membuang jubin nombor, ia menyimpan satu jenis dan membuang dua jenis lain dahulu. Ia menyimpan jenis yang paling membantu: jubin jenis itu dalam tangannya sendiri, serta apa yang ditunjukkan oleh pemain di kiri dan kanannya. Jenis yang mereka buang ialah jenis yang tidak mereka mahu; jenis yang mereka simpan atau meld ialah jenis yang mereka mahu. Selepas ia membuang jubin pertamanya, Satu Jenis Campuran bagi jenis itu (jenis tersebut dan kehormatan) menjadi sasaran apabila nilainya sekurang-kurangnya 0.7 kali ganda sasaran semasa, dan kemudian ia kekal padanya selagi ia boleh dibuat.",
         "Jubin 1, 9 dan kehormatan ialah teras setiap sasaran lain: jubin ini disimpan paling lama, dan pasangannya menjadi mata atau pung. Jubin yang tidak berguna untuk sasaran dibuang dahulu, walaupun lewat dalam tangan ketika ia main selamat. Dalam Tujuh Pasang dan Semua Pung Tertutup, ini bermakna jubin tunggal dibuang dahulu, dan pasangan serta pung bagi mana-mana jubin disimpan.",
         "Ia tidak pernah chow. Ia pung atau kong jubin 1, 9 atau kehormatan apabila sasarannya ialah pung jubin tersebut, dan pada Satu Jenis Campuran, jubin daripada jenisnya atau jubin kehormatan. Dalam Tiga Belas Yatim, tangan pasangan dan Semua Pung Tertutup, ia tidak mengambil sebarang jubin buangan kecuali jubin kemenangan. Ia jarang pung jubin buangan: ia hanya mengambilnya apabila itu jelas lebih bernilai daripada lepas.",
-        "Tujuannya: menang lebih banyak tangan, dengan Tiga Belas Yatim dan tangan jubin 1, 9 dan kehormatan tetap diutamakan. Ia sangat cenderung untuk melengkapkan tangan: skor setiap pilihan mendapat bonus untuk peluangnya menang (3,000 mata untuk kemenangan yang pasti), jadi ia selalunya memilih tangan yang boleh disiapkan berbanding tangan lebih besar yang besar kemungkinan tidak dapat disiapkan."
+        "Tujuannya: menang lebih banyak tangan, dengan Tiga Belas Yatim dan tangan jubin 1, 9 dan kehormatan tetap diutamakan. Ia sangat cenderung untuk melengkapkan tangan: skor setiap pilihan mendapat bonus untuk peluangnya menang (5,000 mata untuk kemenangan yang pasti), jadi ia selalunya memilih tangan yang boleh disiapkan berbanding tangan lebih besar yang besar kemungkinan tidak dapat disiapkan."
       ]
     }
   },
@@ -1013,6 +1011,7 @@
     "Most Points": "Mata Terbanyak",
     "Win Streak": "Kemenangan Berturut-turut",
     "Total Wins": "Jumlah Kemenangan",
+    "Achievements": "Pencapaian",
     "Achievements and leaderboards. Off: nothing is sent.": "Pencapaian dan papan pendahulu. Mati: tiada apa-apa dihantar.",
     "Game data": "Data permainan",
     "Gameplay": "Permainan",
@@ -1042,7 +1041,8 @@
     "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee ialah jurutera perisian dan tenaga pengajar mahjong dari New York City. Beliau membina sistem backend, aplikasi web frontend dan aplikasi mudah alih. Beliau juga mereka bentuk dan melatih model AI. Jorge juga suka mereka bentuk dan membangunkan permainan serta menyatukan orang ramai. Beliau sangat mementingkan kesempurnaan pengalaman pengguna.",
     "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong hadir untuk membantu sesiapa sahaja belajar dan menikmati mahjong Hong Kong. Anda bermain satu permainan penuh menentang tiga pemain komputer, dengan jurulatih yang mencadangkan langkah sepanjang permainan dan pelajaran ringkas untuk bermula. Aplikasi ini percuma dan boleh dimainkan di luar talian.",
     "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "Datanglah ke salah satu acara bersemuka kami, di mana kami bekerjasama dengan perniagaan tempatan untuk mencipta pengalaman pop-up mahjong yang unik dan tidak dapat dilupakan.",
-    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat Mahjong": "“Sebahagian hubungan paling kukuh dibina sekeping jubin demi sekeping.” — Jorge, Pengasas Lucky Cat Mahjong",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“Sebahagian hubungan paling kukuh dibina sekeping jubin demi sekeping.” — Jorge, Pengasas Lucky Cat",
+    "About Lucky Cat Mahjong": "Tentang Lucky Cat Mahjong",
     "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "Muzik oleh Kevin MacLeod (incompetech.com), dilesenkan di bawah Creative Commons: By Attribution 4.0."
   }
 }
