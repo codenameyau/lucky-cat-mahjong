@@ -34,14 +34,16 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.1bbdd0278e.css">
   <link rel="stylesheet" href="/css/styles.c23359e0ab.css">
-  <link rel="stylesheet" href="/css/play.45729f3fec.css">
+  <link rel="stylesheet" href="/css/play.fb154c29c2.css">
   <script>
     // The table covers the page from the first paint.
     document.documentElement.classList.add("is-playing");
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
     try {
-      var t = JSON.parse(localStorage.getItem("lcm-play-prefs") || "{}").theme;
+      var prefs = JSON.parse(localStorage.getItem("lcm-play-prefs") || "{}");
+      if (prefs.lang === "ar") document.documentElement.dir = "rtl";
+      var t = prefs.theme;
       if (typeof t === "string" && /^[a-z]+$/.test(t)) document.documentElement.setAttribute("data-theme", t);
       var c = getComputedStyle(document.documentElement).getPropertyValue("--theme-meta").trim();
       if (c) {
@@ -83,7 +85,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-0d6390fa1d.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-b05a888a5b.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <div id="play-stage" class="play-stage">
