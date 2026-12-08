@@ -32,8 +32,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.04519e138c.css">
-  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/styles.2202921197.css">
+  <link rel="stylesheet" href="/css/play.73b56fbebc.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-cca25992af.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-1c67ad3c6a.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page">
@@ -126,15 +126,25 @@
           <span class="online-spinner" aria-hidden="true"></span>
           <p id="online-queue-text" class="online-queue-text">Finding players...</p>
           <p id="online-fill" class="online-fill"></p>
+          <div id="online-alone" class="online-alone" hidden>
+            <p class="online-mode-note">Nobody near your rating is free right now.</p>
+            <div class="online-row">
+              <button type="button" id="online-alone-wait" class="online-btn">Keep waiting</button>
+              <button type="button" id="online-alone-quick" class="online-btn online-btn-gold">Play Quick Play</button>
+            </div>
+          </div>
           <button type="button" id="online-cancel" class="online-btn">Cancel</button>
         </div>
       </section>
       <div id="online-more" class="online-more" hidden>
-        <section class="online-mode is-soon" aria-labelledby="online-ranked-title">
+        <section id="online-ranked" class="online-mode online-ranked" aria-labelledby="online-ranked-title">
           <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>
-          <span id="online-ranked-soon" class="online-tag">Coming soon</span>
-          <p class="online-mode-note">Play for a rating. Needs an account.</p>
-          <button type="button" class="online-btn" disabled aria-describedby="online-ranked-soon">Play Ranked</button>
+          <p class="online-mode-note">Play for a rating. One hand at Fast speed.</p>
+          <p id="online-ranked-needs" class="online-mode-note">Needs an account.</p>
+          <p id="online-ranked-rating" class="online-ranked-rating" hidden></p>
+          <p id="online-ranked-settling" class="online-mode-note online-ranked-settling" hidden>A rating with ? is still settling: it's sure after 10 rated hands.</p>
+          <button type="button" id="online-ranked-play" class="online-btn online-btn-gold" aria-describedby="online-ranked-leave">Play Ranked</button>
+          <p id="online-ranked-leave" class="online-mode-note online-ranked-leave">Leaving a ranked game counts as a loss.</p>
         </section>
         <section id="online-private" class="online-mode online-private" aria-labelledby="online-private-title">
           <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
