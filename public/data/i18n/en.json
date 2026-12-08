@@ -86,7 +86,23 @@
     { "id": "roundWindNow", "match": "^The round wind is now (East|South|West|North)\\.$", "parts": ["wind"] },
     { "id": "selfDrawPays", "match": "^Self-draw: everyone pays (.+)$", "parts": ["amount"] },
     { "id": "youPay", "match": "^You pay (.+)$", "parts": ["amount"] },
-    { "id": "pays", "match": "^(.+) pays (.+)$", "parts": ["name", "amount"] }
+    { "id": "pays", "match": "^(.+) pays (.+)$", "parts": ["name", "amount"] },
+    { "id": "seatLeft", "match": "^(.+) left\\. A computer is playing for them\\.$", "parts": ["name"] },
+    { "id": "playAgainIn", "match": "^Play again \\((\\d+)\\)$", "parts": ["n"] },
+    { "id": "seeResultsIn", "match": "^See results \\((\\d+)\\)$", "parts": ["n"] },
+    { "id": "seatJoined", "match": "^(.+) joined the table\\.$", "parts": ["name"] },
+    { "id": "onlinePlayingAs", "match": "^You play as (.+)$", "parts": ["name"] },
+    { "id": "onlinePlayers", "match": "^(\\d[\\d,]*) players online$", "parts": ["n"] },
+    { "id": "onlineWaiting", "match": "^Finding players\\.\\.\\. \\((\\d+) waiting\\)$", "parts": ["n"] },
+    { "id": "onlineFillIn", "match": "^Starting in (\\d+:\\d\\d)\\.$", "parts": ["time"] },
+    { "id": "onlineRetryIn", "match": "^Too many new guests from this network\\. Try again in (\\d+:\\d\\d)\\.$", "parts": ["time"] },
+    { "id": "accountLoggedInAs", "match": "^Logged in as (.+)$", "parts": ["name"] },
+    { "id": "accountPasswordMin", "match": "^At least (\\d+) characters\\.$", "parts": ["n"] },
+    { "id": "accountSuspendedUntil", "match": "^Your account is suspended until (.+)\\.$", "parts": ["date"] },
+    { "id": "accountReason", "match": "^Reason: (.+)$", "parts": ["reason"] },
+    { "id": "friendsOnline", "match": "^Friends: (\\d+) online$", "parts": ["n"] },
+    { "id": "inviteFrom", "match": "^(.+) invites you to a private table\\.$", "parts": ["name"] },
+    { "id": "invitedNames", "match": "^Invited: (.+)\\.$", "parts": ["names"] }
   ],
   "shared": {
     "h24": {

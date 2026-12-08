@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://play.luckycatmahjong.com wss://play.luckycatmahjong.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Log in | Lucky Cat Mahjong</title>
+  <meta name="description" content="Log in to your Lucky Cat Mahjong account.">
+  <meta name="theme-color" content="#4a0f1c">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/account.6bef92159b.css">
+</head>
+<body>
+  <main id="account" class="online-lobby account-page" data-account-page="log-in">
+    <div class="online-card account-card">
+      <div class="account-top">
+        <a id="account-back" href="/play-mahjong-online/">Back</a>
+        <a id="account-me" class="account-me" href="/account/" hidden></a>
+      </div>
+      <div class="account-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 class="online-title">Log in</h1>
+      </div>
+      <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
+      <p id="account-signed-in" class="account-alt" hidden><span>You're logged in.</span> <a href="/account/">Your account</a></p>
+      <div id="account-body" hidden>
+        <p id="account-pending" class="online-note account-alt" hidden>Log in to finish confirming your email.</p>
+        <div id="account-providers" class="account-providers" hidden>
+          <button type="button" id="account-google" class="online-btn account-provider" hidden>Continue with Google</button>
+          <button type="button" id="account-apple" class="online-btn account-provider" hidden>Continue with Apple</button>
+          <p class="account-or">or log in with your email</p>
+        </div>
+        <form id="login-form" class="account-form" novalidate>
+          <div class="account-field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required>
+          </div>
+          <div class="account-field">
+            <label for="f-password">Password</label>
+            <input id="f-password" name="password" type="password" autocomplete="current-password" maxlength="128" required>
+          </div>
+          <button type="submit" class="online-btn online-btn-gold account-submit">Log in</button>
+          <p id="account-status" class="account-status" role="alert"></p>
+        </form>
+        <p class="account-alt"><a href="/account/forgot/">Forgot your password?</a></p>
+        <p class="account-alt"><span>New here?</span> <a id="account-to-signup" href="/account/sign-up/">Sign up</a></p>
+      </div>
+    </div>
+  </main>
+  <script src="/js/bundle-ad0d1ca756.js" defer></script>
+</body>
+</html>

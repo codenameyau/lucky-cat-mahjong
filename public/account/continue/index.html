@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://play.luckycatmahjong.com wss://play.luckycatmahjong.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Signing in | Lucky Cat Mahjong</title>
+  <meta name="description" content="Finishing a sign-in with Google or Apple.">
+  <meta name="theme-color" content="#4a0f1c">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/account.6bef92159b.css">
+</head>
+<body>
+  <main id="account" class="online-lobby account-page" data-account-page="continue">
+    <div class="online-card account-card">
+      <div class="account-top">
+        <a id="account-back" href="/play-mahjong-online/">Back</a>
+        <a id="account-me" class="account-me" href="/account/" hidden></a>
+      </div>
+      <div class="account-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 id="account-title" class="online-title">Signing in</h1>
+      </div>
+      <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
+      <div id="account-body" hidden>
+        <p id="account-working" class="account-alt">One moment...</p>
+        <form id="profile-form" class="account-form" novalidate hidden>
+          <p class="account-hint">Finish your account: the rest of the sign-up form.</p>
+          <div class="account-field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" readonly>
+          </div>
+          <div class="account-pair account-pair-keep">
+            <div class="account-field">
+              <label for="f-username">Username</label>
+              <input id="f-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required aria-describedby="f-username-check">
+              <p id="f-username-check" class="account-hint" aria-live="polite"></p>
+            </div>
+            <div class="account-field">
+              <label for="f-birth">Date of birth</label>
+              <input id="f-birth" name="dateOfBirth" type="date" min="1900-01-01" required aria-describedby="f-birth-hint">
+              <p id="f-birth-hint" class="account-hint">Accounts are for players 13 or older.</p>
+            </div>
+          </div>
+          <label class="account-check account-terms"><input id="f-terms" name="terms" type="checkbox" required> <span data-sentence="I'm 13 or older, and I accept the {terms} and {privacy}."><a href="/terms-and-conditions/" target="_blank" rel="noopener" data-slot="terms">terms &amp; conditions</a> <a href="/privacy-policy/" target="_blank" rel="noopener" data-slot="privacy">privacy policy</a></span></label>
+          <button type="submit" class="online-btn online-btn-gold account-submit">Next</button>
+        </form>
+        <p id="account-status" class="account-status" role="alert"></p>
+        <div id="account-next" class="account-btn-row" hidden>
+          <a id="account-next-login" href="/account/log-in/" class="online-btn online-btn-gold" hidden>Try again</a>
+          <a id="account-next-profile" href="/account/" class="online-btn" hidden>Your account</a>
+          <a id="account-next-play" href="/play-mahjong-online/" class="online-btn" hidden>Play online</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="/js/bundle-ad0d1ca756.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://play.luckycatmahjong.com wss://play.luckycatmahjong.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Sign up | Lucky Cat Mahjong</title>
+  <meta name="description" content="Make a Lucky Cat Mahjong account to keep your online games and your username.">
+  <meta name="theme-color" content="#4a0f1c">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/account.6bef92159b.css">
+</head>
+<body>
+  <main id="account" class="online-lobby account-page" data-account-page="sign-up">
+    <div class="online-card account-card">
+      <div class="account-top">
+        <a id="account-back" href="/play-mahjong-online/">Back</a>
+        <a id="account-me" class="account-me" href="/account/" hidden></a>
+      </div>
+      <div class="account-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 class="online-title">Sign up</h1>
+        <p class="online-lead">Sign up to play mahjong online for free.</p>
+      </div>
+      <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
+      <p id="account-signed-in" class="account-alt" hidden><span>You're logged in.</span> <a href="/account/">Your account</a></p>
+      <div id="account-body" hidden>
+        <form id="signup-form" class="account-form" novalidate>
+          <div class="account-field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required>
+            <p id="f-email-hint" class="account-hint"></p>
+          </div>
+          <div class="account-field">
+            <label for="f-password">Password</label>
+            <input id="f-password" name="password" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="f-password-hint">
+            <p id="f-password-hint" class="account-hint" data-min-hint>At least 10 characters.</p>
+          </div>
+          <div class="account-field">
+            <label for="f-username">Username</label>
+            <input id="f-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required aria-describedby="f-username-check">
+            <p id="f-username-check" class="account-hint" aria-live="polite"></p>
+          </div>
+          <div class="account-field">
+            <label for="f-birth">Date of birth</label>
+            <input id="f-birth" name="dateOfBirth" type="date" min="1900-01-01" required aria-describedby="f-birth-hint">
+            <p id="f-birth-hint" class="account-hint">Accounts are for players 13 or older.</p>
+          </div>
+          <div class="account-trap" aria-hidden="true">
+            <input id="f-trap" name="lcm-hp-field" type="text" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other">
+          </div>
+          <label class="account-check account-terms"><input id="f-terms" name="terms" type="checkbox" required> <span data-sentence="I'm 13 or older, and I accept the {terms} and {privacy}."><a href="/terms-and-conditions/" target="_blank" rel="noopener" data-slot="terms">terms &amp; conditions</a> <a href="/privacy-policy/" target="_blank" rel="noopener" data-slot="privacy">privacy policy</a></span></label>
+          <div id="f-turnstile" class="account-turnstile" hidden></div>
+          <button type="submit" class="online-btn online-btn-gold account-submit">Sign up</button>
+          <p id="account-status" class="account-status" role="alert"></p>
+        </form>
+        <div id="account-providers" class="account-providers account-providers-after" hidden>
+          <p class="account-or">or</p>
+          <button type="button" id="account-google" class="online-btn account-provider" hidden>Continue with Google</button>
+          <button type="button" id="account-apple" class="online-btn account-provider" hidden>Continue with Apple</button>
+        </div>
+        <p class="account-alt"><span>Have an account?</span> <a id="account-to-login" href="/account/log-in/">Log in</a></p>
+      </div>
+    </div>
+  </main>
+  <script src="/js/bundle-ad0d1ca756.js" defer></script>
+</body>
+</html>

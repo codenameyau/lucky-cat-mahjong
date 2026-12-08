@@ -53,9 +53,9 @@
   <link rel="manifest" href="/play-mahjong/manifest.webmanifest">
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/css/fonts.1bbdd0278e.css">
-  <link rel="stylesheet" href="/css/styles.c23359e0ab.css">
-  <link rel="stylesheet" href="/css/play.fb154c29c2.css">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
   <script>
     // Class the first paint. The form's default is Practice and a red Start,
     // and a script after the buttons is already too late to stop that flash.
@@ -117,7 +117,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-67143d80e5.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-a8f788e5ac.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,7 +161,7 @@
     }
   }
   </script>
-  <script>window.LCM_WORDS = {"New Game":"ហ្គេមថ្មី"};</script>
+  <script>window.LCM_WORDS = {"New Game":"ហ្គេមថ្មី","1 player online":"អ្នកលេង ១ នាក់កំពុងអនឡាញ","{n} players online":"អ្នកលេង {n} នាក់កំពុងអនឡាញ","Play mahjong online (beta)":"លេងម៉ាចុងអនឡាញ (សាកល្បង)"};</script>
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -251,6 +251,7 @@
             if (learn) { learn.hidden = false; learn.classList.add("btn-white"); learn.classList.remove("btn-primary"); }
           })();
         </script>
+        <p class="play-online" data-online-link hidden><a data-evt="play_online_click" data-loc="play_hero" data-online-link-text></a><span class="play-online-live" data-online-live hidden></span></p>
         <p class="play-note">រចនាសម្រាប់ទូរស័ព្ទ ហើយល្អបំផុតលើកុំព្យូទ័រ។ ហ្គេមរបស់អ្នករក្សាទុកដោយខ្លួនឯង ហើយលេងបានក្រៅបណ្តាញ។</p>
       </div>
     </section>

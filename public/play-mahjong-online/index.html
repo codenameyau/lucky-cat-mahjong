@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Play Mahjong Online | Lucky Cat Mahjong</title>
+  <meta name="description" content="Play Hong Kong mahjong online with people anywhere, as a guest.">
+  <meta name="author" content="Lucky Cat Mahjong">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#4a0f1c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="canonical" href="https://luckycatmahjong.com/play-mahjong-online/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lucky Cat Mahjong">
+  <meta property="og:title" content="Play Mahjong Online | Lucky Cat Mahjong">
+  <meta property="og:description" content="Play Hong Kong mahjong online with people anywhere, as a guest.">
+  <meta property="og:url" content="https://luckycatmahjong.com/play-mahjong-online/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta property="og:image:alt" content="Lucky Cat Mahjong logo">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Play Mahjong Online | Lucky Cat Mahjong">
+  <meta name="twitter:description" content="Play Hong Kong mahjong online with people anywhere, as a guest.">
+  <meta name="twitter:image" content="https://luckycatmahjong.com/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Lucky Cat Mahjong logo">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/assets/logo.png" type="image/png" sizes="1024x1063">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Lucky Cat">
+  <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <script>
+    // The colour theme from the saved game prefs, before the first paint. No saved theme
+    // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
+    try {
+      var prefs = JSON.parse(localStorage.getItem("lcm-play-prefs") || "{}");
+      if (prefs.lang === "ar") document.documentElement.dir = "rtl";
+      var t = prefs.theme;
+      if (typeof t === "string" && /^[a-z]+$/.test(t)) document.documentElement.setAttribute("data-theme", t);
+      var c = getComputedStyle(document.documentElement).getPropertyValue("--theme-meta").trim();
+      if (c) {
+        document.querySelector("meta[name=\"theme-color\"]").setAttribute("content", c);
+        document.documentElement.style.backgroundColor = c;
+      }
+    } catch (e) {}
+  </script>
+  <script>
+    // Google Analytics runs on the live site only. On localhost and private network
+    // addresses (192.168.x.x, 10.x.x.x, 172.16-31.x.x, .local) gtag does nothing, so
+    // testing never adds events. There, each call is kept in window.lcmLocalEvents
+    // instead, so a test can read what would have been sent.
+    window.dataLayer = window.dataLayer || [];
+    var localHost = /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/i.test(location.hostname);
+    function gtag(){ if (!localHost) dataLayer.push(arguments); else (window.lcmLocalEvents = window.lcmLocalEvents || []).push([].slice.call(arguments)); }
+    // js/analytics-id.js loads with defer, so it doesn't hold up the first paint. It runs
+    // before the page's other deferred scripts (they run in order) and its onload runs
+    // this, so the IDs and the cookie choice still come before the page view and every
+    // event. Google's own script (about 180 KB) is fetched once the page has loaded, so it
+    // doesn't compete with the logo and the stylesheet; calls made before then wait in
+    // dataLayer and are sent when it arrives.
+    window.lcmStartAnalytics = function lcmStartAnalytics() {
+      if (window.lcmAnalyticsStarted) return;
+      window.lcmAnalyticsStarted = true;
+      // The visitor and session IDs and the cookie choice (js/analytics-id.js), before the page view.
+      if (window.lcmAnalytics) window.lcmAnalytics.start(gtag);
+      if (!localHost) {
+        gtag("js", new Date());
+        gtag("config", "G-B514HH987M");
+        var loadGtag = function () {
+          var gaScript = document.createElement("script");
+          gaScript.async = true;
+          gaScript.src = "https://www.googletagmanager.com/gtag/js?id=G-B514HH987M";
+          document.head.appendChild(gaScript);
+        };
+        if (document.readyState === "complete") loadGtag();
+        else window.addEventListener("load", loadGtag);
+      }
+    }
+  </script>
+  <script src="/js/bundle-d2e9492183.js" defer onerror="lcmStartAnalytics()"></script>
+</head>
+<body>
+  <main id="online-lobby" class="online-lobby online-portal-page">
+    <div class="online-card online-portal">
+      <div class="online-top">
+        <div class="online-top-start">
+          <a id="online-back" href="/play-mahjong/" class="online-back" data-evt="online_back_click" data-loc="online_header"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span>Back</span></a>
+          <span class="online-lang-wrap">
+            <button type="button" id="online-lang" class="online-account-link online-lang" aria-haspopup="menu" aria-expanded="false" aria-controls="online-lang-menu" hidden><span class="visually-hidden">Language</span><span id="online-lang-flag" class="online-lang-flag" aria-hidden="true"></span><span id="online-lang-label" class="online-lang-label"></span></button>
+            <span id="online-lang-menu" class="lang-menu online-lang-menu" role="menu" aria-label="Language" hidden></span>
+          </span>
+        </div>
+        <nav id="online-account" class="online-account" aria-label="Your account" hidden>
+          <a id="online-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-account-link" data-evt="online_account_click" data-loc="online_header">Log in</a>
+          <a id="online-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-account-link is-gold" data-evt="online_account_click" data-loc="online_header">Sign up</a>
+          <a id="online-profile" href="/account/" class="online-account-link is-me" data-evt="online_account_click" data-loc="online_header" hidden></a>
+        </nav>
+      </div>
+      <header class="online-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 class="online-title">Play mahjong online <span class="online-tag online-beta">Beta</span></h1>
+        <p id="online-live" class="online-live" data-online-live hidden></p>
+        <div id="online-friends-slot" class="online-friends-slot" hidden>
+          <button type="button" id="online-friends" class="online-btn online-friends" aria-haspopup="dialog" aria-controls="friends-sheet" hidden>Friends: 0 online</button>
+          <a id="online-friends-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-friends-signup" data-evt="online_account_click" data-loc="online_friends" hidden>Sign up to add friends</a>
+        </div>
+        <a id="online-verify" href="/account/" class="online-verify" role="status" hidden></a>
+      </header>
+      <div id="online-invites" class="invite-notices" aria-live="polite" hidden></div>
+      <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title" hidden>
+        <h2 id="online-quick-title" class="online-mode-title">Quick Play</h2>
+        <p id="online-me" class="online-me" hidden></p>
+        <fieldset id="online-speeds" class="online-speeds">
+          <legend class="visually-hidden">Table speed</legend>
+          <label class="online-speed"><input type="radio" name="online-speed" value="blitz"><span class="online-speed-name">Blitz</span><span class="online-speed-time">10s per move</span></label>
+          <label class="online-speed"><input type="radio" name="online-speed" value="fast" checked><span class="online-speed-name">Fast</span><span class="online-speed-time">30s per move</span></label>
+          <label class="online-speed"><input type="radio" name="online-speed" value="normal"><span class="online-speed-name">Normal</span><span class="online-speed-time">60s per move</span></label>
+        </fieldset>
+        <button type="button" id="online-play" class="online-btn online-btn-gold online-play">Play now</button>
+        <div id="online-queue" class="online-queue" role="status" aria-live="polite" hidden>
+          <span class="online-spinner" aria-hidden="true"></span>
+          <p id="online-queue-text" class="online-queue-text">Finding players...</p>
+          <p id="online-fill" class="online-fill"></p>
+          <button type="button" id="online-cancel" class="online-btn">Cancel</button>
+        </div>
+      </section>
+      <div id="online-more" class="online-more" hidden>
+        <section class="online-mode is-soon" aria-labelledby="online-ranked-title">
+          <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>
+          <span id="online-ranked-soon" class="online-tag">Coming soon</span>
+          <p class="online-mode-note">Play for a rating. Needs an account.</p>
+          <button type="button" class="online-btn" disabled aria-describedby="online-ranked-soon">Play Ranked</button>
+        </section>
+        <section id="online-private" class="online-mode online-private" aria-labelledby="online-private-title">
+          <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
+          <p class="online-mode-note">Play with friends at a table of your own.</p>
+          <form id="online-private-form" class="online-private-row" novalidate>
+            <button type="button" id="online-private-create" class="online-btn">Create a table</button>
+            <div class="online-row online-private-join">
+              <label for="online-private-code" class="visually-hidden">Table code</label>
+              <input id="online-private-code" class="online-code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16" placeholder="Table code" enterkeyhint="go">
+              <button type="submit" id="online-private-join" class="online-btn">Join</button>
+            </div>
+          </form>
+        </section>
+      </div>
+      <section id="online-room" class="online-mode online-room" aria-labelledby="online-room-title" hidden>
+        <h2 id="online-room-title" class="online-mode-title">Private Table</h2>
+        <p class="online-room-label">Table code</p>
+        <p id="online-room-code" class="online-room-code" aria-live="polite"></p>
+        <p id="online-room-speed" class="online-room-speed"></p>
+        <div class="online-row online-room-share">
+          <label for="online-room-link" class="visually-hidden">Link to the table</label>
+          <input id="online-room-link" class="online-code online-room-link" readonly>
+          <button type="button" id="online-room-copy" class="online-btn">Copy</button>
+          <button type="button" id="online-room-send" class="online-btn" hidden>Share</button>
+        </div>
+        <button type="button" id="online-room-invite" class="online-btn online-room-invite" aria-haspopup="dialog" aria-controls="friends-sheet" hidden>Invite friends</button>
+        <p id="online-room-invited" class="online-mode-note online-room-invited" hidden></p>
+        <ul id="online-room-people" class="online-seats online-room-people"></ul>
+        <p id="online-room-note" class="online-mode-note" aria-live="polite"></p>
+        <div class="online-row online-room-actions">
+          <button type="button" id="online-room-start" class="online-btn online-btn-gold">Start</button>
+          <button type="button" id="online-room-leave" class="online-btn">Leave</button>
+        </div>
+      </section>
+      <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
+      <button type="button" id="online-fix" class="online-btn online-fix" hidden>Try again</button>
+      <section id="online-soon" class="online-soon" hidden>
+        <p class="online-note">Online play is coming soon. Until then, play against three computer players.</p>
+        <a href="/play-mahjong/" class="online-btn online-btn-gold online-play">Play against the computer</a>
+      </section>
+      <section id="online-over" class="online-over" hidden>
+        <h2>Final points</h2>
+        <ol id="online-standings" class="online-seats"></ol>
+        <button type="button" id="online-players" class="online-btn online-players" hidden>Report or block a player</button>
+        <a id="online-keep-over" href="/account/sign-up/?back=/play-mahjong-online/" class="online-btn online-btn-gold online-keep" data-evt="online_keep_click" data-loc="online_over" hidden>Sign up to keep this game</a>
+      </section>
+    </div>
+  </main>
+  <div id="play-stage" class="play-stage" data-online hidden>
+    <canvas id="play-canvas" class="play-canvas" tabindex="0" role="application" aria-label="Online mahjong table. Pick a tile with the arrow keys, Enter to discard, Escape for the menu."></canvas>
+    <p id="play-live" class="visually-hidden" aria-live="polite"></p>
+    <div class="rotate-notice" role="alert">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+      <p>Turn your phone upright to play.</p>
+    </div>
+    <dialog id="rules-sheet" class="rules-sheet" aria-labelledby="rules-sheet-title">
+      <div class="rules-sheet-inner">
+        <header class="rules-sheet-head">
+          <h2 id="rules-sheet-title">Rules</h2>
+          <button type="button" class="rules-sheet-close" aria-label="Close the rules">Close</button>
+        </header>
+        <div id="rules-sheet-body" class="rules-sheet-body"></div>
+      </div>
+    </dialog>
+    <dialog id="results-sheet" class="rules-sheet results-sheet" aria-labelledby="results-sheet-title">
+      <div class="rules-sheet-inner">
+        <header class="rules-sheet-head">
+          <h2 id="results-sheet-title">Results</h2>
+          <button type="button" class="rules-sheet-close" aria-label="Close the results">Close</button>
+        </header>
+        <div id="results-sheet-body" class="rules-sheet-body"></div>
+      </div>
+    </dialog>
+    <dialog id="keys-sheet" class="rules-sheet keys-sheet" aria-labelledby="keys-title">
+      <div class="rules-sheet-inner">
+        <header class="rules-sheet-head">
+          <h2 id="keys-title">Keyboard shortcuts</h2>
+          <button type="button" class="rules-sheet-close" aria-label="Close the keyboard shortcuts">Close</button>
+        </header>
+        <p class="rules-sheet-intro">Everything in the game works from the keyboard. Press <kbd>?</kbd> any time to see this list.</p>
+        <div class="keys-grid">
+          <section class="keys-group">
+            <h3>Your turn</h3>
+            <dl>
+              <dt><kbd>←</kbd> <kbd>→</kbd></dt><dd>Move between your tiles</dd>
+              <dt><kbd>↑</kbd> <kbd>↓</kbd></dt><dd>First or last tile</dd>
+              <dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>The first three tiles</dd>
+              <dt><kbd>8</kbd> <kbd>9</kbd> <kbd>0</kbd></dt><dd>The last three tiles</dd>
+              <dt><kbd>4</kbd> <kbd>5</kbd> <kbd>6</kbd> <kbd>7</kbd></dt><dd>Jump to the tiles in between</dd>
+              <dt><kbd>Enter</kbd> <kbd>Space</kbd> <kbd>D</kbd></dt><dd>Discard the tile you picked</dd>
+              <dt><kbd>W</kbd></dt><dd>Win (Mahjong)</dd>
+              <dt><kbd>K</kbd></dt><dd>Kong</dd>
+            </dl>
+          </section>
+          <section class="keys-group">
+            <h3>When a tile is thrown</h3>
+            <dl>
+              <dt><kbd>P</kbd></dt><dd>Pung</dd>
+              <dt><kbd>C</kbd></dt><dd>Chow</dd>
+              <dt><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dt><dd>Pick a chow when there are several</dd>
+              <dt><kbd>K</kbd></dt><dd>Kong</dd>
+              <dt><kbd>W</kbd> <kbd>Enter</kbd></dt><dd>Win (Mahjong)</dd>
+              <dt><kbd>N</kbd> <kbd>Space</kbd></dt><dd>Pass</dd>
+            </dl>
+          </section>
+          <section class="keys-group">
+            <h3>Any time</h3>
+            <dl>
+              <dt><kbd>M</kbd></dt><dd>Sound: off, on, music</dd>
+              <dt><kbd>R</kbd></dt><dd>Rules</dd>
+              <dt><kbd>Esc</kbd></dt><dd>Menu, or close a window</dd>
+              <dt><kbd>?</kbd></dt><dd>This list</dd>
+            </dl>
+          </section>
+          <section class="keys-group">
+            <h3>Between hands</h3>
+            <dl>
+              <dt><kbd>Enter</kbd> <kbd>Space</kbd></dt><dd>See the results, after the hands are shown</dd>
+              <dt><kbd>Enter</kbd> <kbd>N</kbd></dt><dd>Play again</dd>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </dialog>
+  </div>
+  <dialog id="players-sheet" class="rules-sheet players-sheet" aria-labelledby="players-sheet-title">
+    <div class="rules-sheet-inner">
+      <header class="rules-sheet-head">
+        <h2 id="players-sheet-title">Players</h2>
+        <button type="button" class="rules-sheet-close" aria-label="Close the players">Close</button>
+      </header>
+      <p class="rules-sheet-intro">Nobody is told that you reported or blocked them.</p>
+      <ul id="players-sheet-list" class="players-list"></ul>
+      <p id="players-sheet-note" class="players-note" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+  <dialog id="friends-sheet" class="rules-sheet friends-sheet" aria-labelledby="friends-sheet-title">
+    <div class="rules-sheet-inner">
+      <header class="rules-sheet-head">
+        <h2 id="friends-sheet-title">Friends</h2>
+        <button type="button" class="rules-sheet-close" aria-label="Close the friends list">Close</button>
+      </header>
+      <p id="friends-sheet-note" class="players-note" role="status" aria-live="polite"></p>
+      <div id="friends-sheet-body" class="friends-sheet-body"></div>
+    </div>
+  </dialog>
+  <dialog id="report-sheet" class="rules-sheet report-sheet" aria-labelledby="report-sheet-title">
+    <form id="report-form" class="rules-sheet-inner" method="dialog">
+      <header class="rules-sheet-head">
+        <h2 id="report-sheet-title">Report a player</h2>
+        <button type="button" class="rules-sheet-close" aria-label="Close the report">Close</button>
+      </header>
+      <p id="report-who" class="rules-sheet-intro"></p>
+      <fieldset class="report-reasons">
+        <legend>Why?</legend>
+        <label><input type="radio" name="report-reason" value="name" required> Offensive username</label>
+        <label><input type="radio" name="report-reason" value="cheating"> Cheating or collusion</label>
+        <label><input type="radio" name="report-reason" value="harassment"> Harassment</label>
+        <label><input type="radio" name="report-reason" value="other"> Something else</label>
+      </fieldset>
+      <label for="report-note" class="report-note-label">Anything to add (optional)</label>
+      <textarea id="report-note" class="report-note" maxlength="500" rows="3"></textarea>
+      <p id="report-status" class="players-note" role="status" aria-live="polite"></p>
+      <div class="online-row report-actions">
+        <button type="submit" id="report-send" class="online-btn online-btn-gold">Send report</button>
+      </div>
+    </form>
+  </dialog>
+
+</body>
+</html>

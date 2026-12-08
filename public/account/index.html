@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://play.luckycatmahjong.com wss://play.luckycatmahjong.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Your account | Lucky Cat Mahjong</title>
+  <meta name="description" content="Your Lucky Cat Mahjong account: your username, your details and how you sign in.">
+  <meta name="theme-color" content="#4a0f1c">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/account.6bef92159b.css">
+</head>
+<body>
+  <main id="account" class="online-lobby account-page" data-account-page="profile">
+    <div class="online-card account-card">
+      <div class="account-top">
+        <a id="account-back" href="/play-mahjong-online/">Play online</a>
+      </div>
+      <div class="account-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 class="online-title">Your account</h1>
+        <p id="account-hello" class="online-lead"></p>
+      </div>
+      <div id="account-invites" class="invite-notices" aria-live="polite" hidden></div>
+      <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
+      <div id="account-out" class="account-section" hidden>
+        <p>You're not logged in.</p>
+        <div class="account-btn-row">
+          <a href="/account/log-in/" class="online-btn online-btn-gold">Log in</a>
+          <a href="/account/sign-up/" class="online-btn">Sign up</a>
+        </div>
+      </div>
+      <p id="account-working" class="account-alt" hidden>One moment...</p>
+      <p id="account-status" class="account-status" role="alert"></p>
+      <div id="account-body" hidden>
+        <div id="verify-box" class="account-banner" role="status" hidden>
+          <p>Confirm your email: open the link we sent you. Until then you can play Quick Play and private tables, but not ranked games, friends, or Google and Apple.</p>
+          <p id="verify-deadline" class="account-hint" data-sentence="An account whose email isn't confirmed by {date} is deleted."><span data-slot="date"></span></p>
+          <button type="button" id="verify-resend" class="online-btn">Send the link again</button>
+        </div>
+        <section class="account-section" aria-labelledby="h-about">
+          <h2 id="h-about">About you</h2>
+          <dl class="account-facts">
+            <dt>Username</dt><dd id="v-username"></dd>
+            <dt>Email</dt><dd><span id="v-email"></span> <span id="v-verified" class="account-tag" hidden>Confirmed</span><span id="v-unverified" class="account-tag is-warn" hidden>Not confirmed yet</span></dd>
+            <dt>Date of birth</dt><dd id="v-birth"></dd>
+            <dt>Games kept</dt><dd id="v-games"></dd>
+          </dl>
+          <p class="account-hint">Your date of birth can't be changed here: to fix a mistake, write to us.</p>
+        </section>
+
+        <section id="friends-settings" class="account-section" aria-labelledby="h-friends" hidden>
+          <h2 id="h-friends">Friends and profile</h2>
+          <p class="account-hint">Other players see only your profile: your username, country and online game statistics, and your city and gender (if you gave one) when you choose to show them. If you're under 18, only you see your city and gender.</p>
+          <div class="account-btn-row">
+            <a id="link-player" href="/account/player/" class="online-btn">Your profile</a>
+            <a id="link-friends" href="/account/friends/" class="online-btn">Friends</a>
+          </div>
+          <label class="account-check"><input id="f-show-online" type="checkbox" checked> <span>Show friends when I'm online</span></label>
+          <p class="account-hint">When it's off, your friends always see you as offline. You still see them.</p>
+          <label class="account-check"><input id="f-show-details" type="checkbox"> <span>Show my city and gender on my profile</span></label>
+          <p id="f-show-details-young" class="account-hint" hidden>You can show your city and gender when you're 18.</p>
+        </section>
+
+        <section class="account-section" aria-labelledby="h-username">
+          <h2 id="h-username">Username</h2>
+          <form id="username-form" class="account-form" novalidate>
+            <div class="account-field">
+              <label for="f-username">New username</label>
+              <input id="f-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required aria-describedby="f-username-check f-username-hint">
+              <p id="f-username-check" class="account-hint" aria-live="polite"></p>
+              <p id="f-username-hint" class="account-hint">A username can be changed once every 30 days. Your old one is kept for you for 30 days.</p>
+            </div>
+            <button type="submit" class="online-btn">Change username</button>
+          </form>
+        </section>
+
+        <section class="account-section" aria-labelledby="h-details">
+          <h2 id="h-details">Where you play</h2>
+          <form id="details-form" class="account-form" novalidate>
+            <div class="account-field">
+              <label for="f-country">Country</label>
+              <div class="combo">
+                <input id="f-country" name="country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required>
+                <ul id="f-country-list" class="combo-list" hidden></ul>
+              </div>
+            </div>
+            <div class="account-pair">
+              <div class="account-field">
+                <label for="f-city">City</label>
+                <div class="combo">
+                  <input id="f-city" name="city" type="text" autocomplete="address-level2" autocapitalize="words" spellcheck="false" required>
+                  <ul id="f-city-list" class="combo-list" hidden></ul>
+                </div>
+              </div>
+              <div class="account-field" id="f-postal-field">
+                <label for="f-postal">Postal code</label>
+                <input id="f-postal" name="postalCode" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="16">
+              </div>
+            </div>
+            <div class="account-pair">
+              <div class="account-field">
+                <label for="f-gender">Gender (optional)</label>
+                <div class="combo">
+                  <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
+                  <ul id="f-gender-list" class="combo-list" hidden></ul>
+                </div>
+              </div>
+              <div class="account-field">
+                <label for="f-language">Language for emails</label>
+                <select id="f-language" name="language"></select>
+              </div>
+            </div>
+            <button type="submit" class="online-btn">Save changes</button>
+          </form>
+        </section>
+
+        <section class="account-section" aria-labelledby="h-email">
+          <h2 id="h-email">Change your email</h2>
+          <form id="email-form" class="account-form" novalidate>
+            <div class="account-field">
+              <label for="f-new-email">New email</label>
+              <input id="f-new-email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required>
+            </div>
+            <div class="account-field" id="f-email-password-field">
+              <label for="f-email-password">Your password</label>
+              <input id="f-email-password" name="password" type="password" autocomplete="current-password" maxlength="128">
+            </div>
+            <p id="email-change-hint" class="account-hint">We'll send a link to the new email. Opening it changes your email and logs you out everywhere else.</p>
+            <p id="email-fix-hint" class="account-hint" hidden>Your email isn't confirmed yet, so it changes at once, and the link to confirm it goes to the new one.</p>
+            <button type="submit" class="online-btn">Send the link</button>
+          </form>
+        </section>
+
+        <section class="account-section" aria-labelledby="h-methods">
+          <h2 id="h-methods">How you sign in</h2>
+          <ul class="account-methods">
+            <li id="m-password" hidden><span><span class="account-method-name">Password</span></span><button type="button" class="online-btn" data-unlink="password">Remove</button></li>
+            <li id="m-google" hidden><span><span class="account-method-name">Google</span><span class="account-method-email"></span></span><button type="button" class="online-btn" data-unlink="google">Unlink</button></li>
+            <li id="m-apple" hidden><span><span class="account-method-name">Apple</span><span class="account-method-email"></span></span><button type="button" class="online-btn" data-unlink="apple">Unlink</button></li>
+          </ul>
+          <div class="account-btn-row">
+            <button type="button" id="link-google" class="online-btn account-provider" hidden>Link Google</button>
+            <button type="button" id="link-apple" class="online-btn account-provider" hidden>Link Apple</button>
+          </div>
+          <form id="password-change-form" class="account-form" novalidate hidden>
+            <h3 class="account-label">Change your password</h3>
+            <div class="account-field">
+              <label for="f-current">Current password</label>
+              <input id="f-current" name="current" type="password" autocomplete="current-password" maxlength="128" required>
+            </div>
+            <div class="account-field">
+              <label for="f-new-password">New password</label>
+              <input id="f-new-password" name="password" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="f-new-password-hint">
+              <p id="f-new-password-hint" class="account-hint" data-min-hint>At least 10 characters.</p>
+            </div>
+            <p class="account-hint">Changing it logs you out everywhere else.</p>
+            <button type="submit" class="online-btn">Change password</button>
+          </form>
+          <div id="password-add" hidden>
+            <p class="account-hint">Your account has no password. We can email you a link to add one.</p>
+            <button type="button" id="password-add-request" class="online-btn">Email me a link to add a password</button>
+          </div>
+        </section>
+
+        <!-- Blocked players (M7): GET /blocks lists them, POST /blocks/remove unblocks one. -->
+        <section id="blocked" class="account-section" aria-labelledby="h-blocked" hidden>
+          <h2 id="h-blocked">Blocked players</h2>
+          <p class="account-hint">Quick Play never seats you with a player you blocked. They aren't told.</p>
+          <p id="blocked-none" class="account-hint" hidden>You haven't blocked anyone.</p>
+          <ul id="blocked-list" class="account-methods"></ul>
+        </section>
+
+        <section class="account-section" aria-labelledby="h-sessions">
+          <h2 id="h-sessions">Log out</h2>
+          <div class="account-btn-row">
+            <button type="button" id="logout" class="online-btn">Log out</button>
+            <button type="button" id="logout-all" class="online-btn">Log out everywhere</button>
+          </div>
+          <p class="account-hint">Log out everywhere ends your account's sign-in on every device. A game you're playing goes on until it ends.</p>
+        </section>
+
+        <section class="account-section" aria-labelledby="h-delete">
+          <h2 id="h-delete">Delete your account</h2>
+          <p>Your email, date of birth, city and the ways you sign in are deleted at once. Games you played stay in the other players' records, with your name changed to "Deleted player". Games and replays saved on this device aren't touched.</p>
+          <p class="account-hint">The server's backups keep a copy for up to 14 days. Your username is held for 30 days, so no one else can take it meanwhile.</p>
+          <label class="account-check"><input id="f-delete-sure" type="checkbox"> <span>I understand. This can't be undone.</span></label>
+          <button type="button" id="delete" class="online-btn account-danger" disabled>Delete my account</button>
+        </section>
+      </div>
+    </div>
+  </main>
+  <dialog id="reauth" class="account-dialog" aria-labelledby="reauth-title">
+    <h2 id="reauth-title">Sign in again</h2>
+    <p>For your safety, sign in again to do that.</p>
+    <form id="reauth-form" class="account-form" novalidate>
+      <div class="account-field" id="reauth-password-field">
+        <label for="f-reauth">Your password</label>
+        <input id="f-reauth" name="password" type="password" autocomplete="current-password" maxlength="128">
+      </div>
+      <button type="submit" id="reauth-submit" class="online-btn online-btn-gold">Continue</button>
+      <button type="button" id="reauth-google" class="online-btn account-provider" hidden>Continue with Google</button>
+      <button type="button" id="reauth-apple" class="online-btn account-provider" hidden>Continue with Apple</button>
+      <button type="button" id="reauth-cancel" class="online-btn">Not now</button>
+      <p id="reauth-status" class="account-status is-error" role="alert"></p>
+    </form>
+  </dialog>
+  <script src="/js/bundle-bc6314c9d4.js" defer></script>
+</body>
+</html>

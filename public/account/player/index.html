@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://play.luckycatmahjong.com wss://play.luckycatmahjong.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Profile | Lucky Cat Mahjong</title>
+  <meta name="description" content="A player's profile on Lucky Cat Mahjong: their username, where they play and their online games.">
+  <meta name="theme-color" content="#4a0f1c">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/account.6bef92159b.css">
+</head>
+<body>
+  <main id="account" class="online-lobby account-page" data-account-page="player">
+    <div class="online-card account-card">
+      <div class="account-top">
+        <a id="account-back" href="/play-mahjong-online/">Play online</a>
+        <a id="account-other" href="/account/friends/">Friends</a>
+      </div>
+      <div class="account-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 class="online-title">Profile</h1>
+      </div>
+      <div id="account-invites" class="invite-notices" aria-live="polite" hidden></div>
+      <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
+      <div id="account-out" class="account-section" hidden>
+        <p>Log in to see your friends and profile.</p>
+        <div class="account-btn-row">
+          <a href="/account/log-in/" class="online-btn online-btn-gold">Log in</a>
+          <a href="/account/sign-up/" class="online-btn">Sign up</a>
+        </div>
+      </div>
+      <p id="account-working" class="account-alt" hidden>One moment...</p>
+      <p id="account-status" class="account-status" role="alert"></p>
+      <div id="account-body" class="account-section" hidden>
+        <div id="player-box"></div>
+      </div>
+    </div>
+  </main>
+  <script src="/js/bundle-b14b7839ac.js" defer></script>
+</body>
+</html>

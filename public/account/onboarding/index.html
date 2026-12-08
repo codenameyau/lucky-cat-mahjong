@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://play.luckycatmahjong.com wss://play.luckycatmahjong.com; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Where you play | Lucky Cat Mahjong</title>
+  <meta name="description" content="The last step of signing up for Lucky Cat Mahjong: where you play.">
+  <meta name="theme-color" content="#4a0f1c">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
+  <link rel="stylesheet" href="/css/styles.04519e138c.css">
+  <link rel="stylesheet" href="/css/play.88b7dc2665.css">
+  <link rel="stylesheet" href="/css/account.6bef92159b.css">
+</head>
+<body>
+  <main id="account" class="online-lobby account-page" data-account-page="onboarding">
+    <div class="online-card account-card">
+      <div class="account-top">
+        <a id="account-back" href="/play-mahjong-online/">Back</a>
+        <a id="account-me" class="account-me" href="/account/" hidden></a>
+      </div>
+      <div class="account-head">
+        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <h1 class="online-title">Where you play</h1>
+        <p class="online-lead">One last step, so we can match you with nearby players.</p>
+      </div>
+      <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
+      <p id="account-working" class="account-alt" hidden>One moment...</p>
+      <div id="account-out" class="account-section" hidden>
+        <p>You're not logged in.</p>
+        <div class="account-btn-row">
+          <a id="account-to-login" href="/account/log-in/" class="online-btn online-btn-gold">Log in</a>
+          <a id="account-to-signup" href="/account/sign-up/" class="online-btn">Sign up</a>
+        </div>
+      </div>
+      <div id="account-body" hidden>
+        <form id="onboarding-form" class="account-form" novalidate>
+          <div class="account-field">
+            <label for="f-country">Country</label>
+            <div class="combo">
+              <input id="f-country" name="country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required aria-describedby="f-country-hint">
+              <ul id="f-country-list" class="combo-list" hidden></ul>
+            </div>
+            <p id="f-country-hint" class="account-hint">Accounts aren't offered in Europe yet.</p>
+          </div>
+          <div class="account-pair">
+            <div class="account-field">
+              <label for="f-city">City</label>
+              <div class="combo">
+                <input id="f-city" name="city" type="text" autocomplete="address-level2" autocapitalize="words" spellcheck="false" required>
+                <ul id="f-city-list" class="combo-list" hidden></ul>
+              </div>
+            </div>
+            <div class="account-field" id="f-postal-field">
+              <label for="f-postal">Postal code</label>
+              <input id="f-postal" name="postalCode" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="16">
+            </div>
+          </div>
+          <div class="account-field">
+            <label for="f-gender">Gender (optional)</label>
+            <div class="combo">
+              <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
+              <ul id="f-gender-list" class="combo-list" hidden></ul>
+            </div>
+          </div>
+          <p class="account-hint">You choose in your account whether your profile shows your city and gender.</p>
+          <button type="submit" class="online-btn online-btn-gold account-submit">Done</button>
+        </form>
+      </div>
+      <p id="account-status" class="account-status" role="alert"></p>
+    </div>
+  </main>
+  <script src="/js/bundle-6e7fb274c2.js" defer></script>
+</body>
+</html>
