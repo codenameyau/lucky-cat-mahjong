@@ -605,11 +605,11 @@
     "Sign in to join this table.": "이 테이블에 참가하려면 로그인하세요.",
     "That invite has ended.": "그 초대는 끝났어요.",
     "You can only invite your friends.": "친구만 초대할 수 있어요.",
-    "Create a private table first. Then you can invite friends to it.": "먼저 비공개 테이블을 만드세요. 그러면 친구를 초대할 수 있어요.",
+    "Create or join a private table first. Then you can invite friends to it.": "먼저 비공개 테이블을 만들거나 참가하세요. 그러면 친구를 초대할 수 있어요.",
     "Your table is full.": "테이블이 꽉 찼어요.",
     "They're at your table already.": "이미 내 테이블에 있어요.",
     "They aren't online now.": "지금 온라인이 아니에요.",
-    "You've invited them already.": "이미 초대했어요.",
+    "They're invited to this table already.": "이미 이 테이블에 초대됐어요.",
     "You've sent as many invites as you can for now. Try again later.": "지금은 초대를 더 보낼 수 없어요. 나중에 다시 해 보세요."
   },
   "hands": {

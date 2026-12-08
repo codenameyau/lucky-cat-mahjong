@@ -605,11 +605,11 @@
     "Sign in to join this table.": "この卓に参加するにはログインしてください。",
     "That invite has ended.": "その招待は終了しました。",
     "You can only invite your friends.": "招待できるのはフレンドだけです。",
-    "Create a private table first. Then you can invite friends to it.": "まずプライベート卓を作ってください。そのあとフレンドを招待できます。",
+    "Create or join a private table first. Then you can invite friends to it.": "まずプライベート卓を作るか、参加してください。そのあとフレンドを招待できます。",
     "Your table is full.": "あなたの卓は満席です。",
     "They're at your table already.": "その人はもうあなたの卓にいます。",
     "They aren't online now.": "その人は今オンラインではありません。",
-    "You've invited them already.": "その人はもう招待済みです。",
+    "They're invited to this table already.": "その人はもうこの卓に招待されています。",
     "You've sent as many invites as you can for now. Try again later.": "今送れる招待の数が上限に達しました。しばらくしてからもう一度お試しください。"
   },
   "hands": {

@@ -605,11 +605,11 @@
     "Sign in to join this table.": "Inicia sesión para unirte a esta mesa.",
     "That invite has ended.": "Esa invitación ya terminó.",
     "You can only invite your friends.": "Solo puedes invitar a tus amigos.",
-    "Create a private table first. Then you can invite friends to it.": "Primero crea una mesa privada. Luego podrás invitar a tus amigos.",
+    "Create or join a private table first. Then you can invite friends to it.": "Primero crea una mesa privada o únete a una. Luego podrás invitar a tus amigos.",
     "Your table is full.": "Tu mesa está llena.",
     "They're at your table already.": "Ya está en tu mesa.",
     "They aren't online now.": "No está en línea ahora.",
-    "You've invited them already.": "Ya lo invitaste.",
+    "They're invited to this table already.": "Ya tiene una invitación a esta mesa.",
     "You've sent as many invites as you can for now. Try again later.": "Ya enviaste todas las invitaciones que puedes por ahora. Inténtalo más tarde."
   },
   "hands": {

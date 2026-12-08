@@ -605,11 +605,11 @@
     "Sign in to join this table.": "登入先可以加入呢張枱。",
     "That invite has ended.": "嗰個邀請已經完咗。",
     "You can only invite your friends.": "你只可以邀請你嘅朋友。",
-    "Create a private table first. Then you can invite friends to it.": "請先開一張私人枱，之後就可以邀請朋友過嚟。",
+    "Create or join a private table first. Then you can invite friends to it.": "請先開或者加入一張私人枱，之後就可以邀請朋友過嚟。",
     "Your table is full.": "你張枱已經滿咗。",
     "They're at your table already.": "佢已經喺你張枱。",
     "They aren't online now.": "佢而家唔喺線。",
-    "You've invited them already.": "你已經邀請咗佢。",
+    "They're invited to this table already.": "佢已經收到呢張枱嘅邀請。",
     "You've sent as many invites as you can for now. Try again later.": "你暫時已經發出咗最多嘅邀請。請稍後再試。"
   },
   "hands": {

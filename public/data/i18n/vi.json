@@ -605,11 +605,11 @@
     "Sign in to join this table.": "Đăng nhập để vào bàn này.",
     "That invite has ended.": "Lời mời đó đã hết hạn.",
     "You can only invite your friends.": "Bạn chỉ có thể mời bạn bè của mình.",
-    "Create a private table first. Then you can invite friends to it.": "Hãy tạo bàn riêng trước. Sau đó bạn có thể mời bạn bè vào bàn.",
+    "Create or join a private table first. Then you can invite friends to it.": "Hãy tạo hoặc vào một bàn riêng trước. Sau đó bạn có thể mời bạn bè vào bàn.",
     "Your table is full.": "Bàn của bạn đã đủ người.",
     "They're at your table already.": "Họ đã ở bàn của bạn rồi.",
     "They aren't online now.": "Họ hiện không trực tuyến.",
-    "You've invited them already.": "Bạn đã mời họ rồi.",
+    "They're invited to this table already.": "Họ đã được mời vào bàn này rồi.",
     "You've sent as many invites as you can for now. Try again later.": "Bạn đã gửi số lời mời tối đa cho lúc này. Hãy thử lại sau."
   },
   "hands": {

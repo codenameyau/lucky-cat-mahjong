@@ -605,11 +605,11 @@
     "Sign in to join this table.": "سجّل الدخول لتنضم إلى هذه الطاولة.",
     "That invite has ended.": "انتهت تلك الدعوة.",
     "You can only invite your friends.": "يمكنك دعوة أصدقائك فقط.",
-    "Create a private table first. Then you can invite friends to it.": "أنشئ طاولة خاصة أولًا. بعدها يمكنك دعوة أصدقائك إليها.",
+    "Create or join a private table first. Then you can invite friends to it.": "أنشئ طاولة خاصة أو انضم إلى واحدة أولًا. بعدها يمكنك دعوة أصدقائك إليها.",
     "Your table is full.": "طاولتك ممتلئة.",
     "They're at your table already.": "إنه على طاولتك بالفعل.",
     "They aren't online now.": "إنه غير متصل الآن.",
-    "You've invited them already.": "لقد دعوته بالفعل.",
+    "They're invited to this table already.": "لديه دعوة إلى هذه الطاولة بالفعل.",
     "You've sent as many invites as you can for now. Try again later.": "أرسلت أكبر عدد ممكن من الدعوات حاليًا. حاول مرة أخرى لاحقًا."
   },
   "hands": {

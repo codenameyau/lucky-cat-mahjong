@@ -605,11 +605,11 @@
     "Sign in to join this table.": "Masuk untuk bergabung ke meja ini.",
     "That invite has ended.": "Undangan itu sudah berakhir.",
     "You can only invite your friends.": "Kamu hanya bisa mengundang temanmu.",
-    "Create a private table first. Then you can invite friends to it.": "Buat meja pribadi dulu. Setelah itu kamu bisa mengundang teman ke sana.",
+    "Create or join a private table first. Then you can invite friends to it.": "Buat atau gabung ke meja pribadi dulu. Setelah itu kamu bisa mengundang teman ke sana.",
     "Your table is full.": "Mejamu sudah penuh.",
     "They're at your table already.": "Mereka sudah ada di mejamu.",
     "They aren't online now.": "Mereka sedang tidak online.",
-    "You've invited them already.": "Kamu sudah mengundang mereka.",
+    "They're invited to this table already.": "Mereka sudah diundang ke meja ini.",
     "You've sent as many invites as you can for now. Try again later.": "Kamu sudah mengirim undangan sebanyak mungkin untuk saat ini. Coba lagi nanti."
   },
   "hands": {

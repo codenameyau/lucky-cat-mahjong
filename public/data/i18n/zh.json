@@ -605,11 +605,11 @@
     "Sign in to join this table.": "登录后才能加入这张牌桌。",
     "That invite has ended.": "该邀请已结束。",
     "You can only invite your friends.": "你只能邀请你的好友。",
-    "Create a private table first. Then you can invite friends to it.": "请先创建一张私人牌桌，然后就可以邀请好友加入。",
+    "Create or join a private table first. Then you can invite friends to it.": "请先创建或加入一张私人牌桌，然后就可以邀请好友加入。",
     "Your table is full.": "你的牌桌已满。",
     "They're at your table already.": "对方已在你的牌桌上。",
     "They aren't online now.": "对方现在不在线。",
-    "You've invited them already.": "你已经邀请过对方了。",
+    "They're invited to this table already.": "对方已经被邀请到这张牌桌了。",
     "You've sent as many invites as you can for now. Try again later.": "你目前发出的邀请已达上限。请稍后再试。"
   },
   "hands": {
