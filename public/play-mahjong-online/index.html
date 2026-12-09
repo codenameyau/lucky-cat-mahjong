@@ -33,7 +33,7 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.2202921197.css">
-  <link rel="stylesheet" href="/css/play.73b56fbebc.css">
+  <link rel="stylesheet" href="/css/play.0cba038655.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-1c67ad3c6a.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-79a51df435.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page">
@@ -107,7 +107,6 @@
         <p id="online-live" class="online-live" data-online-live hidden></p>
         <div id="online-friends-slot" class="online-friends-slot" hidden>
           <button type="button" id="online-friends" class="online-btn online-friends" aria-haspopup="dialog" aria-controls="friends-sheet" hidden>Friends: 0 online</button>
-          <a id="online-friends-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-friends-signup" data-evt="online_account_click" data-loc="online_friends" hidden>Sign up to add friends</a>
         </div>
         <a id="online-verify" href="/account/" class="online-verify" role="status" hidden></a>
       </header>
@@ -139,16 +138,25 @@
       <div id="online-more" class="online-more" hidden>
         <section id="online-ranked" class="online-mode online-ranked" aria-labelledby="online-ranked-title">
           <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>
-          <p class="online-mode-note">Play for a rating. One hand at Fast speed.</p>
-          <p id="online-ranked-needs" class="online-mode-note">Needs an account.</p>
+          <p id="online-ranked-note" class="online-mode-note">Play for a rating. Needs an account.</p>
           <p id="online-ranked-rating" class="online-ranked-rating" hidden></p>
           <p id="online-ranked-settling" class="online-mode-note online-ranked-settling" hidden>A rating with ? is still settling: it's sure after 10 rated hands.</p>
           <button type="button" id="online-ranked-play" class="online-btn online-btn-gold" aria-describedby="online-ranked-leave">Play Ranked</button>
           <p id="online-ranked-leave" class="online-mode-note online-ranked-leave">Leaving a ranked game counts as a loss.</p>
         </section>
         <section id="online-private" class="online-mode online-private" aria-labelledby="online-private-title">
-          <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
-          <p class="online-mode-note">Play with friends at a table of your own.</p>
+          <div class="online-mode-head">
+            <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
+            <span class="online-speed-wrap">
+              <button type="button" id="online-private-speed" class="online-btn online-speed-pick" aria-haspopup="menu" aria-expanded="false" aria-controls="online-private-speed-menu"><span class="visually-hidden">Table speed</span><span id="online-private-speed-label" class="online-speed-pick-label"></span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+              <span id="online-private-speed-menu" class="lang-menu online-speed-menu" role="menu" aria-label="Table speed" hidden>
+                <button type="button" id="online-private-speed-blitz" class="online-speed-row" role="menuitemradio" aria-checked="false"><span class="online-speed-row-name">Blitz</span><span class="online-speed-row-time">10s per move</span></button>
+                <button type="button" id="online-private-speed-fast" class="online-speed-row" role="menuitemradio" aria-checked="true"><span class="online-speed-row-name">Fast</span><span class="online-speed-row-time">30s per move</span></button>
+                <button type="button" id="online-private-speed-normal" class="online-speed-row" role="menuitemradio" aria-checked="false"><span class="online-speed-row-name">Normal</span><span class="online-speed-row-time">60s per move</span></button>
+              </span>
+            </span>
+          </div>
+          <p class="online-mode-note">Invite your friends and play in a private table.</p>
           <form id="online-private-form" class="online-private-row" novalidate>
             <button type="button" id="online-private-create" class="online-btn">Create a table</button>
             <div class="online-row online-private-join">
@@ -160,17 +168,19 @@
         </section>
       </div>
       <section id="online-room" class="online-mode online-room" aria-labelledby="online-room-title" hidden>
-        <h2 id="online-room-title" class="online-mode-title">Private Table</h2>
+        <div class="online-mode-head">
+          <h2 id="online-room-title" class="online-mode-title">Private Table</h2>
+          <p id="online-room-speed" class="online-room-speed"></p>
+        </div>
         <p class="online-room-label">Table code</p>
         <p id="online-room-code" class="online-room-code" aria-live="polite"></p>
-        <p id="online-room-speed" class="online-room-speed"></p>
         <div class="online-row online-room-share">
           <label for="online-room-link" class="visually-hidden">Link to the table</label>
           <input id="online-room-link" class="online-code online-room-link" readonly>
           <button type="button" id="online-room-copy" class="online-btn">Copy</button>
           <button type="button" id="online-room-send" class="online-btn" hidden>Share</button>
         </div>
-        <button type="button" id="online-room-invite" class="online-btn online-room-invite" aria-haspopup="dialog" aria-controls="friends-sheet" hidden>Invite friends</button>
+        <p id="online-room-share-note" class="online-mode-note online-room-share-note" hidden></p>
         <p id="online-room-invited" class="online-mode-note online-room-invited" hidden></p>
         <ul id="online-room-people" class="online-seats online-room-people"></ul>
         <p id="online-room-note" class="online-mode-note" aria-live="polite"></p>

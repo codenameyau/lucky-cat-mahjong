@@ -105,7 +105,7 @@
     { "id": "accountSuspendedUntil", "match": "^Your account is suspended until (.+)\\.$", "parts": ["date"] },
     { "id": "accountReason", "match": "^Reason: (.+)$", "parts": ["reason"] },
     { "id": "friendsOnline", "match": "^Friends: (\\d+) online$", "parts": ["n"] },
-    { "id": "inviteFrom", "match": "^(.+) invites you to a private table\\.$", "parts": ["name"] },
+    { "id": "inviteToTable", "match": "^(.+) invites you to their table\\.$", "parts": ["name"] },
     { "id": "invitedNames", "match": "^Invited: (.+)\\.$", "parts": ["names"] }
   ],
   "shared": {
@@ -802,7 +802,6 @@
     "Past year",
     "Delete",
     "Clear history",
-    "Cancel",
     "Opens the link",
     "Announcement dismissed.",
     "Tap for next.",
