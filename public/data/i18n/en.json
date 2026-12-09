@@ -92,6 +92,8 @@
     { "id": "playAgainIn", "match": "^Play again \\((\\d+)\\)$", "parts": ["n"] },
     { "id": "seeResultsIn", "match": "^See results \\((\\d+)\\)$", "parts": ["n"] },
     { "id": "seatJoined", "match": "^(.+) joined the table\\.$", "parts": ["name"] },
+    { "id": "seatAway", "match": "^(.+) lost connection\\. The timer plays for them until they're back\\.$", "parts": ["name"] },
+    { "id": "seatBack", "match": "^(.+) is back\\.$", "parts": ["name"] },
     { "id": "onlinePlayingAs", "match": "^You play as (.+)$", "parts": ["name"] },
     { "id": "onlinePlayers", "match": "^(\\d[\\d,]*) players online$", "parts": ["n"] },
     { "id": "onlineWaiting", "match": "^Finding players\\.\\.\\. \\((\\d+) waiting\\)$", "parts": ["n"] },
@@ -106,6 +108,7 @@
     { "id": "accountReason", "match": "^Reason: (.+)$", "parts": ["reason"] },
     { "id": "friendsOnline", "match": "^Friends: (\\d+) online$", "parts": ["n"] },
     { "id": "inviteToTable", "match": "^(.+) invites you to their table\\.$", "parts": ["name"] },
+    { "id": "verifySentTo", "match": "^We sent the link to (.+)\\. It works for 24 hours\\.$", "parts": ["email"] },
     { "id": "invitedNames", "match": "^Invited: (.+)\\.$", "parts": ["names"] }
   ],
   "shared": {

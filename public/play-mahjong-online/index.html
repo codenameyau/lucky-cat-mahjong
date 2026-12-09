@@ -32,8 +32,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.2202921197.css">
-  <link rel="stylesheet" href="/css/play.0cba038655.css">
+  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
+  <link rel="stylesheet" href="/css/play.06e5754b65.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-79a51df435.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-9b319dec37.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page">
@@ -99,6 +99,7 @@
           <a id="online-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-account-link" data-evt="online_account_click" data-loc="online_header">Log in</a>
           <a id="online-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-account-link is-gold" data-evt="online_account_click" data-loc="online_header">Sign up</a>
           <a id="online-profile" href="/account/" class="online-account-link is-me" data-evt="online_account_click" data-loc="online_header" hidden></a>
+          <a id="online-unverified" href="/account/" class="online-account-link is-warn" hidden>Unverified</a>
         </nav>
       </div>
       <header class="online-head">
@@ -108,9 +109,32 @@
         <div id="online-friends-slot" class="online-friends-slot" hidden>
           <button type="button" id="online-friends" class="online-btn online-friends" aria-haspopup="dialog" aria-controls="friends-sheet" hidden>Friends: 0 online</button>
         </div>
-        <a id="online-verify" href="/account/" class="online-verify" role="status" hidden></a>
       </header>
+      <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
+      <button type="button" id="online-fix" class="online-btn online-fix" hidden>Try again</button>
       <div id="online-invites" class="invite-notices" aria-live="polite" hidden></div>
+      <section id="online-over" class="online-over" aria-labelledby="online-over-title" hidden>
+        <h2 id="online-over-title">Final points</h2>
+        <ol id="online-standings" class="online-seats"></ol>
+        <div class="online-row online-over-actions">
+          <button type="button" id="online-over-again" class="online-btn online-btn-gold" hidden>Play again</button>
+          <button type="button" id="online-over-lobby" class="online-btn">Back to the lobby</button>
+        </div>
+        <button type="button" id="online-players" class="online-btn online-players" hidden>Report or block a player</button>
+        <a id="online-keep-over" href="/account/sign-up/?back=/play-mahjong-online/" class="online-btn online-btn-gold online-keep" data-evt="online_keep_click" data-loc="online_over" hidden>Sign up to keep this game</a>
+      </section>
+      <section id="online-invited" class="online-mode online-invited" aria-labelledby="online-invited-title" hidden>
+        <h2 id="online-invited-title" class="online-mode-title">You're invited to a table.</h2>
+        <p class="online-invited-table"><span class="online-invited-label">Table code</span> <strong id="online-invited-code" class="online-invited-code" dir="ltr"></strong></p>
+        <p id="online-invited-signin" class="online-mode-note" hidden>Log in or sign up to join. You'll come back here to join the table.</p>
+        <button type="button" id="online-invited-go" class="online-btn online-btn-gold online-play">Join</button>
+        <div id="online-invited-account" class="online-invited-account" hidden>
+          <a id="online-invited-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-btn online-btn-gold" data-evt="online_account_click" data-loc="online_join">Log in</a>
+          <a id="online-invited-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-btn" data-evt="online_account_click" data-loc="online_join">Sign up</a>
+        </div>
+        <button type="button" id="online-invited-guest" class="online-btn" hidden>Join as a guest</button>
+        <button type="button" id="online-invited-lobby" class="online-btn online-invited-lobby">Back to the lobby</button>
+      </section>
       <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title" hidden>
         <h2 id="online-quick-title" class="online-mode-title">Quick Play</h2>
         <p id="online-me" class="online-me" hidden></p>
@@ -189,17 +213,12 @@
           <button type="button" id="online-room-leave" class="online-btn">Leave</button>
         </div>
       </section>
-      <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
-      <button type="button" id="online-fix" class="online-btn online-fix" hidden>Try again</button>
       <section id="online-soon" class="online-soon" hidden>
         <p class="online-note">Online play is coming soon. Until then, play against three computer players.</p>
         <a href="/play-mahjong/" class="online-btn online-btn-gold online-play">Play against the computer</a>
       </section>
-      <section id="online-over" class="online-over" hidden>
-        <h2>Final points</h2>
-        <ol id="online-standings" class="online-seats"></ol>
-        <button type="button" id="online-players" class="online-btn online-players" hidden>Report or block a player</button>
-        <a id="online-keep-over" href="/account/sign-up/?back=/play-mahjong-online/" class="online-btn online-btn-gold online-keep" data-evt="online_keep_click" data-loc="online_over" hidden>Sign up to keep this game</a>
+      <section id="online-down" class="online-soon online-down" hidden>
+        <a id="online-down-offline" href="/play-mahjong/" class="online-btn online-btn-gold online-play" data-evt="online_offline_click" data-loc="online_down">Play against the computer</a>
       </section>
     </div>
   </main>
@@ -299,6 +318,20 @@
       </header>
       <p id="friends-sheet-note" class="players-note" role="status" aria-live="polite"></p>
       <div id="friends-sheet-body" class="friends-sheet-body"></div>
+    </div>
+  </dialog>
+  <dialog id="block-sheet" class="rules-sheet report-sheet block-sheet" aria-labelledby="block-sheet-title" aria-describedby="block-what">
+    <div class="rules-sheet-inner">
+      <header class="rules-sheet-head">
+        <h2 id="block-sheet-title">Block this player?</h2>
+        <button type="button" class="rules-sheet-close" aria-label="Close without blocking">Close</button>
+      </header>
+      <p id="block-who" class="rules-sheet-intro block-who"></p>
+      <p id="block-what" class="block-what">You won't be seated with them in Quick Play or Ranked, and neither of you can join the other's private tables. If you're friends, you won't be any more. They aren't told. You can unblock them from your account page.</p>
+      <div class="online-row report-actions">
+        <button type="button" id="block-cancel" class="online-btn">Cancel</button>
+        <button type="button" id="block-confirm" class="online-btn online-btn-gold">Block</button>
+      </div>
     </div>
   </dialog>
   <dialog id="report-sheet" class="rules-sheet report-sheet" aria-labelledby="report-sheet-title">

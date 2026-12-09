@@ -12,15 +12,15 @@
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.2202921197.css">
-  <link rel="stylesheet" href="/css/play.0cba038655.css">
-  <link rel="stylesheet" href="/css/account.ba4959db84.css">
+  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
+  <link rel="stylesheet" href="/css/play.06e5754b65.css">
+  <link rel="stylesheet" href="/css/account.06a3225c3f.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="continue">
     <div class="online-card account-card">
       <div class="account-top">
-        <a id="account-back" href="/play-mahjong-online/">Back</a>
+        <a id="account-back" class="online-back" href="/play-mahjong-online/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span id="account-back-label">Back</span></a>
         <a id="account-me" class="account-me" href="/account/" hidden></a>
       </div>
       <div class="account-head">
@@ -36,17 +36,15 @@
             <label for="f-email">Email</label>
             <input id="f-email" name="email" type="email" readonly>
           </div>
-          <div class="account-pair account-pair-keep">
-            <div class="account-field">
-              <label for="f-username">Username</label>
-              <input id="f-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required aria-describedby="f-username-check">
-              <p id="f-username-check" class="account-hint" aria-live="polite"></p>
-            </div>
-            <div class="account-field">
-              <label for="f-birth">Date of birth</label>
-              <input id="f-birth" name="dateOfBirth" type="date" min="1900-01-01" required aria-describedby="f-birth-hint">
-              <p id="f-birth-hint" class="account-hint">Accounts are for players 13 or older.</p>
-            </div>
+          <div class="account-field">
+            <label for="f-username">Username</label>
+            <input id="f-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="40" required aria-describedby="f-username-check">
+            <p id="f-username-check" class="account-hint" aria-live="polite"></p>
+          </div>
+          <div class="account-field">
+            <label for="f-birth">Date of birth</label>
+            <input id="f-birth" name="dateOfBirth" type="date" min="1900-01-01" required aria-describedby="f-birth-hint">
+            <p id="f-birth-hint" class="account-hint">Accounts are for players 13 or older.</p>
           </div>
           <label class="account-check account-terms"><input id="f-terms" name="terms" type="checkbox" required> <span data-sentence="I'm 13 or older, and I accept the {terms} and {privacy}."><a href="/terms-and-conditions/" target="_blank" rel="noopener" data-slot="terms">terms &amp; conditions</a> <a href="/privacy-policy/" target="_blank" rel="noopener" data-slot="privacy">privacy policy</a></span></label>
           <button type="submit" class="online-btn online-btn-gold account-submit">Next</button>
@@ -60,6 +58,6 @@
       </div>
     </div>
   </main>
-  <script src="/js/bundle-89dbb540a4.js" defer></script>
+  <script src="/js/bundle-95b08b6b4a.js" defer></script>
 </body>
 </html>
