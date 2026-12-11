@@ -1000,7 +1000,6 @@
     "choices": ["모델의 예상: ", { "each": "items", "as": "{move|doing:하면} {ev|score}", "join": ", " }, "."],
     "choicesWin": ["그러면 화료 확률은 {p|pct|josa:이에요}", { "if": "faan >= 1", "then": "(화료 시 약 {faan|faan})" }, "."],
     "policyChoices": ["{name|josa:은} ", { "each": "items", "as": "{p|pct} 확률로 {move|doing:하고}", "asLast": "{p|pct} 확률로 {move|doing:해요}", "join": ", " }, "."],
-    "usualCall": "여기서는 보통 {move|doing:하지만}, 모델은 그쪽의 기대값을 더 낮게 봐요.",
     "modelPick": ["{name|josa:은} 이 버림패를 가장 높게 평가해요({p|pct}", { "if": "pWin >= 0.01", "then": [", 화료 확률 {pWin|pct}", { "if": "faan >= 1", "then": ", 화료 시 약 {faan|faan}" }]}, ")."],
     "modelChoices": ["{name|josa:은} ", { "each": "items", "as": "{move|move} {p|pct}", "join": ", " }, "로 평가해요."],
     "compareShare": "{name|josa:은} {bestTile|tile|josa:을} {best|pct}, {mineTile|tile|josa:을} {mine|pct}로 평가해요.",

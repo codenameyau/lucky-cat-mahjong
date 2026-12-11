@@ -1046,7 +1046,6 @@
     "choices": ["يتوقع النموذج ", { "each": "items", "as": "{ev|score} إذا اخترت {move|move}", "join": { "sep": "، ", "last": " و" } }, "."],
     "choicesWin": ["هذا يمنحك فرصة فوز {p|pct}", { "if": "faan >= 1", "then": "، بحوالي {faan|faan} عند الفوز" }, "."],
     "policyChoices": ["{name} يختار ", { "each": "items", "as": "{move|move} في {p|pct} من الحالات", "join": { "sep": "، ", "last": " و" } }, "."],
-    "usualCall": "الخيار المعتاد هنا هو {move|move}، لكن النموذج يتوقع منه أقل.",
     "modelPick": ["{name} يمنح هذه الرمية أعلى تقييم، {p|pct}", { "if": "pWin >= 0.01", "then": ["، مع فرصة فوز {pWin|pct}", { "if": "faan >= 1", "then": "، بحوالي {faan|faan} عند الفوز" }]}, "."],
     "modelChoices": ["{name} يقيّم ", { "each": "items", "as": "{move|move} بنسبة {p|pct}", "join": { "sep": "، ", "last": " و" }}, "."],
     "compareShare": "{name} يقيّم {bestTile|tile} بنسبة {best|pct} و{mineTile|tile} بنسبة {mine|pct}.",

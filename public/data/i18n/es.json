@@ -1088,7 +1088,6 @@
       },
       "."
     ],
-    "usualCall": "Lo habitual aquí sería {move|move}, pero el modelo espera menos de esa jugada.",
     "modelPick": ["{name} da a este descarte la nota más alta, un {p|pct}", { "if": "pWin >= 0.01", "then": [", con {pWin|chance} de probabilidad de ganar", { "if": "faan >= 1", "then": ", unos {faan|faan} si gana" }]}, "."],
     "modelChoices": ["{name} valora ", { "each": "items", "as": "{move|move} con un {p|pct}", "join": { "sep": ", ", "last": " y " }}, "."],
     "compareShare": "{name} valora {bestTile|el} con un {best|pct} y {mineTile|el} con un {mine|pct}.",

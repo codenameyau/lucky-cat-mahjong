@@ -996,7 +996,6 @@
     "choices": ["Mô hình dự tính ", { "each": "items", "as": "{ev|score} nếu bạn {move|move}", "join": { "sep": ", ", "last": " và " } }, "."],
     "choicesWin": ["Như vậy khả năng ù là {p|pct}", { "if": "faan >= 1", "then": ", khoảng {faan|faan} khi ù" }, "."],
     "policyChoices": ["{name} sẽ ", { "each": "items", "as": "{move|move} {p|pct} số lần", "join": { "sep": ", ", "last": " và " } }, "."],
-    "usualCall": "Thông thường ở đây sẽ {move|move}, nhưng mô hình dự tính cách đó được ít hơn.",
     "modelPick": ["{name} chấm quân đánh này cao nhất, {p|pct}", { "if": "pWin >= 0.01", "then": [", với khả năng ù {pWin|pct}", { "if": "faan >= 1", "then": ", khoảng {faan|faan} khi ù" }]}, "."],
     "modelChoices": ["{name} chấm ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " và " }}, "."],
     "compareShare": "{name} chấm {bestTile|tile} {best|pct} và {mineTile|tile} {mine|pct}.",

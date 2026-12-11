@@ -999,7 +999,6 @@
     "choices": ["モデルの期待値：", { "each": "items", "as": "{move|move}なら{ev|score}", "join": "、" }, "。"],
     "choicesWin": ["その場合の和了率は{p|pct}です", { "if": "faan >= 1", "then": "（和了時は約{faan|faan}）" }, "。"],
     "policyChoices": ["{name}は", { "each": "items", "as": "{move|move}を{p|pct}", "join": "、" }, "の割合で選びます。"],
-    "usualCall": "ここは普通なら{move|move}ですが、モデルはそれでは見込みが下がると見ています。",
     "modelPick": ["{name}はこの打牌を最も高く評価しています（{p|pct}", { "if": "pWin >= 0.01", "then": ["、和了率{pWin|pct}", { "if": "faan >= 1", "then": "、和了時は約{faan|faan}" }]}, "）。"],
     "modelChoices": ["{name}の評価は", { "each": "items", "as": "{move|move}{p|pct}", "join": "、" }, "です。"],
     "compareShare": "{name}の評価は{bestTile|tile}が{best|pct}、{mineTile|tile}が{mine|pct}です。",

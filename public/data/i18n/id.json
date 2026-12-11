@@ -1019,7 +1019,6 @@
     "choices": ["Model memperkirakan ", { "each": "items", "as": "{ev|score} jika kamu {move|move}", "join": { "sep": ", ", "last": " dan " } }, "."],
     "choicesWin": ["Itu memberi peluang menang {p|pct}", { "if": "faan >= 1", "then": ", sekitar {faan|faan} jika menang" }, "."],
     "policyChoices": ["{name} akan ", { "each": "items", "as": "{move|move} dalam {p|pct} kasus", "join": { "sep": ", ", "last": " dan " } }, "."],
-    "usualCall": "Biasanya di sini pilihannya {move|move}, tapi model memperkirakan hasilnya lebih kecil.",
     "modelPick": ["{name} menilai buangan ini paling tinggi, {p|pct}", { "if": "pWin >= 0.01", "then": [", dengan peluang menang {pWin|pct}", { "if": "faan >= 1", "then": ", sekitar {faan|faan} jika menang" }]}, "."],
     "modelChoices": ["{name} menilai ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " dan " }}, "."],
     "compareShare": "{name} menilai {bestTile|tile} {best|pct} dan {mineTile|tile} {mine|pct}.",

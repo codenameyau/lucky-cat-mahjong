@@ -1016,7 +1016,6 @@
     "choices": ["ម៉ូដែល\u200bរំពឹង ", { "each": "items", "as": "{ev|score} បើ\u200bអ្នក\u200b{move|move}", "join": { "sep": ", ", "last": " និង " } }, "។"],
     "choicesWin": ["វា​ផ្តល់​ឱកាស​ឈ្នះ {p|pct}", { "if": "faan >= 1", "then": " ប្រហែល {faan|faan} ពេល​ឈ្នះ" }, "។"],
     "policyChoices": ["{name} នឹង ", { "each": "items", "as": "{move|move} {p|pct} នៃ\u200bករណី", "join": { "sep": ", ", "last": " និង " } }, "។"],
-    "usualCall": "ការ\u200bហៅ\u200bធម្មតា\u200bនៅ\u200bទីនេះ\u200bគឺ\u200b{move|move} ប៉ុន្តែ\u200bម៉ូដែល\u200bរំពឹង\u200bផល\u200bតិច\u200bជាង\u200bពី\u200bវា។",
     "modelPick": ["{name} វាយ​តម្លៃ​ការ​បោះ​ចោល​នេះ​ខ្ពស់​ជាង​គេ {p|pct}", { "if": "pWin >= 0.01", "then": [" ជាមួយ​ឱកាស​ឈ្នះ {pWin|pct}", { "if": "faan >= 1", "then": " ប្រហែល {faan|faan} ពេល​ឈ្នះ" }]}, "។"],
     "modelChoices": ["{name} វាយ​តម្លៃ ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " និង " }}, "។"],
     "compareShare": "{name} វាយ​តម្លៃ​{bestTile|tile} {best|pct} និង​{mineTile|tile} {mine|pct}។",

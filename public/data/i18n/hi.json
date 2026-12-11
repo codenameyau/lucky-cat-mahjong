@@ -1550,7 +1550,6 @@
       },
       "।"
     ],
-    "usualCall": "यहाँ आम तौर पर {move|move} ठीक माना जाता, लेकिन मॉडल को उससे कम की उम्मीद है।",
     "modelPick": ["{name} इस टाइल को सबसे ऊपर रखता है, {p|pct} पर", { "if": "pWin >= 0.01", "then": [", और जीतने का {pWin|chance} मौका है", { "if": "faan >= 1", "then": ", जीतने पर लगभग {faan|faan}" }]}, "।"],
     "modelChoices": ["{name} की रेटिंग: ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " और " }}, "।"],
     "compareShare": "{name} {bestTile|tileO} को {best|pct} और {mineTile|tileO} को {mine|pct} देता है।",

@@ -982,7 +982,6 @@
     "choices": ["模型估计的期望值：", { "each": "items", "as": "{move|move}的话 {ev|score}", "join": "，" }, "。"],
     "choicesWin": ["这样胡牌的机会是 {p|pct}", { "if": "faan >= 1", "then": "，胡牌时约 {faan|faan}" }, "。"],
     "policyChoices": ["{name}", { "each": "items", "as": "有 {p|pct} 的时候选择{move|move}", "join": "，" }, "。"],
-    "usualCall": "这里通常会{move|move}，但模型估计这样的期望值更低。",
     "modelPick": ["{name}对这张牌评分最高，为 {p|pct}", { "if": "pWin >= 0.01", "then": ["，胡牌机会 {pWin|pct}", { "if": "faan >= 1", "then": "，胡牌时约 {faan|faan}" }]}, "。"],
     "modelChoices": ["{name}评分：", { "each": "items", "as": "{move|move} {p|pct}", "join": "，" }, "。"],
     "compareShare": "{name}对{bestTile|tile}评分 {best|pct}，对{mineTile|tile}评分 {mine|pct}。",

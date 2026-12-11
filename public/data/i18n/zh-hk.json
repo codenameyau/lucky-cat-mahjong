@@ -982,7 +982,6 @@
     "choices": ["模型估計：", { "each": "items", "as": "{move|move}嘅話預期得 {ev|score}", "join": "，" }, "。"],
     "choicesWin": ["咁樣食糊機會係 {p|pct}", { "if": "faan >= 1", "then": "，食糊時約 {faan|faan}" }, "。"],
     "policyChoices": ["{name}", { "each": "items", "as": "有 {p|pct} 機會{move|move}", "join": "，" }, "。"],
-    "usualCall": "呢度通常會{move|move}，但模型估計咁做預期得分較少。",
     "modelPick": ["{name}對呢隻牌評分最高，係 {p|pct}", { "if": "pWin >= 0.01", "then": ["，食糊機會 {pWin|pct}", { "if": "faan >= 1", "then": "，食糊時約 {faan|faan}" }]}, "。"],
     "modelChoices": ["{name}評分：", { "each": "items", "as": "{move|move} {p|pct}", "join": "，" }, "。"],
     "compareShare": "{name}對{bestTile|tile}評分 {best|pct}，對{mineTile|tile}評分 {mine|pct}。",
