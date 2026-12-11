@@ -956,15 +956,7 @@
       { "if": "hands", "then": "{hands|hand|josa:으로} " },
       "{faan|faan}!"
     ],
-    "aim": [
-      "{hand|hand|josa:을} 노리세요(",
-      {
-        "if": "faan >= 13",
-        "then": "상한 13판)",
-        "else": ["약 {faan|faan}", { "if": "bonus > 0", "then": ", 보너스 +{bonus}판" }, ")", { "if": "short", "then": ". 다만 최소 {short}판에는 못 미쳐요" }]
-      },
-      "."
-    ],
+    "aim": { "if": "bare", "then": "{hand|hand|josa:을} 노리세요.", "else": ["{hand|hand|josa:을} 노리세요(", { "if": "faan >= 13", "then": "상한 13판)", "else": ["약 {faan|faan}", { "if": "bonus > 0", "then": ", 보너스 +{bonus}판" }, ")", { "if": "short", "then": ". 다만 최소 {short}판에는 못 미쳐요" }]}, "."]},
     "need": "화료까지 {n}장 더 필요해요.",
     "ready": "텐파이예요. 화료하려면 {tiles|tiles|josa:이} 필요해요(남은 패 {left}장).",
     "playSafe": "안전하게 버리세요. 패산이 거의 떨어져서 화료하기는 어려워요.",
@@ -999,16 +991,23 @@
     "speedsCall": "{call|in:callThe|josa:으로} 손이 더 빨라져요.",
     "offPlanCall": "{call|in:callThe|josa:은} {hand|hand}에는 도움이 안 돼요.",
     "notEnoughCall": "{call|in:callThe|josa:은} 도움이 충분하지 않아요.",
-    "modelEv": ["모델은 이 버림패로 {ev|score|josa:을} 예상해요", { "if": "pWin >= 0.01", "then": "(화료 확률 {pWin|pct})" }, "."],
+    "modelEv": ["모델은 이 버림패로 {ev|score|josa:을} 예상해요", { "if": "pWin >= 0.01", "then": ["(화료 확률 {pWin|pct}", { "if": "faan >= 1", "then": ", 화료 시 약 {faan|faan}" }, ")"]}, "."],
     "modelNext": ["두 번째로 좋은 건 {tile|tile|josa:을} 버리는 거예요(", { "if": "ev != null", "then": "{ev|score}", "else": "약 {p|pct}" }, ")."],
     "policy": "{name|josa:은} {p|pct} 확률로 이 패를 버려요.",
     "policyNext": "다음으로 자주 버리는 패는 {tile|tile|josa:으로}, {p|pct|josa:이에요}.",
     "odds": ["패산이 떨어지기 전에 {hand|hand|josa:을} 완성할 확률은 약 ", { "if": "live", "then": "{p|pct|josa:이고}, 도움이 되는 패는 {live}장이에요.", "else": "{p|pct|josa:이에요}." }],
     "claimOdds": ["패산이 떨어지기 전에 {hand|hand|josa:을} 완성할 확률: ", { "each": "items", "as": "{move|doing:하면} 약 {p|pct}", "join": ", " }, "."],
     "choices": ["모델의 예상: ", { "each": "items", "as": "{move|doing:하면} {ev|score}", "join": ", " }, "."],
-    "choicesWin": "그러면 화료 확률은 {p|pct|josa:이에요}.",
+    "choicesWin": ["그러면 화료 확률은 {p|pct|josa:이에요}", { "if": "faan >= 1", "then": "(화료 시 약 {faan|faan})" }, "."],
     "policyChoices": ["{name|josa:은} ", { "each": "items", "as": "{p|pct} 확률로 {move|doing:하고}", "asLast": "{p|pct} 확률로 {move|doing:해요}", "join": ", " }, "."],
     "usualCall": "여기서는 보통 {move|doing:하지만}, 모델은 그쪽의 기대값을 더 낮게 봐요.",
+    "modelPick": ["{name|josa:은} 이 버림패를 가장 높게 평가해요({p|pct}", { "if": "pWin >= 0.01", "then": [", 화료 확률 {pWin|pct}", { "if": "faan >= 1", "then": ", 화료 시 약 {faan|faan}" }]}, ")."],
+    "modelChoices": ["{name|josa:은} ", { "each": "items", "as": "{move|move} {p|pct}", "join": ", " }, "로 평가해요."],
+    "compareShare": "{name|josa:은} {bestTile|tile|josa:을} {best|pct}, {mineTile|tile|josa:을} {mine|pct}로 평가해요.",
+    "searchPick": [{ "if": "draws", "then": "{draws}번 쯔모 앞까지 ", "else": "앞을 " }, "내다보면, {name|josa:은} 이 버림패를 빨리 화료하기에 가장 좋다고 봐요", { "if": "p >= 0.01", "then": " (예측 점수 {p|pct})" }, "."],
+    "followPlan": ["{hand|hand|josa:을} 노리는 당신의 계획대로라면 대신 ", { "select": "move.type", "cases": { "pass": "패스하세요", "discard": "{move.tile|tile|josa:을} 버리세요" }, "else": "{move|doing:하세요}" }, "."],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|tile|josa:이} 점수가 더 높지만, 버리면 {hand|hand} 계획이 깨지므로 {name|josa:은} 그 패를 지키고 {tile|tile|josa:을} 버려요.", "mustGo": "{held|tile|josa:이} 점수가 더 높지만, {name|josa:은} {hand|hand}에 쓸 수 없는 패부터 버려요.", "loneDragon": "{held|tile|josa:이} 점수가 더 높지만, 아무도 내지 않은 삼원패는 텐파이가 될 때까지 지켜요.", "neighborHold": "{held|tile|josa:이} 점수가 더 높지만, 이웃의 패에 도움이 될 수 있어 {name|josa:은} 그 패를 붙잡아요.", "flushBackup": "{held|tile|josa:이} 점수가 더 높지만, {name|josa:은} 그 종류를 {hand|hand}의 예비로 남겨 둬요.", "pivot": "{held|tile|josa:이} 점수가 더 높지만, 버리면 텐파이에서 더 먼 패로 바뀌어요.", "widerFirst": "{held|tile|josa:이} 점수가 더 높지만, {tile|tile|josa:을} 버려야 더 넓은 대기를 지켜요.", "nearReady": "{held|tile|josa:이} 점수가 더 높지만, 버리면 텐파이에 이렇게 가까운 패가 더 멀어져요.", "deadTile": "{held|tile|josa:이} 점수가 더 높지만, {tile|tile|josa:은} {hand|hand}에 쓸모가 없어 먼저 버려요.", "honors": "{held|tile|josa:이} 점수가 더 높지만, {name|josa:은} 자패를 평소 순서대로 버려요." }, "else": "{held|tile|josa:이} 점수가 더 높지만, 이 패에서는 {name}의 규칙상 {tile|tile|josa:을} 먼저 버려요." },
+    "mustGo": "{tile|tile|josa:은} {hand|hand}에 쓸모가 없어 먼저 버려요.",
     "readReady": "모델은 {seat|in:seats|josa:이} 텐파이라고 봐요(가능성 {p|pct}).",
     "readDeal": "모델은 지금 이 패로 누군가 화료할 확률을 {p|pct|josa:으로} 봐요.",
     "readHand": "모델은 화료한다면 {hand|hand|josa:이} 될 거라고 봐요(가능성 {p|pct}).",
@@ -1260,11 +1259,11 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name|josa:은} Jorge Yau처럼 손을 읽은 뒤, 그의 가장 좋은 선택지들 가운데 신경망이 평균 가치로 골라요. 화료 확률, 화료의 크기, 화료패를 내줄 위험을 따져요. 균형 잡힌 전략이에요. Lucky Cat이 가장 많은 화료를, Only Orphans가 가장 큰 손을 노린다면, 이 전략은 자주, 그리고 크게 화료하려고 해요. 숫자가 받쳐 주면 빠르고 작은 손보다 느리고 큰 손을 고르고, 화료패를 내주는 것이 모든 점수에 들어 있어서 더 안전하게 둬요.",
+      "summary": "{name|josa:은} Jorge Yau처럼 손을 읽은 뒤, 두 신경망이 모든 수에 점수를 매겨요. 화료 확률, 화료의 크기, 화료패를 내줄 위험, 그리고 판이 끝나는 각 방식이 게임 전체에서의 순위에 어떤 영향을 주는지를 따져요. 게임에서 이기려고 둬요. Lucky Cat이 가장 많은 화료를, Only Orphans가 가장 큰 손을 노린다면, 이 전략은 게임이 끝날 때 가장 많은 점수를 갖는 것을 노려요. 자주 화료하고 대부분 작은 손으로 화료하며, 화료패를 내주는 것이 모든 점수에 들어 있어서 더 안전하게 둬요.",
       "details": [
         "먼저 Jorge Yau처럼 손을 읽어요: 만들 손, 아직 닿을 수 있는 다른 손, 텐파이까지 몇 장인지, 아직 살아 있는 패, 버림패마다의 위험. 이렇게 해서 선택마다 그의 가장 좋은 몇 가지로 좁혀요.",
-        "그다음 신경망이 선택지마다 점수를 매겨요. 그 선택 뒤에 국이 어떻게 끝날지 예측해요: 쯔모나 론으로 화료, 화료패 내주기, 다른 사람의 화료, 유국, 그리고 화료하면 몇 판인지. 이것을 하나의 점수, 곧 그 선택지의 평균 점수에 화료 확률 보너스를 더한 값으로 합쳐요. 점수가 가장 높은 것을 둬요.",
-        "목표: 둘 다 잡는 것, 크기를 포기하지 않고 될 수 있는 한 많이 화료하는 거예요. 빠르고 작은 화료와 느리고 큰 화료를 같은 잣대로 매기니, 숫자가 받쳐 주면 더 큰 손을 기다릴 수 있어요. 그리고 화료패를 내주는 것이 모든 점수에 들어 있어서, 따로 규칙이 없어도 안전하게 둬요.",
+        "그다음 두 신경망이 각 선택지에 점수를 매겨요. 그 뒤에 판이 어떻게 끝날지 예측해요: 쯔모나 론으로 화료, 방총, 다른 사람의 화료, 유국, 그리고 화료한다면 몇 판인지요. 첫 번째는 예전의 Neural Cat이 두던 점수를 내요. 그 선택지에 대한 신경망 자신의 선호에, 화료가 클수록 커지는 화료 확률 보너스를 더하고, 마지막 라운드에서는 앞서 있을 때 위험을 줄이고 뒤처져 있을 때 더 큰 화료를 노려요. 두 번째는 그 선택지가 게임 전체 순위에 주는 가치와 이번 판을 화료할 확률을 더해요. 가장 높은 점수를 두고, 코치가 보여 주고 수를 평가하는 점수도 바로 이 점수예요.",
+        "목표: 게임에서 이기는 것. 판이 끝나는 각 방식을, 게임이 끝날 때 가장 많은 점수를 가질 확률을 얼마나 바꾸는지로 따져요. 기준은 모두가 볼 수 있는 각자의 점수와 남은 판 수예요. 그래서 앞서 있을 때는 더 안전하게 두고, 따라잡아야 할 때는 큰 손의 가치가 올라가요. 대부분은 더 빠른 화료를 고르고, 화료패를 내주는 것이 모든 점수에 들어 있어서, 따로 규칙이 없어도 안전하게 둬요.",
         "가져오기와 깡도 똑같아요. 패스, 각각의 퐁, 치, 깡, 그리고 그 뒤의 가장 좋은 버림패까지 모두 점수를 매겨요. 신경망의 선택이 Jorge Yau의 판단보다 점수가 높으면 신경망의 선택을 따라요."
       ]
     },
@@ -1364,7 +1363,7 @@
     "This week": "이번 주",
     "All time": "전체 기간",
     "Last week": "지난 7일",
-    "Past 30 days": "지난 30일",
+    "Past month": "지난 한 달",
     "Past year": "지난 1년",
     "Delete": "삭제",
     "Clear history": "기록 지우기",

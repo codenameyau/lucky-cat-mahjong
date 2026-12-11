@@ -1009,19 +1009,7 @@
       { "if": "hands", "then": " ({hands|hand})" },
       " y suma {faan|faan}!"
     ],
-    "aim": [
-      "Ve por {hand|hand}, ",
-      {
-        "if": "faan >= 13",
-        "then": "el límite de 13 faan",
-        "else": [
-          "{faan|about}",
-          { "if": "bonus > 0", "then": " +{bonus} faan de extras" },
-          { "if": "short", "then": ", sin llegar al mínimo de {short} faan" }
-        ]
-      },
-      "."
-    ],
+    "aim": { "if": "bare", "then": "Ve por {hand|hand}.", "else": ["Ve por {hand|hand}, ", { "if": "faan >= 13", "then": "el límite de 13 faan", "else": ["{faan|about}", { "if": "bonus > 0", "then": " +{bonus} faan de extras" }, { "if": "short", "then": ", sin llegar al mínimo de {short} faan" }]}, "."]},
     "need": { "if": "n = 1", "then": "Te falta 1 ficha para ganar.", "else": "Te faltan {n} fichas para ganar." },
     "ready": ["Mano lista. Necesitas {tiles|tiles} para ganar (", { "if": "left = 1", "then": "queda 1 ficha", "else": "quedan {left} fichas" }, ")."],
     "playSafe": "Juega seguro. El muro casi se acabó y es poco probable ganar.",
@@ -1063,7 +1051,7 @@
     "speedsCall": "{call|in:callThe} acelera tu mano.",
     "offPlanCall": "{call|in:callThe} no sirve para {hand|hand}.",
     "notEnoughCall": "{call|in:callThe} no ayuda lo suficiente.",
-    "modelEv": ["El modelo espera {ev|score} de este descarte", { "if": "pWin >= 0.01", "then": ", con {pWin|chance} de probabilidad de ganar" }, "."],
+    "modelEv": ["El modelo espera {ev|score} de este descarte", { "if": "pWin >= 0.01", "then": [", con {pWin|chance} de probabilidad de ganar", { "if": "faan >= 1", "then": ", unos {faan|faan} si gana" }]}, "."],
     "modelNext": ["El siguiente mejor descarte es {tile|el}: ", { "if": "ev != null", "then": "{ev|score}", "else": "alrededor del {p|pct}" }, "."],
     "policy": "{name} descarta esta ficha el {p|pct} de las veces.",
     "policyNext": "El siguiente descarte más probable es {tile|el}: el {p|pct} de las veces.",
@@ -1090,7 +1078,7 @@
       },
       "."
     ],
-    "choicesWin": "Eso da {p|chance} de probabilidad de ganar.",
+    "choicesWin": ["Eso da {p|chance} de probabilidad de ganar", { "if": "faan >= 1", "then": ", unos {faan|faan} si gana" }, "."],
     "policyChoices": [
       "{name} ",
       {
@@ -1101,6 +1089,13 @@
       "."
     ],
     "usualCall": "Lo habitual aquí sería {move|move}, pero el modelo espera menos de esa jugada.",
+    "modelPick": ["{name} da a este descarte la nota más alta, un {p|pct}", { "if": "pWin >= 0.01", "then": [", con {pWin|chance} de probabilidad de ganar", { "if": "faan >= 1", "then": ", unos {faan|faan} si gana" }]}, "."],
+    "modelChoices": ["{name} valora ", { "each": "items", "as": "{move|move} con un {p|pct}", "join": { "sep": ", ", "last": " y " }}, "."],
+    "compareShare": "{name} valora {bestTile|el} con un {best|pct} y {mineTile|el} con un {mine|pct}.",
+    "searchPick": ["Mirando", { "if": "draws", "then": [" {draws} robo", { "if": "draws != 1", "then": "s" }], "else": "" }, " hacia adelante, {name} considera este descarte el mejor para ganar pronto", { "if": "p >= 0.01", "then": ": una puntuación anticipada de {p|pct}" }, "."],
+    "followPlan": ["Siguiendo tu plan de {hand|hand}: ", { "select": "move.type", "cases": { "pass": "pasa", "discard": "descarta {move.tile|el}" }, "else": "{move|move}" }, " en su lugar."],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|el|cap} puntúa más, pero tirarlo rompería el plan de {hand|hand}, así que {name} lo guarda y descarta {tile|el}.", "mustGo": "{held|el|cap} puntúa más, pero {name} tira primero las fichas que {hand|hand} no puede usar.", "loneDragon": "{held|el|cap} puntúa más, pero un dragón que nadie ha mostrado se guarda hasta que deje la mano lista.", "neighborHold": "{held|el|cap} puntúa más, pero podría ayudar a la mano de un vecino, así que {name} lo guarda.", "flushBackup": "{held|el|cap} puntúa más, pero {name} guarda su palo como respaldo para {hand|hand}.", "pivot": "{held|el|cap} puntúa más, pero tirarlo cambiaría a una mano más lejos de estar lista.", "widerFirst": "{held|el|cap} puntúa más, pero descartar {tile|el} mantiene la espera más amplia.", "nearReady": "{held|el|cap} puntúa más, pero tirarlo alejaría una mano tan cerca de estar lista.", "deadTile": "{held|el|cap} puntúa más, pero {tile|el} no sirve para {hand|hand}, así que va primero.", "honors": "{held|el|cap} puntúa más, pero {name} tira sus honores en su orden habitual." }, "else": "{held|el|cap} puntúa más, pero las reglas de {name} para esta mano juegan {tile|el} primero." },
+    "mustGo": "{tile|el|cap} no sirve para {hand|hand}, así que va primero.",
     "readReady": "Calcula que {seat|in:seats} tiene la mano lista ({p|pct} de probabilidad).",
     "readDeal": "Calcula que esta ficha tiene {p|chance} de probabilidad de darle la victoria a alguien en este momento.",
     "readHand": "Si ganas, espera {hand|hand} ({p|pct} de probabilidad).",
@@ -1461,11 +1456,11 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} lee la mano como lo hace Jorge Yau y luego deja que una red neuronal elija entre sus mejores opciones según lo que vale cada una en promedio: la probabilidad de ganar, qué tan grande sería la victoria y el riesgo de descartar la ficha ganadora de otro. Es la estrategia equilibrada: busca ganar a menudo y ganar en grande, mientras que Lucky Cat va por la mayor cantidad de victorias y Only Orphans por las manos más grandes. Elige una mano más lenta y más grande en lugar de una rápida y pequeña cuando los números la favorecen, y juega más seguro porque dar la victoria a otro forma parte de cada puntuación.",
+      "summary": "{name} lee la mano como lo hace Jorge Yau y luego deja que dos redes neuronales puntúen cada jugada: la probabilidad de ganar, qué tan grande sería la victoria, el riesgo de descartar la ficha ganadora de otro y lo que cada forma de terminar la mano haría con su puesto en la partida. Juega para ganar la partida: mientras que Lucky Cat va por la mayor cantidad de victorias y Only Orphans por las manos más grandes, esta estrategia va por terminar con más puntos que nadie. Gana a menudo, sobre todo con manos más pequeñas, y juega más seguro porque dar la victoria a otro forma parte de cada puntuación.",
       "details": [
         "Primero lee la mano como lo hace Jorge Yau: la mano que va a formar, las otras manos que aún tiene a su alcance, a cuántas fichas está de estar lista, qué fichas siguen vivas y qué tan arriesgado es cada descarte. Así cada decisión se reduce a sus pocas mejores opciones.",
-        "Luego su red neuronal puntúa cada opción. Predice cómo terminará la mano después de ella: una victoria por autorobo o con un descarte, darle la victoria a otro, que gane otro jugador o un empate, y cuántos faan valdría una victoria. Todo eso forma una puntuación, los puntos que vale la opción en promedio, más un extra por la probabilidad de ganar. Se juega la de mejor puntuación.",
-        "Para qué sirve: lo mejor de los dos mundos, tantas victorias como pueda sin renunciar a su tamaño. Una victoria rápida y pequeña y una más lenta y grande se puntúan con la misma escala, así que puede esperar una mano más grande cuando los números la favorecen. Y como dar la victoria a otro forma parte de cada puntuación, juega seguro sin necesitar una regla aparte.",
+        "Luego dos redes neuronales puntúan cada opción. Predicen cómo terminará la mano después de ella: una victoria por autorobo o con un descarte, darle la victoria a otro, que gane otro jugador o un empate, y cuántos faan valdría una victoria. La primera da la puntuación con la que jugaba Neural Cat antes: la preferencia de la propia red por la opción, más un extra por la probabilidad de ganar que crece con el tamaño de la victoria, y en la última ronda, menos riesgo cuando va ganando y victorias más grandes cuando va perdiendo. La segunda suma lo que la opción vale para su puesto en la partida y su probabilidad de ganar esta mano. Se juega la de mejor puntuación, y es la puntuación que el entrenador muestra y con la que califica las jugadas.",
+        "Para qué sirve: ganar la partida. Cada forma en que podría terminar la mano se mide por cómo cambia la probabilidad de acabar con más puntos que nadie, según los puntos de cada jugador y las manos que quedan, que todos pueden ver. Así, con ventaja juega más seguro, y cuando tiene que recortar distancia una mano más grande vale más. Casi siempre elige la victoria más rápida, y como dar la victoria a otro forma parte de cada puntuación, juega seguro sin necesitar una regla aparte.",
         "Los cantos y los kongs funcionan igual: pasar, cada pung, chow o kong, y el mejor descarte después, se puntúan todos. Cuando la opción de la red puntúa más que la decisión de Jorge Yau, se juega la de la red."
       ]
     },
@@ -1569,7 +1564,7 @@
     "This week": "Esta semana",
     "All time": "Todo el tiempo",
     "Last week": "Última semana",
-    "Past 30 days": "Últimos 30 días",
+    "Past month": "Último mes",
     "Past year": "Último año",
     "Delete": "Eliminar",
     "Clear history": "Borrar historial",

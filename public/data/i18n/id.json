@@ -966,19 +966,7 @@
       { "if": "hands", "then": ", {hands|hand}" },
       ", senilai {faan|faan}!"
     ],
-    "aim": [
-      "Kejar {hand|hand}, ",
-      {
-        "if": "faan >= 13",
-        "then": "batas 13 faan",
-        "else": [
-          "sekitar {faan|faan}",
-          { "if": "bonus > 0", "then": " +{bonus} faan dari bonus" },
-          { "if": "short", "then": ", belum mencapai minimum {short} faan" }
-        ]
-      },
-      "."
-    ],
+    "aim": { "if": "bare", "then": "Kejar {hand|hand}.", "else": ["Kejar {hand|hand}, ", { "if": "faan >= 13", "then": "batas 13 faan", "else": ["sekitar {faan|faan}", { "if": "bonus > 0", "then": " +{bonus} faan dari bonus" }, { "if": "short", "then": ", belum mencapai minimum {short} faan" }]}, "."]},
     "need": "Kamu butuh {n} tile lagi untuk menang.",
     "ready": "Siap. Kamu butuh {tiles|tiles} untuk menang (sisa {left} tile).",
     "playSafe": "Main aman. Dinding hampir habis dan peluang menang kecil.",
@@ -1018,7 +1006,7 @@
     "speedsCall": "{call|in:callThe} mempercepat tanganmu.",
     "offPlanCall": "{call|in:callThe} tidak membantu {hand|hand}.",
     "notEnoughCall": "{call|in:callThe} kurang membantu.",
-    "modelEv": ["Model memperkirakan {ev|score} dari buangan ini", { "if": "pWin >= 0.01", "then": ", dengan peluang menang {pWin|pct}" }, "."],
+    "modelEv": ["Model memperkirakan {ev|score} dari buangan ini", { "if": "pWin >= 0.01", "then": [", dengan peluang menang {pWin|pct}", { "if": "faan >= 1", "then": ", sekitar {faan|faan} jika menang" }]}, "."],
     "modelNext": ["Buangan terbaik berikutnya adalah {tile|tile}: ", { "if": "ev != null", "then": "{ev|score}", "else": "sekitar {p|pct}" }, "."],
     "policy": "{name} membuang tile ini dalam {p|pct} kasus.",
     "policyNext": "Buangan berikutnya yang paling mungkin adalah {tile|tile}: dalam {p|pct} kasus.",
@@ -1029,9 +1017,16 @@
       "."
     ],
     "choices": ["Model memperkirakan ", { "each": "items", "as": "{ev|score} jika kamu {move|move}", "join": { "sep": ", ", "last": " dan " } }, "."],
-    "choicesWin": "Itu memberi peluang menang {p|pct}.",
+    "choicesWin": ["Itu memberi peluang menang {p|pct}", { "if": "faan >= 1", "then": ", sekitar {faan|faan} jika menang" }, "."],
     "policyChoices": ["{name} akan ", { "each": "items", "as": "{move|move} dalam {p|pct} kasus", "join": { "sep": ", ", "last": " dan " } }, "."],
     "usualCall": "Biasanya di sini pilihannya {move|move}, tapi model memperkirakan hasilnya lebih kecil.",
+    "modelPick": ["{name} menilai buangan ini paling tinggi, {p|pct}", { "if": "pWin >= 0.01", "then": [", dengan peluang menang {pWin|pct}", { "if": "faan >= 1", "then": ", sekitar {faan|faan} jika menang" }]}, "."],
+    "modelChoices": ["{name} menilai ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " dan " }}, "."],
+    "compareShare": "{name} menilai {bestTile|tile} {best|pct} dan {mineTile|tile} {mine|pct}.",
+    "searchPick": ["Melihat ", { "if": "draws", "then": "{draws} ambilan ", "else": "" }, "ke depan, {name} menilai buangan ini terbaik untuk segera menang", { "if": "p >= 0.01", "then": ": skor pandangan ke depan {p|pct}" }, "."],
+    "followPlan": ["Mengikuti rencanamu untuk {hand|hand}: ", { "select": "move.type", "cases": { "pass": "lewati", "discard": "buang {move.tile|tile}" }, "else": "{move|move}" }, " saja."],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|tile} nilainya lebih tinggi, tetapi membuangnya akan merusak rencana {hand|hand}, jadi {name} menyimpannya dan membuang {tile|tile}.", "mustGo": "{held|tile} nilainya lebih tinggi, tetapi {name} lebih dulu membuang tile yang tidak bisa dipakai {hand|hand}.", "loneDragon": "{held|tile} nilainya lebih tinggi, tetapi naga yang belum ditunjukkan siapa pun disimpan sampai membuat tangan siap.", "neighborHold": "{held|tile} nilainya lebih tinggi, tetapi tile itu bisa membantu tangan tetangga, jadi {name} menahannya.", "flushBackup": "{held|tile} nilainya lebih tinggi, tetapi {name} menyimpan jenisnya sebagai cadangan untuk {hand|hand}.", "pivot": "{held|tile} nilainya lebih tinggi, tetapi membuangnya akan beralih ke tangan yang lebih jauh dari siap.", "widerFirst": "{held|tile} nilainya lebih tinggi, tetapi membuang {tile|tile} menjaga tunggu yang lebih lebar.", "nearReady": "{held|tile} nilainya lebih tinggi, tetapi membuangnya akan menjauhkan tangan yang sudah sedekat ini dengan siap.", "deadTile": "{held|tile} nilainya lebih tinggi, tetapi {tile|tile} tidak berguna untuk {hand|hand}, jadi dibuang lebih dulu.", "honors": "{held|tile} nilainya lebih tinggi, tetapi {name} membuang tile kehormatan menurut urutan biasanya." }, "else": "{held|tile} nilainya lebih tinggi, tetapi aturan {name} untuk tangan ini memainkan {tile|tile} lebih dulu." },
+    "mustGo": "{tile|tile} tidak berguna untuk {hand|hand}, jadi dibuang lebih dulu.",
     "readReady": "Model membaca {seat|in:seats} sudah siap (kemungkinan {p|pct}).",
     "readDeal": "Model memberi tile ini peluang {p|pct} untuk membuat seseorang menang sekarang juga.",
     "readHand": "Jika kamu menang, model memperkirakan {hand|hand} (kemungkinan {p|pct}).",
@@ -1336,11 +1331,11 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} membaca tangan seperti Jorge Yau, lalu membiarkan jaringan saraf memilih di antara pilihan terbaiknya berdasarkan nilai rata-rata tiap pilihan: peluang menang, seberapa besar kemenangannya, dan risiko membuang tile kemenangan lawan. Ini strategi yang seimbang: ia ingin sering menang dan menang besar, sementara Lucky Cat mengejar kemenangan terbanyak dan Only Orphans mengejar tangan terbesar. Ia akan memilih tangan yang lebih lambat tapi lebih besar daripada tangan cepat yang kecil jika angkanya mendukung, dan ia bermain lebih aman karena risiko membuang tile kemenangan lawan sudah dihitung di setiap skor.",
+      "summary": "{name} membaca tangan seperti Jorge Yau, lalu membiarkan dua jaringan saraf menilai setiap langkah: peluang menang, seberapa besar kemenangannya, risiko membuang tile kemenangan lawan, dan apa akibat tiap cara tangan berakhir bagi posisinya dalam permainan. Ia bermain untuk memenangkan permainan: sementara Lucky Cat mengejar kemenangan terbanyak dan Only Orphans mengejar tangan terbesar, ia mengejar poin terbanyak di akhir permainan. Ia sering menang, kebanyakan dengan tangan yang lebih kecil, dan ia bermain lebih aman karena risiko membuang tile kemenangan lawan sudah dihitung di setiap skor.",
       "details": [
         "Pertama ia membaca tangan seperti Jorge Yau: tangan yang akan dibangun, tangan lain yang masih terjangkau, berapa tile lagi untuk siap, tile mana yang masih hidup, dan seberapa berisiko setiap buangan. Dengan begitu setiap pilihan dipersempit menjadi beberapa pilihan terbaik Jorge Yau.",
-        "Lalu jaringan sarafnya memberi skor untuk setiap pilihan. Ia memperkirakan bagaimana tangan akan berakhir setelah pilihan itu: menang dengan ambil sendiri atau dari buangan, membuang tile kemenangan lawan, pemain lain menang, atau seri, dan berapa faan kemenangannya. Semua itu digabung menjadi satu skor, yaitu poin rata-rata pilihan itu, ditambah bonus untuk peluang menang. Skor terbaik yang dimainkan.",
-        "Tujuannya: yang terbaik dari keduanya, menang sesering mungkin tanpa mengorbankan besarnya kemenangan. Kemenangan kecil yang cepat dan kemenangan besar yang lebih lambat dinilai dengan ukuran yang sama, jadi ia bisa menunggu tangan yang lebih besar jika angkanya mendukung. Dan karena risiko membuang tile kemenangan lawan dihitung di setiap skor, ia bermain aman tanpa aturan khusus untuk itu.",
+        "Lalu dua jaringan saraf menilai setiap pilihan. Keduanya memperkirakan bagaimana tangan akan berakhir setelahnya: menang dengan ambil sendiri atau dari buangan, memberi kemenangan ke pemain lain, pemain lain menang, atau seri, dan berapa faan kemenangannya. Yang pertama memberi nilai yang dulu dipakai Neural Cat: preferensi jaringan itu sendiri untuk pilihan tersebut, ditambah bonus untuk peluang menang yang makin besar seiring besarnya kemenangan, dan di ronde terakhir, lebih sedikit risiko saat unggul dan kemenangan lebih besar saat tertinggal. Yang kedua menambahkan nilai pilihan itu bagi posisinya dalam permainan, dan peluangnya memenangkan tangan ini. Nilai terbaik yang dimainkan, dan nilai itulah yang ditunjukkan pelatih dan dipakai untuk menilai langkah.",
+        "Tujuannya: memenangkan permainan. Setiap cara tangan bisa berakhir ditimbang dari seberapa besar ia mengubah peluang selesai dengan poin terbanyak, berdasarkan poin tiap pemain dan sisa tangan, yang bisa dilihat semua orang. Jadi saat unggul ia bermain lebih aman, dan saat harus mengejar, tangan yang lebih besar jadi lebih berharga. Biasanya ia memilih kemenangan yang lebih cepat, dan karena risiko membuang tile kemenangan lawan dihitung di setiap skor, ia bermain aman tanpa aturan khusus untuk itu.",
         "Mengambil buangan dan kong juga begitu: lewat, setiap pung, chow, atau kong, dan buangan terbaik setelahnya semuanya diberi skor. Jika pilihan jaringan saraf punya skor lebih tinggi daripada keputusan Jorge Yau, pilihan jaringan saraf yang dipakai."
       ]
     },
@@ -1440,7 +1435,7 @@
     "This week": "Minggu ini",
     "All time": "Sepanjang waktu",
     "Last week": "Minggu lalu",
-    "Past 30 days": "30 hari terakhir",
+    "Past month": "Sebulan terakhir",
     "Past year": "Setahun terakhir",
     "Delete": "Hapus",
     "Clear history": "Hapus riwayat",

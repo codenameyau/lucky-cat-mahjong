@@ -947,19 +947,7 @@
       { "if": "hands", "then": " với {hands|hand}" },
       ", được {faan|faan}!"
     ],
-    "aim": [
-      "Làm {hand|hand}, ",
-      {
-        "if": "faan >= 13",
-        "then": "mức tối đa 13 faan",
-        "else": [
-          "khoảng {faan|faan}",
-          { "if": "bonus > 0", "then": " +{bonus} faan thưởng" },
-          { "if": "short", "then": ", chưa đủ mức tối thiểu {short} faan" }
-        ]
-      },
-      "."
-    ],
+    "aim": { "if": "bare", "then": "Làm {hand|hand}.", "else": ["Làm {hand|hand}, ", { "if": "faan >= 13", "then": "mức tối đa 13 faan", "else": ["khoảng {faan|faan}", { "if": "bonus > 0", "then": " +{bonus} faan thưởng" }, { "if": "short", "then": ", chưa đủ mức tối thiểu {short} faan" }]}, "."]},
     "need": "Bạn cần thêm {n} quân nữa để ù.",
     "ready": "Chờ ù. Bạn cần {tiles|tiles} để ù (còn {left} quân).",
     "playSafe": "Đánh an toàn. Tường sắp hết và khó mà ù được.",
@@ -995,7 +983,7 @@
     "speedsCall": "{call|in:callThe} giúp bài bạn nhanh hơn.",
     "offPlanCall": "{call|in:callThe} không giúp gì cho {hand|hand}.",
     "notEnoughCall": "{call|in:callThe} giúp chưa đủ.",
-    "modelEv": ["Mô hình dự tính đánh quân này được {ev|score}", { "if": "pWin >= 0.01", "then": ", khả năng ù {pWin|pct}" }, "."],
+    "modelEv": ["Mô hình dự tính đánh quân này được {ev|score}", { "if": "pWin >= 0.01", "then": [", khả năng ù {pWin|pct}", { "if": "faan >= 1", "then": ", khoảng {faan|faan} khi ù" }]}, "."],
     "modelNext": ["Quân nên đánh tốt thứ hai là {tile|tile}: ", { "if": "ev != null", "then": "{ev|score}", "else": "khoảng {p|pct}" }, "."],
     "policy": "{name} đánh quân này {p|pct} số lần.",
     "policyNext": "Quân hay được đánh thứ hai là {tile|tile}: {p|pct} số lần.",
@@ -1006,9 +994,16 @@
       "."
     ],
     "choices": ["Mô hình dự tính ", { "each": "items", "as": "{ev|score} nếu bạn {move|move}", "join": { "sep": ", ", "last": " và " } }, "."],
-    "choicesWin": "Như vậy khả năng ù là {p|pct}.",
+    "choicesWin": ["Như vậy khả năng ù là {p|pct}", { "if": "faan >= 1", "then": ", khoảng {faan|faan} khi ù" }, "."],
     "policyChoices": ["{name} sẽ ", { "each": "items", "as": "{move|move} {p|pct} số lần", "join": { "sep": ", ", "last": " và " } }, "."],
     "usualCall": "Thông thường ở đây sẽ {move|move}, nhưng mô hình dự tính cách đó được ít hơn.",
+    "modelPick": ["{name} chấm quân đánh này cao nhất, {p|pct}", { "if": "pWin >= 0.01", "then": [", với khả năng ù {pWin|pct}", { "if": "faan >= 1", "then": ", khoảng {faan|faan} khi ù" }]}, "."],
+    "modelChoices": ["{name} chấm ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " và " }}, "."],
+    "compareShare": "{name} chấm {bestTile|tile} {best|pct} và {mineTile|tile} {mine|pct}.",
+    "searchPick": ["Nhìn trước", { "if": "draws", "then": " {draws} lượt bốc", "else": "" }, ", {name} chấm quân đánh này tốt nhất để sớm ù", { "if": "p >= 0.01", "then": ": điểm nhìn trước {p|pct}" }, "."],
+    "followPlan": ["Theo kế hoạch {hand|hand} của bạn: ", { "select": "move.type", "cases": { "pass": "bỏ qua", "discard": "đánh {move.tile|tile}" }, "else": "{move|move}" }, " thay vào đó."],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|tile} được chấm cao hơn, nhưng đánh nó sẽ phá kế hoạch {hand|hand}, nên {name} giữ nó và đánh {tile|tile}.", "mustGo": "{held|tile} được chấm cao hơn, nhưng {name} đánh trước những quân {hand|hand} không dùng được.", "loneDragon": "{held|tile} được chấm cao hơn, nhưng quân rồng chưa ai lộ được giữ lại cho đến khi nó giúp bài chờ ù.", "neighborHold": "{held|tile} được chấm cao hơn, nhưng nó có thể giúp bài của người bên cạnh, nên {name} giữ lại.", "flushBackup": "{held|tile} được chấm cao hơn, nhưng {name} giữ chất của nó làm dự phòng cho {hand|hand}.", "pivot": "{held|tile} được chấm cao hơn, nhưng đánh nó sẽ chuyển sang một bài xa chờ ù hơn.", "widerFirst": "{held|tile} được chấm cao hơn, nhưng đánh {tile|tile} giữ được thế chờ rộng hơn.", "nearReady": "{held|tile} được chấm cao hơn, nhưng đánh nó sẽ đẩy một bài đã gần chờ ù thế này ra xa hơn.", "deadTile": "{held|tile} được chấm cao hơn, nhưng {tile|tile} không có ích cho {hand|hand}, nên đánh nó trước.", "honors": "{held|tile} được chấm cao hơn, nhưng {name} đánh quân chữ theo thứ tự quen thuộc." }, "else": "{held|tile} được chấm cao hơn, nhưng luật của {name} cho bài này đánh {tile|tile} trước." },
+    "mustGo": "{tile|tile} không có ích cho {hand|hand}, nên đánh nó trước.",
     "readReady": "Nó đoán {seat|in:seats} đang chờ ù (khả năng {p|pct}).",
     "readDeal": "Nó cho rằng quân này có {p|pct} khả năng cho người khác ù ngay bây giờ.",
     "readHand": "Nếu bạn ù, nó dự đoán đó là {hand|hand} (khả năng {p|pct}).",
@@ -1291,11 +1286,11 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} đọc bài theo cách Jorge Yau đọc, rồi để một mạng nơ-ron chọn trong số những phương án tốt nhất của ông theo giá trị trung bình của mỗi phương án: khả năng ù, ù lớn đến đâu, và rủi ro đánh ra quân ù. Nó là chiến thuật cân bằng: nhắm ù thường xuyên và ù lớn, trong khi Lucky Cat nhắm ù nhiều ván nhất còn Only Orphans nhắm bài lớn nhất. Nó sẵn sàng chọn bài lớn chậm hơn thay vì bài nhỏ nhanh khi các con số ủng hộ, và nó chơi an toàn hơn vì việc đánh ra quân ù được tính trong mọi điểm số.",
+      "summary": "{name} đọc bài theo cách Jorge Yau đọc, rồi để hai mạng nơ-ron chấm điểm từng nước: khả năng ù, ù lớn đến đâu, rủi ro đánh ra quân ù, và mỗi cách ván bài kết thúc sẽ ảnh hưởng thế nào đến thứ hạng của nó trong cả trận. Nó chơi để thắng cả trận: trong khi Lucky Cat nhắm ù nhiều ván nhất còn Only Orphans nhắm bài lớn nhất, nó nhắm kết thúc trận với nhiều điểm nhất. Nó ù thường xuyên, phần lớn là bài nhỏ hơn, và nó chơi an toàn hơn vì việc đánh ra quân ù được tính trong mọi điểm số.",
       "details": [
         "Trước tiên nó đọc bài theo cách Jorge Yau đọc: bài cần làm, các bài khác vẫn còn trong tầm, còn bao nhiêu quân nữa là chờ ù, quân nào vẫn còn sống, và mỗi quân đánh ra rủi ro đến đâu. Việc đó thu hẹp mỗi lựa chọn xuống vài phương án tốt nhất của ông.",
-        "Sau đó mạng nơ-ron của nó chấm điểm từng phương án. Nó dự đoán ván sẽ kết thúc thế nào sau phương án đó: ù bằng tự bốc hoặc bằng quân đánh ra, đánh ra quân ù, người khác ù, hoặc hòa, và nếu ù thì được bao nhiêu faan. Những điều đó gộp thành một điểm số, tức số điểm trung bình phương án đó đáng giá, cộng thêm điểm thưởng cho khả năng ù. Phương án có điểm cao nhất được chọn.",
-        "Mục tiêu của nó: có cả hai, ù càng nhiều càng tốt mà không phải hy sinh độ lớn của bài. Một lần ù nhỏ nhanh và một lần ù lớn chậm được chấm trên cùng một thang, nên nó có thể chờ bài lớn hơn khi các con số ủng hộ. Và vì việc đánh ra quân ù được tính trong mọi điểm số, nó chơi an toàn mà không cần một quy tắc riêng.",
+        "Sau đó hai mạng nơ-ron chấm điểm từng lựa chọn. Chúng dự đoán ván sẽ kết thúc thế nào sau đó: ù tự bốc hoặc ăn quân đánh, đánh quân cho người khác ù, người khác ù, hoặc hòa, và nếu ù thì được bao nhiêu faan. Mạng thứ nhất cho điểm mà Neural Cat trước đây dùng: mức ưa thích của chính mạng dành cho lựa chọn đó, cộng điểm thưởng cho khả năng ù, càng lớn khi ván ù càng to, và ở vòng cuối, bớt mạo hiểm khi đang dẫn và nhắm ù lớn hơn khi đang bị dẫn. Mạng thứ hai cộng thêm giá trị của lựa chọn đó đối với thứ hạng của nó trong trận, và khả năng nó ù ván này. Lựa chọn điểm cao nhất được chơi, và đó là điểm huấn luyện viên hiển thị và dùng để chấm các nước đi.",
+        "Mục tiêu của nó: thắng cả trận. Mỗi cách ván bài có thể kết thúc được cân theo việc nó làm thay đổi khả năng kết thúc trận với nhiều điểm nhất ra sao, dựa trên điểm của mỗi người và số ván còn lại, những thứ ai cũng thấy được. Vì vậy khi đang dẫn nó chơi an toàn hơn, còn khi cần bám đuổi thì bài lớn đáng giá hơn. Phần lớn thời gian nó chọn ván ù nhanh hơn, và vì việc đánh ra quân ù được tính trong mọi điểm số, nó chơi an toàn mà không cần một quy tắc riêng.",
         "Hô và kong cũng vậy: bỏ qua, mỗi cách phỗng, ăn hay kong, và quân đánh tốt nhất sau đó đều được chấm điểm. Khi lựa chọn của mạng có điểm cao hơn quyết định của Jorge Yau, lựa chọn của mạng được dùng."
       ]
     },
@@ -1395,7 +1390,7 @@
     "This week": "Tuần này",
     "All time": "Mọi lúc",
     "Last week": "Tuần qua",
-    "Past 30 days": "30 ngày qua",
+    "Past month": "Tháng qua",
     "Past year": "Năm qua",
     "Delete": "Xóa",
     "Clear history": "Xóa lịch sử",

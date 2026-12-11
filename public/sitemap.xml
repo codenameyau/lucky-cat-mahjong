@@ -89,6 +89,12 @@
     <priority>0.48</priority>
   </url>
   <url>
+    <loc>https://luckycatmahjong.com/hi/mahjong-personality-quiz/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.48</priority>
+  </url>
+  <url>
     <loc>https://luckycatmahjong.com/km/mahjong-personality-quiz/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -309,6 +315,12 @@
     <priority>0.42</priority>
   </url>
   <url>
+    <loc>https://luckycatmahjong.com/hi/community/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.42</priority>
+  </url>
+  <url>
     <loc>https://luckycatmahjong.com/id/main-mahjong-online/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -381,6 +393,12 @@
     <priority>0.54</priority>
   </url>
   <url>
+    <loc>https://luckycatmahjong.com/hi/hong-kong-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.54</priority>
+  </url>
+  <url>
     <loc>https://luckycatmahjong.com/zh-hk/how-to-play-mahjong/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -430,6 +448,12 @@
   </url>
   <url>
     <loc>https://luckycatmahjong.com/ms/cara-main-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.51</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/hi/how-to-play-mahjong/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.51</priority>
@@ -486,6 +510,12 @@
     <loc>https://luckycatmahjong.com/ms/main-mahjong-online/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.57</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/hi/play-mahjong/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.57</priority>
   </url>
   <url>
@@ -546,6 +576,12 @@
     <loc>https://luckycatmahjong.com/ms/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://luckycatmahjong.com/hi/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
   <url>

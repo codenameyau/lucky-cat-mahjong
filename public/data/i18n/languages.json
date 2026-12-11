@@ -7,6 +7,7 @@
   { "code": "id", "label": "ID", "name": "Bahasa Indonesia", "htmlLang": "id", "pageLang": "id", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "ID" },
   { "code": "ms", "label": "MS", "name": "Bahasa Melayu", "htmlLang": "ms", "pageLang": "ms", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "MY" },
   { "code": "vi", "label": "VI", "name": "Tiếng Việt", "htmlLang": "vi", "pageLang": "vi", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "VN" },
+  { "code": "hi", "label": "हिन्दी", "name": "हिन्दी", "htmlLang": "hi", "pageLang": "hi", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "IN" },
   { "code": "km", "label": "ខ្មែរ", "name": "ខ្មែរ", "htmlLang": "km", "pageLang": "km", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "KH" },
   { "code": "ar", "label": "عربي", "name": "العربية", "htmlLang": "ar", "pageLang": "ar", "cjk": false, "sentenceGap": " ", "rtl": true, "flag": "AE" },
   { "code": "es", "label": "ES", "name": "Español", "htmlLang": "es-MX", "pageLang": "es-MX", "cjk": false, "sentenceGap": " ", "rtl": false, "flag": "MX" }

@@ -937,15 +937,7 @@
       { "if": "hands", "then": "，{hands|hand}" },
       "，{faan|faan}！"
     ],
-    "aim": [
-      "做{hand|hand}，",
-      {
-        "if": "faan >= 13",
-        "then": "13 番滿糊",
-        "else": ["大約 {faan|faan}", { "if": "bonus > 0", "then": "，加番另有 {bonus} 番" }, { "if": "short", "then": "，未夠 {short} 番起糊" }]
-      },
-      "。"
-    ],
+    "aim": { "if": "bare", "then": "做{hand|hand}。", "else": ["做{hand|hand}，", { "if": "faan >= 13", "then": "13 番滿糊", "else": ["大約 {faan|faan}", { "if": "bonus > 0", "then": "，加番另有 {bonus} 番" }, { "if": "short", "then": "，未夠 {short} 番起糊" }]}, "。"]},
     "need": "你仲要 {n} 隻牌先食糊。",
     "ready": "叫糊。你要{tiles|tiles}先食糊（仲剩 {left} 隻）。",
     "playSafe": "打安全牌。牌牆就快摸完，好難食糊。",
@@ -981,16 +973,23 @@
     "speedsCall": "{call|in:callThe}可以加快你副牌。",
     "offPlanCall": "{call|in:callThe}幫唔到{hand|hand}。",
     "notEnoughCall": "{call|in:callThe}幫助唔夠大。",
-    "modelEv": ["模型估計打呢隻預期得 {ev|score}", { "if": "pWin >= 0.01", "then": "，食糊機會 {pWin|pct}" }, "。"],
+    "modelEv": ["模型估計打呢隻預期得 {ev|score}", { "if": "pWin >= 0.01", "then": ["，食糊機會 {pWin|pct}", { "if": "faan >= 1", "then": "，食糊時約 {faan|faan}" }]}, "。"],
     "modelNext": ["第二好係打{tile|tile}：", { "if": "ev != null", "then": "{ev|score}", "else": "大約 {p|pct}" }, "。"],
     "policy": "{name}有 {p|pct} 機會打呢隻。",
     "policyNext": "第二常打嘅係{tile|tile}：{p|pct} 機會。",
     "odds": ["牌牆摸完之前做成{hand|hand}嘅機會：大約 {p|pct}", { "if": "live", "then": "，有 {live} 隻有用嘅牌" }, "。"],
     "claimOdds": ["牌牆摸完之前做成{hand|hand}嘅機會：", { "each": "items", "as": "{move|move}嘅話大約 {p|pct}", "join": "，" }, "。"],
     "choices": ["模型估計：", { "each": "items", "as": "{move|move}嘅話預期得 {ev|score}", "join": "，" }, "。"],
-    "choicesWin": "咁樣食糊機會係 {p|pct}。",
+    "choicesWin": ["咁樣食糊機會係 {p|pct}", { "if": "faan >= 1", "then": "，食糊時約 {faan|faan}" }, "。"],
     "policyChoices": ["{name}", { "each": "items", "as": "有 {p|pct} 機會{move|move}", "join": "，" }, "。"],
     "usualCall": "呢度通常會{move|move}，但模型估計咁做預期得分較少。",
+    "modelPick": ["{name}對呢隻牌評分最高，係 {p|pct}", { "if": "pWin >= 0.01", "then": ["，食糊機會 {pWin|pct}", { "if": "faan >= 1", "then": "，食糊時約 {faan|faan}" }]}, "。"],
+    "modelChoices": ["{name}評分：", { "each": "items", "as": "{move|move} {p|pct}", "join": "，" }, "。"],
+    "compareShare": "{name}對{bestTile|tile}評分 {best|pct}，對{mineTile|tile}評分 {mine|pct}。",
+    "searchPick": ["向前睇", { "if": "draws", "then": " {draws} 手摸牌", "else": "" }, "，{name}認為打呢隻最快食糊", { "if": "p >= 0.01", "then": "：前瞻分數 {p|pct}" }, "。"],
+    "followPlan": ["跟你做{hand|hand}嘅打法：改為", { "select": "move.type", "cases": { "pass": "過", "discard": "打{move.tile|tile}" }, "else": "{move|move}" }, "。"],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|tile}分數較高，但打咗佢會打亂{hand|hand}嘅計劃，所以{name}留低佢，打{tile|tile}。", "mustGo": "{held|tile}分數較高，但{name}會先打{hand|hand}用唔到嘅牌。", "loneDragon": "{held|tile}分數較高，但未有人打過嘅三元牌會留到可以叫糊先打。", "neighborHold": "{held|tile}分數較高，但佢可能幫到隔籬嘅牌，所以{name}留住佢。", "flushBackup": "{held|tile}分數較高，但{name}留住呢門牌做{hand|hand}嘅後備。", "pivot": "{held|tile}分數較高，但打咗佢會轉去一副離叫糊更遠嘅牌。", "widerFirst": "{held|tile}分數較高，但打{tile|tile}可以保留較闊嘅叫糊。", "nearReady": "{held|tile}分數較高，但打咗佢會令一副咁近叫糊嘅牌行遠咗。", "deadTile": "{held|tile}分數較高，但{tile|tile}對{hand|hand}冇用，所以先打。", "honors": "{held|tile}分數較高，但{name}會照平時嘅次序打字牌。" }, "else": "{held|tile}分數較高，但{name}對呢副牌嘅規則係先打{tile|tile}。" },
+    "mustGo": "{tile|tile}對{hand|hand}冇用，所以先打。",
     "readReady": "佢估{seat|in:seats}已經叫糊（可能性 {p|pct}）。",
     "readDeal": "佢估而家打呢隻牌，有 {p|pct} 機會俾人食糊。",
     "readHand": "如果你食糊，佢預計係{hand|hand}（可能性 {p|pct}）。",
@@ -1234,11 +1233,11 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} 好似 Jorge Yau 咁讀牌，然後由神經網絡按平均價值，喺佢最好嘅幾個選擇入面揀：食糊機會、食得幾大，同出銃嘅風險。佢係最平衡嗰個：既要食得多，又要食得大；Lucky Cat 追求食最多鋪，Only Orphans 追求最大嘅牌。數字支持嘅話，佢會揀慢啲嘅大牌，而唔揀快嘅細牌；因為出銃計入每個分數，佢亦打得穩陣啲。",
+      "summary": "{name} 好似 Jorge Yau 咁讀牌，然後由兩個神經網絡為每一步評分：食糊機會、食得幾大、出銃嘅風險，同埋呢鋪牌每種收場會點樣影響佢喺成局入面嘅位置。佢打嚟係為咗贏成局：Lucky Cat 追求食最多鋪，Only Orphans 追求最大嘅牌，佢就追求完局時分數最高。佢食糊食得密，多數係細啲嘅牌；因為出銃計入每個分數，佢亦打得穩陣啲。",
       "details": [
         "佢先好似 Jorge Yau 咁讀牌：要做嘅牌型、仲夠得着嘅其他牌型、差幾多隻叫糊、邊啲牌仲未出現，同每隻牌打出去有幾危險。咁樣每個決定都收窄到佢最好嘅幾個選擇。",
-        "然後神經網絡為每個選擇打分。佢預測揀咗之後呢鋪會點樣完：自摸或者食出銃、出銃、別人食糊、或者流局，同埋食糊嘅話有幾多番。呢啲合成一個分數，即係呢個選擇平均值幾多分，再按食糊機會加分。分數最高嗰個就打。",
-        "佢嘅目標：兩樣都要，喺唔犧牲食糊大細嘅情況下盡量食多啲。快嘅細糊同慢嘅大糊用同一把尺計分，所以數字支持嘅話，佢可以等大啲嘅牌。而且因為出銃計入每個分數，佢唔使另外嘅規則都會打得穩陣。",
+        "然後兩個神經網絡會為每個選擇評分。佢哋預測之後呢鋪牌會點樣完：自摸或者食出銃、出銃俾人食、其他人食糊，定係流局，以及食糊會有幾多番。第一個俾出 Neural Cat 以前用嘅分數：網絡自己對呢個選擇嘅偏好，加上食糊機會嘅獎勵，糊越大獎勵越大；最後一圈領先時少啲冒險，落後時追大糊。第二個再加上呢個選擇對佢喺成局位置嘅價值，同佢食到呢鋪嘅機會。分數最高嘅就會打出，教練顯示同評分用嘅都係呢個分數。",
+        "佢嘅目標：贏成局。呢鋪牌每種收場，都按佢點樣改變完局時分數最高嘅機會嚟衡量，睇嘅係每家嘅分數同剩低幾多鋪，人人都睇得到。所以領先時佢打得穩陣啲，要追分時大牌就更值錢。大部分時候佢會揀快啲嘅糊；而且因為出銃計入每個分數，佢唔使另外嘅規則都會打得穩陣。",
         "要牌同槓都係咁：過、每種碰、上或者槓，同之後最好嘅打法都會計分。神經網絡揀嘅分數高過 Jorge Yau 嘅決定，就照神經網絡嘅打。"
       ]
     },
@@ -1338,7 +1337,7 @@
     "This week": "今個星期",
     "All time": "全部時間",
     "Last week": "最近一個星期",
-    "Past 30 days": "過去 30 日",
+    "Past month": "過去一個月",
     "Past year": "過去一年",
     "Delete": "刪除",
     "Clear history": "清除記錄",

@@ -937,15 +937,7 @@
       { "if": "hands", "then": "，{hands|hand}" },
       "，{faan|faan}！"
     ],
-    "aim": [
-      "做{hand|hand}，",
-      {
-        "if": "faan >= 13",
-        "then": "满番 13 番",
-        "else": ["约 {faan|faan}", { "if": "bonus > 0", "then": "（另加已有的 {bonus} 番）" }, { "if": "short", "then": "，不够 {short} 番起胡" }]
-      },
-      "。"
-    ],
+    "aim": { "if": "bare", "then": "做{hand|hand}。", "else": ["做{hand|hand}，", { "if": "faan >= 13", "then": "满番 13 番", "else": ["约 {faan|faan}", { "if": "bonus > 0", "then": "（另加已有的 {bonus} 番）" }, { "if": "short", "then": "，不够 {short} 番起胡" }]}, "。"]},
     "need": "你还需要 {n} 张牌才能胡。",
     "ready": "听牌。你需要{tiles|tiles}才能胡（还剩 {left} 张）。",
     "playSafe": "打安全牌。牌墙快摸完了，胡牌的可能性很小。",
@@ -981,16 +973,23 @@
     "speedsCall": "{call|in:callThe}能让你更快听牌。",
     "offPlanCall": "{call|in:callThe}帮不上{hand|hand}。",
     "notEnoughCall": "{call|in:callThe}帮助不够大。",
-    "modelEv": ["模型估计打这张的期望值是 {ev|score}", { "if": "pWin >= 0.01", "then": "，胡牌机会 {pWin|pct}" }, "。"],
+    "modelEv": ["模型估计打这张的期望值是 {ev|score}", { "if": "pWin >= 0.01", "then": ["，胡牌机会 {pWin|pct}", { "if": "faan >= 1", "then": "，胡牌时约 {faan|faan}" }]}, "。"],
     "modelNext": ["次佳的弃牌是{tile|tile}：", { "if": "ev != null", "then": "{ev|score}", "else": "约 {p|pct}" }, "。"],
     "policy": "{name}有 {p|pct} 的时候会打这张。",
     "policyNext": "次常打的牌是{tile|tile}：占 {p|pct}。",
     "odds": ["牌墙摸完前完成{hand|hand}的机会：约 {p|pct}", { "if": "live", "then": "，有 {live} 张有效牌" }, "。"],
     "claimOdds": ["牌墙摸完前完成{hand|hand}的机会：", { "each": "items", "as": "{move|move}的话约 {p|pct}", "join": "，" }, "。"],
     "choices": ["模型估计的期望值：", { "each": "items", "as": "{move|move}的话 {ev|score}", "join": "，" }, "。"],
-    "choicesWin": "这样胡牌的机会是 {p|pct}。",
+    "choicesWin": ["这样胡牌的机会是 {p|pct}", { "if": "faan >= 1", "then": "，胡牌时约 {faan|faan}" }, "。"],
     "policyChoices": ["{name}", { "each": "items", "as": "有 {p|pct} 的时候选择{move|move}", "join": "，" }, "。"],
     "usualCall": "这里通常会{move|move}，但模型估计这样的期望值更低。",
+    "modelPick": ["{name}对这张牌评分最高，为 {p|pct}", { "if": "pWin >= 0.01", "then": ["，胡牌机会 {pWin|pct}", { "if": "faan >= 1", "then": "，胡牌时约 {faan|faan}" }]}, "。"],
+    "modelChoices": ["{name}评分：", { "each": "items", "as": "{move|move} {p|pct}", "join": "，" }, "。"],
+    "compareShare": "{name}对{bestTile|tile}评分 {best|pct}，对{mineTile|tile}评分 {mine|pct}。",
+    "searchPick": ["向前看", { "if": "draws", "then": " {draws} 次摸牌", "else": "" }, "，{name}认为打这张最快胡牌", { "if": "p >= 0.01", "then": "：前瞻分数 {p|pct}" }, "。"],
+    "followPlan": ["按你做{hand|hand}的打法：改为", { "select": "move.type", "cases": { "pass": "过", "discard": "打{move.tile|tile}" }, "else": "{move|move}" }, "。"],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|tile}分数更高，但打出它会打乱{hand|hand}的计划，所以{name}留着它，打{tile|tile}。", "mustGo": "{held|tile}分数更高，但{name}会先打{hand|hand}用不上的牌。", "loneDragon": "{held|tile}分数更高，但没人打过的三元牌要留到能听牌再打。", "neighborHold": "{held|tile}分数更高，但它可能帮到邻家的牌，所以{name}留着它。", "flushBackup": "{held|tile}分数更高，但{name}留着这门牌做{hand|hand}的后备。", "pivot": "{held|tile}分数更高，但打出它会转向一手离听牌更远的牌。", "widerFirst": "{held|tile}分数更高，但打{tile|tile}能保留更宽的听牌。", "nearReady": "{held|tile}分数更高，但打出它会让这么接近听牌的手牌走远。", "deadTile": "{held|tile}分数更高，但{tile|tile}对{hand|hand}没用，所以先打。", "honors": "{held|tile}分数更高，但{name}按平常的顺序打字牌。" }, "else": "{held|tile}分数更高，但{name}这手牌的规则是先打{tile|tile}。" },
+    "mustGo": "{tile|tile}对{hand|hand}没用，所以先打。",
     "readReady": "它判断{seat|in:seats}已听牌（可能性 {p|pct}）。",
     "readDeal": "它估计现在打这张牌放炮的机会是 {p|pct}。",
     "readHand": "如果你胡牌，它预计是{hand|hand}（可能性 {p|pct}）。",
@@ -1234,11 +1233,11 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} 像 Jorge Yau 那样读牌，然后让神经网络按平均价值在他最好的几个选项里挑：胡牌的机会、胡得多大，以及放炮的风险。它是均衡的那个：既要胡得多，也要胡得大；Lucky Cat 追求胡最多的局，Only Orphans 追求最大的牌。数字支持时，它会选慢一点的大牌，而不是快的小牌；因为放炮算在每个分数里，它也打得更稳。",
+      "summary": "{name} 像 Jorge Yau 那样读牌，然后让两个神经网络为每一步评分：胡牌的机会、胡得多大、放炮的风险，以及这手牌每种结局会怎样影响它在整场比赛中的名次。它打牌是为了赢下整场：Lucky Cat 追求胡最多的局，Only Orphans 追求最大的牌，它追求终局时分数最高。它胡得多，多是较小的牌；因为放炮算在每个分数里，它也打得更稳。",
       "details": [
         "它先像 Jorge Yau 那样读牌：要做的牌型、还够得着的其他牌型、离听牌还差几张、哪些牌还没出现，以及每张弃牌有多危险。这样每个选择就缩小到他最好的几个选项。",
-        "然后神经网络给每个选项打分。它预测选了之后这局会怎么结束：自摸或胡别人的弃牌、放炮、别人胡、或流局，以及胡的话有几番。这些合成一个分数，也就是这个选项平均值多少分，再按胡牌机会加分。分数最高的被选中。",
-        "它的目标：两者兼得，在不牺牲胡牌大小的前提下尽量多胡。快的小胡和慢的大胡用同一把尺子打分，所以数字支持时它可以等更大的牌。而且因为放炮算在每个分数里，它不用另外的规则也会打得稳。",
+        "然后两个神经网络会为每个选择评分。它们预测之后这手牌会怎样结束：自摸或点炮胡、点炮给别人、别人胡牌，还是流局，以及胡牌会有多少番。第一个给出 Neural Cat 以前用的分数：网络自己对这个选择的偏好，加上胡牌机会的奖励，胡得越大奖励越大；最后一圈领先时少冒险，落后时追大胡。第二个再加上这个选择对它在整场名次上的价值，以及它胡下这手牌的机会。分数最高的就会打出，教练显示和评分用的也是这个分数。",
+        "它的目标：赢下整场。这手牌的每种结局，都按它如何改变终局时分数最高的机会来衡量，依据的是每家的分数和剩下的局数，这些人人都看得到。所以领先时它打得更稳，需要追分时大牌就更值钱。大多数时候它会选更快的胡；而且因为放炮算在每个分数里，它不用另外的规则也会打得稳。",
         "吃碰和杠也是这样：过、每种碰、吃或杠，以及之后最好的弃牌都会打分。网络的选择分数高过 Jorge Yau 的决定时，就按网络的来。"
       ]
     },
@@ -1338,7 +1337,7 @@
     "This week": "本周",
     "All time": "全部时间",
     "Last week": "最近一周",
-    "Past 30 days": "过去 30 天",
+    "Past month": "过去一个月",
     "Past year": "过去一年",
     "Delete": "删除",
     "Clear history": "清除历史",

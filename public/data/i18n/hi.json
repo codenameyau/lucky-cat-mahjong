@@ -1,0 +1,2548 @@
+{
+  "code": "hi",
+  "words": {
+    "Menu": "मेनू",
+    "Strategies": "रणनीतियाँ",
+    "Rules": "नियम",
+    "Coach on": "कोच चालू",
+    "Feedback": "फ़ीडबैक",
+    "Coach off": "कोच बंद",
+    "Music on": "संगीत चालू",
+    "Sound on": "आवाज़ चालू",
+    "Sound off": "आवाज़ बंद",
+    "Full screen": "फ़ुल स्क्रीन",
+    "Exit full screen": "फ़ुल स्क्रीन से बाहर निकलें",
+    "Back": "वापस",
+    "Saved replays": "सेव किए गए रीप्ले",
+    "Replay Analysis": "रीप्ले विश्लेषण",
+    "Resume": "जारी रखें",
+    "Coach settings": "कोच सेटिंग्स",
+    "Keyboard shortcuts": "कीबोर्ड शॉर्टकट",
+    "View replay": "रीप्ले देखें",
+    "View analysis": "विश्लेषण देखें",
+    "Restart game": "गेम फिर से शुरू करें",
+    "Tap again to restart": "फिर से शुरू करने के लिए दोबारा टैप करें",
+    "Learn to play": "खेलना सीखें",
+    "Practice mode": "अभ्यास मोड",
+    "Full game": "पूरा गेम",
+    "Quit game": "गेम छोड़ें",
+    "Close": "बंद करें",
+    "BETA": "बीटा",
+    "Built by Jorge Yau Lee, developer, mahjong instructor": "Jorge Yau Lee ने बनाया, डेवलपर और माहजोंग प्रशिक्षक",
+    "E": "E",
+    "S": "S",
+    "W": "W",
+    "N": "N",
+    "You": "आप",
+    "Results": "नतीजे",
+    "Hand": "हाथ",
+    "Total": "कुल",
+    "Draw": "ड्रॉ",
+    "Finished hands show up here.": "पूरे हुए हाथ यहाँ दिखेंगे।",
+    "Hide": "छिपाएँ",
+    "Show": "दिखाएँ",
+    "Hints and feedback will collect here.": "संकेत और फ़ीडबैक यहाँ जमा होंगे।",
+    "Tap a tile twice to discard it.": "टाइल फेंकने के लिए उस पर दो बार टैप करें।",
+    "Pick one of your recent hands.": "अपने हाल के हाथों में से एक चुनें।",
+    "The coach is off. Tap the Coach button at the top to turn it on.": "कोच बंद है। उसे चालू करने के लिए ऊपर कोच बटन पर टैप करें।",
+    "Feedback is on. After each move, the coach tells you how it went.": "फ़ीडबैक चालू है। हर चाल के बाद कोच बताएगा कि वह कैसी रही।",
+    "The coach gives advice here on your turn and when you can claim a tile.": "आपकी बारी पर और जब आप कोई टाइल ले सकते हैं, तब कोच यहाँ सलाह देता है।",
+    "Press T to turn the coach on, then H picks its move.": "कोच चालू करने के लिए T दबाएँ, फिर H उसकी चाल चुनता है।",
+    "Discard tile for feedback": "फ़ीडबैक के लिए टाइल फेंकें",
+    "Show hands": "हाथ दिखाएँ",
+    "See hands": "हाथ देखें",
+    "Next hand": "अगला हाथ",
+    "See results": "नतीजे देखें",
+    "Done": "हो गया",
+    "Watch again": "फिर से देखें",
+    "Back to game": "गेम पर वापस",
+    "Discard": "फेंकें",
+    "Pung": "पुंग",
+    "Chow": "चाउ",
+    "Kong": "कोंग",
+    "Pass": "पास",
+    "Replace flowers": "फूल बदलें",
+    "Flower": "फूल",
+    "Self-draw": "खुद खींचकर जीत",
+    "Win": "जीतें",
+    "Flower win": "फूलों से जीत",
+    "Next": "आगे",
+    "Replace flowers.": "फूल बदलें।",
+    "Discard 1 Character.": "1 अक्षर फेंकें।",
+    "Chow 2-3-4 Bamboo.": "चाउ 2-3-4 बांस।",
+    "Discard 9 Dots.": "9 बिंदु फेंकें।",
+    "Pung 8 Bamboo.": "पुंग 8 बांस।",
+    "Discard 5 Characters.": "5 अक्षर फेंकें।",
+    "Kong 8 Bamboo.": "कोंग 8 बांस।",
+    "Discard 1 Dot.": "1 बिंदु फेंकें।",
+    "Win on East Wind.": "पूर्वी हवा पर जीतें।",
+    "Nice! Now watch the other players take their turns.": "बढ़िया! अब दूसरे खिलाड़ियों को अपनी बारी खेलते देखें।",
+    "Well done: you won your first hand!": "शाबाश: आपने अपना पहला हाथ जीत लिया!",
+    "Welcome! I'm your coach, Lucky Cat. Let's play one hand of Hong Kong Mahjong together, one small step at a time.": "स्वागत है! मैं आपका कोच, Lucky Cat हूँ। आइए हांगकांग माहजोंग का एक हाथ साथ खेलें, एक-एक छोटा कदम करके।",
+    "At the beginning, every player announces and sets aside every flower and season tile they drew, starting with the player sitting in East.": "शुरुआत में हर खिलाड़ी अपनी खींची हुई हर फूल और ऋतु टाइल की घोषणा करके उसे अलग रखता है, पूर्व में बैठे खिलाड़ी से शुरू करके।",
+    "Both have the number 1, and you sit on East, seat number 1, so they match your seat and each scores 1 faan: +2 faan.": "दोनों पर नंबर 1 है, और आप पूर्व में बैठे हैं, जो सीट नंबर 1 है, इसलिए दोनों आपकी सीट से मेल खाती हैं और हर एक 1 फ़ान देती है: +2 फ़ान।",
+    "Press Replace flowers. They go in front of you face up, and you draw a new tile for each from the end of the wall.": "फूल बदलें दबाएँ। वे आपके सामने खुली रखी जाती हैं, और हर एक के बदले आप दीवार के आख़िरी सिरे से एक नई टाइल खींचते हैं।",
+    "The player on East always goes first. That's you! Players take turns going counter-clockwise and drawing tiles clockwise.": "पूर्व वाला खिलाड़ी हमेशा पहले खेलता है। वह आप हैं! खिलाड़ी बारी-बारी से घड़ी की उलटी दिशा में खेलते हैं और टाइलें घड़ी की दिशा में खींचते हैं।",
+    "The tiles in your hand are concealed: only you see them. Click Rules at the top to see every hand pattern and ways to score faan.": "आपके हाथ की टाइलें छिपी हुई हैं: उन्हें सिर्फ़ आप देखते हैं। हर हाथ का पैटर्न और फ़ान पाने के तरीके देखने के लिए ऊपर नियम पर क्लिक करें।",
+    "We're going to learn the hand pattern for half flush, the most common way to win. Tap the 1 Character twice to discard it.": "हम हाफ़ फ़्लश का पैटर्न सीखेंगे, जो जीतने का सबसे आम तरीका है। 1 अक्षर फेंकने के लिए उस पर दो बार टैप करें।",
+    "The player on your left threw 4 Bamboo. You hold 2 and 3 Bamboo, so you can make a chow: 3 tiles of one suit in a row.": "आपके बाईं ओर वाले खिलाड़ी ने 4 बांस फेंका। आपके पास 2 और 3 बांस हैं, इसलिए आप चाउ बना सकते हैं: एक ही सूट की लगातार 3 टाइलें।",
+    "A chow always comes from one suit: Bamboo, Dots or Characters.": "चाउ हमेशा एक ही सूट से बनता है: बांस, बिंदु या अक्षर।",
+    "You can claim a tile from the player on your left to make a chow. A claimed meld is exposed: everyone sees it, and its tiles stay together.": "चाउ बनाने के लिए आप अपने बाईं ओर वाले खिलाड़ी की टाइल ले सकते हैं। ली गई टाइलों से बना सेट खुला होता है: उसे सब देखते हैं, और उसकी टाइलें साथ रहती हैं।",
+    "Press Chow 2-3-4 to claim the 4 Bamboo.": "4 बांस लेने के लिए चाउ 2-3-4 दबाएँ।",
+    "You don't draw after claiming a tile. Let's aim for a half flush in Bamboo, worth 3 faan.": "टाइल लेने के बाद आप टाइल नहीं खींचते। चलिए बांस में हाफ़ फ़्लश का लक्ष्य रखते हैं, जो 3 फ़ान का है।",
+    "Tap the 9 Dots twice to discard it.": "9 बिंदु फेंकने के लिए उस पर दो बार टैप करें।",
+    "A pung is 3 of the same tile. You hold two 8 Bamboo, and 8 Bamboo was just thrown.": "पुंग एक जैसी 3 टाइलें होती हैं। आपके पास दो 8 बांस हैं, और अभी-अभी 8 बांस फेंका गया।",
+    "You can claim a discard from any player to make a pung. It skips the other players' turns.": "पुंग बनाने के लिए आप किसी भी खिलाड़ी की फेंकी गई टाइल ले सकते हैं। इससे बाकी खिलाड़ियों की बारी छूट जाती है।",
+    "Keep your two 6 Bamboo. They're your eyes: the pair every winning hand needs.": "अपने दो 6 बांस रखें। ये आपकी आँखें हैं: वह जोड़ी जो हर जीतने वाले हाथ में चाहिए।",
+    "Press Pung to claim the 8 Bamboo.": "8 बांस लेने के लिए पुंग दबाएँ।",
+    "A half flush is one suit plus any triplets or a pair of Dragon or Wind tiles.": "हाफ़ फ़्लश एक सूट के साथ ड्रैगन या हवा टाइलों के कोई भी तिकड़ी या एक जोड़ी होता है।",
+    "Tap the 5 Characters twice to discard it. Then your hand is all Bamboo, Dragons and Winds.": "5 अक्षर फेंकने के लिए उस पर दो बार टैप करें। तब आपका हाथ पूरा बांस, ड्रैगन और हवाओं का होगा।",
+    "You drew the fourth 8 Bamboo!": "आपने चौथा 8 बांस खींच लिया!",
+    "Add it to your pung to make a kong: 4 of a kind. A kong draws a replacement tile from the end of the wall.": "इसे अपने पुंग में जोड़कर कोंग बनाएँ: एक जैसी 4 टाइलें। कोंग के बाद दीवार के आख़िरी सिरे से एक बदले की टाइल खींची जाती है।",
+    "Press Kong 8B.": "कोंग 8B दबाएँ।",
+    "Your replacement tile is 1 Dot. Throw it, and you're one tile from winning: you need East Wind.": "आपकी बदले की टाइल 1 बिंदु है। इसे फेंकें, और आप जीत से एक टाइल दूर होंगे: आपको पूर्वी हवा चाहिए।",
+    "Tap the 1 Dot twice to discard it.": "1 बिंदु फेंकने के लिए उस पर दो बार टैप करें।",
+    "The player on your right threw East Wind! You can claim the last tile you need to win from any player.": "आपके दाईं ओर वाले खिलाड़ी ने पूर्वी हवा फेंकी! जीतने के लिए ज़रूरी आख़िरी टाइल आप किसी भी खिलाड़ी से ले सकते हैं।",
+    "The wind in the middle of the table is the round wind. This is the East round, so a triplet of East Wind scores 1 faan for the round wind.": "टेबल के बीच वाली हवा राउंड की हवा है। यह पूर्वी राउंड है, इसलिए पूर्वी हवा का तिकड़ी राउंड की हवा के लिए 1 फ़ान देता है।",
+    "You sit on East, so East is also your seat wind. A triplet of East Wind scores another 1 faan for your seat wind: 2 faan in all.": "आप पूर्व में बैठे हैं, इसलिए पूर्व आपकी सीट की हवा भी है। पूर्वी हवा का तिकड़ी आपकी सीट की हवा के लिए 1 और फ़ान देता है: कुल 2 फ़ान।",
+    "Draw East Wind yourself and it's a self-draw: every opponent pays.": "पूर्वी हवा खुद खींचें तो वह खुद खींचकर जीत है: हर विरोधी भुगतान करता है।",
+    "This win is on a discard, so only the player who threw it out pays.": "यह जीत फेंकी गई टाइल पर है, इसलिए सिर्फ़ वही खिलाड़ी भुगतान करता है जिसने उसे फेंका।",
+    "Press Win to finish your half flush.": "अपना हाफ़ फ़्लश पूरा करने के लिए जीतें दबाएँ।",
+    "Game over": "गेम खत्म",
+    "Play again": "फिर से खेलें",
+    "Leave": "छोड़ें",
+    "Leave table": "टेबल छोड़ें",
+    "Waiting for the others": "दूसरों का इंतज़ार है",
+    "Waiting for the others.": "दूसरों का इंतज़ार है।",
+    "Reconnecting...": "फिर से जुड़ रहे हैं...",
+    "Time bank": "टाइम बैंक",
+    "Away": "दूर",
+    "Time ran out. A random tile was discarded.": "समय खत्म। एक रैंडम टाइल फेंक दी गई।",
+    "Time ran out. You passed.": "समय खत्म। आपने पास किया।",
+    "Online beta": "ऑनलाइन बीटा",
+    "Play mahjong online": "माहजोंग ऑनलाइन खेलें",
+    "Quick Play": "क्विक प्ले",
+    "Table speed": "टेबल की रफ़्तार",
+    "Blitz": "ब्लिट्ज़",
+    "Fast": "तेज़",
+    "Normal": "सामान्य",
+    "10s per move": "हर चाल के लिए 10 सेकंड",
+    "30s per move": "हर चाल के लिए 30 सेकंड",
+    "60s per move": "हर चाल के लिए 60 सेकंड",
+    "Play now": "अभी खेलें",
+    "Ranked": "रैंक्ड",
+    "Coming soon": "जल्द आ रहा है",
+    "Leaving a ranked game counts as a loss.": "रैंक्ड गेम छोड़ना हार गिना जाता है।",
+    "Play all four rounds for a rating.": "रेटिंग के लिए चारों राउंड खेलें।",
+    "Play all four rounds for a rating. Needs an account.": "रेटिंग के लिए चारों राउंड खेलें। इसके लिए अकाउंट चाहिए।",
+    "Leave this ranked game?": "यह रैंक्ड गेम छोड़ना है?",
+    "It counts as a loss.": "यह हार गिना जाएगा।",
+    "Stay": "रुकें",
+    "You left the table. It counts as a loss.": "आपने टेबल छोड़ दी। यह हार गिना जाएगा।",
+    "You were away too long, so you left the ranked game. It counts as a loss.": "आप बहुत देर तक दूर रहे, इसलिए आप रैंक्ड गेम से बाहर हो गए। यह हार गिना जाएगा।",
+    "The wall ran out with no winner.": "दीवार खत्म हो गई और कोई नहीं जीता।",
+    "Ranked play isn't available right now. Try again in a few minutes.": "रैंक्ड खेल अभी उपलब्ध नहीं है। कुछ मिनट बाद फिर कोशिश करें।",
+    "A player didn't sit down in time, so this ranked game was cancelled. Nobody's rating changed.": "एक खिलाड़ी समय पर नहीं बैठा, इसलिए यह रैंक्ड गेम रद्द हो गया। किसी की रेटिंग नहीं बदली।",
+    "Nobody else is free for ranked play right now.": "अभी रैंक्ड खेल के लिए कोई और खाली नहीं है।",
+    "Keep waiting": "इंतज़ार करते रहें",
+    "Play Quick Play": "क्विक प्ले खेलें",
+    "Finding players near your rating...": "आपकी रेटिंग के आसपास के खिलाड़ी ढूँढ रहे हैं...",
+    "Finish the game you're in first.": "पहले वह गेम पूरा करें जिसमें आप हैं।",
+    "Rating": "रेटिंग",
+    "Rated games": "रेटेड गेम",
+    "Play Ranked": "रैंक्ड खेलें",
+    "Private": "प्राइवेट",
+    "Play in a private table with friends.": "दोस्तों के साथ प्राइवेट टेबल पर खेलें।",
+    "Create a table": "टेबल बनाएँ",
+    "Table code": "टेबल कोड",
+    "Join": "जुड़ें",
+    "Finding players...": "खिलाड़ी ढूँढ रहे हैं...",
+    "Try again": "फिर से कोशिश करें",
+    "Reload": "रीलोड करें",
+    "Play here": "यहाँ खेलें",
+    "Online play is coming soon. Until then, play against three computer players.": "ऑनलाइन खेल जल्द आ रहा है। तब तक तीन कंप्यूटर खिलाड़ियों के ख़िलाफ़ खेलें।",
+    "Play against the computer": "कंप्यूटर के ख़िलाफ़ खेलें",
+    "Final points": "अंतिम अंक",
+    "Joining your table...": "आपकी टेबल से जुड़ रहे हैं...",
+    "Finding your table again...": "आपकी टेबल फिर से ढूँढ रहे हैं...",
+    "Can't reach the online lobby.": "ऑनलाइन लॉबी तक नहीं पहुँच पा रहे।",
+    "You're invited to a table.": "आपको एक टेबल पर बुलाया गया है।",
+    "Log in or sign up to join. You'll come back here to join the table.": "जुड़ने के लिए लॉग इन या साइन अप करें। टेबल से जुड़ने के लिए आप यहीं वापस आएँगे।",
+    "Join as a guest": "मेहमान के रूप में जुड़ें",
+    "Back to the lobby": "लॉबी पर वापस",
+    "Everyone has left the table.": "सब टेबल छोड़ चुके हैं।",
+    "The game is over: every round has been played.": "गेम खत्म हो गया: हर राउंड खेला जा चुका है।",
+    "Nobody started this table in time.": "किसी ने समय पर यह टेबल शुरू नहीं की।",
+    "The server closed this table.": "सर्वर ने यह टेबल बंद कर दी।",
+    "The game is over.": "गेम खत्म हो गया।",
+    "The online game can't be reached right now. Try again later, or play against the computer.": "ऑनलाइन गेम तक अभी नहीं पहुँच पा रहे। बाद में फिर कोशिश करें, या कंप्यूटर के ख़िलाफ़ खेलें।",
+    "The online game can't be reached right now. Trying again...": "ऑनलाइन गेम तक अभी नहीं पहुँच पा रहे। फिर से कोशिश कर रहे हैं...",
+    "The online game had a problem. Try again later, or play against the computer.": "ऑनलाइन गेम में कोई समस्या आई। बाद में फिर कोशिश करें, या कंप्यूटर के ख़िलाफ़ खेलें।",
+    "Can't reach the online lobby. Trying again...": "ऑनलाइन लॉबी तक नहीं पहुँच पा रहे। फिर से कोशिश कर रहे हैं...",
+    "The online lobby had a problem. Try again.": "ऑनलाइन लॉबी में कोई समस्या आई। फिर से कोशिश करें।",
+    "The online lobby turned this page away. Try again.": "ऑनलाइन लॉबी ने यह पेज लौटा दिया। फिर से कोशिश करें।",
+    "You're finding a game in another tab or window.": "आप किसी दूसरे टैब या विंडो में गेम ढूँढ रहे हैं।",
+    "This page is out of date. Reload it to play online.": "यह पेज पुराना हो गया है। ऑनलाइन खेलने के लिए इसे रीलोड करें।",
+    "That game has ended.": "वह गेम खत्म हो चुका है।",
+    "You don't have a seat at that table any more.": "उस टेबल पर अब आपकी सीट नहीं है।",
+    "Can't reach your table's server.": "आपकी टेबल के सर्वर तक नहीं पहुँच पा रहे।",
+    "Couldn't seat you at the table. Try again.": "आपको टेबल पर नहीं बैठा सके। फिर से कोशिश करें।",
+    "The table has closed.": "टेबल बंद हो गई है।",
+    "You left this game, so you can't join it again.": "आपने यह गेम छोड़ दिया था, इसलिए आप इसमें फिर से नहीं जुड़ सकते।",
+    "The online lobby is full right now. Try again in a minute.": "ऑनलाइन लॉबी अभी भरी हुई है। एक मिनट बाद फिर कोशिश करें।",
+    "Waiting for the other players...": "दूसरे खिलाड़ियों का इंतज़ार है...",
+    "You left the table.": "आपने टेबल छोड़ दी।",
+    "You were away too long, so a computer player took your seat.": "आप बहुत देर तक दूर रहे, इसलिए एक कंप्यूटर खिलाड़ी ने आपकी सीट ले ली।",
+    "You didn't choose Play again, so you left the table.": "आपने फिर से खेलें नहीं चुना, इसलिए आप टेबल से बाहर हो गए।",
+    "Can't reach the game server. Trying again...": "गेम सर्वर तक नहीं पहुँच पा रहे। फिर से कोशिश कर रहे हैं...",
+    "1 hand together": "1 हाथ साथ में",
+    "1 friend": "1 दोस्त",
+    "1 friend online": "1 दोस्त ऑनलाइन",
+    "The private table closed after 30 minutes without play.": "प्राइवेट टेबल 30 मिनट तक कोई खेल न होने पर बंद हो गई।",
+    "Enter your name.": "अपना नाम लिखें।",
+    "(optional)": "(वैकल्पिक)",
+    "Instagram": "Instagram",
+    "1 Bamboo": "1 बांस",
+    "9 Bamboo": "9 बांस",
+    "1 Character": "1 अक्षर",
+    "9 Character": "9 अक्षर",
+    "1 Dot": "1 बिंदु",
+    "9 Dot": "9 बिंदु",
+    "Green Dragon": "हरा ड्रैगन",
+    "Red Dragon": "लाल ड्रैगन",
+    "White Dragon": "सफ़ेद ड्रैगन",
+    "East Wind": "पूर्वी हवा",
+    "South Wind": "दक्षिणी हवा",
+    "West Wind": "पश्चिमी हवा",
+    "North Wind": "उत्तरी हवा",
+    "Spring": "वसंत",
+    "Summer": "गर्मी",
+    "Autumn": "शरद",
+    "Winter": "सर्दी",
+    "Plum Blossom": "बेर का फूल",
+    "Orchid": "ऑर्किड",
+    "Chrysanthemum": "गुलदाउदी",
+    "Bamboo": "बांस का फूल",
+    "Blank Tile": "खाली टाइल",
+    "Lucky Cat": "Lucky Cat",
+    "That Instagram username doesn't look right.": "वह Instagram यूज़रनेम सही नहीं लग रहा।",
+    "Lifetime rating": "कुल रेटिंग",
+    "Rated hands": "रेटेड हाथ",
+    "Past seasons": "पिछले सीज़न",
+    "1 game": "1 गेम",
+    "Next hand soon": "अगला हाथ जल्द",
+    "1 player online": "1 खिलाड़ी ऑनलाइन",
+    "Quit": "छोड़ें",
+    "Your game": "आपका खेल",
+    "Hands played": "खेले गए हाथ",
+    "Your biggest hand": "आपका सबसे बड़ा हाथ",
+    "Fastest win": "सबसे तेज़ जीत",
+    "Hands you won": "आपके जीते हाथ",
+    "Longest winning streak": "लगातार सबसे ज़्यादा जीत",
+    "Times you discarded the winning tile": "आपने कितनी बार जीतने वाली टाइल फेंकी",
+    "Times you stayed dealer": "आप कितनी बार डीलर बने रहे",
+    "Flowers & seasons": "फूल और ऋतुएँ",
+    "Patterns": "पैटर्न",
+    "Limit": "लिमिट",
+    "Draw game": "ड्रॉ गेम",
+    "The wall ran out with no winner. The deal passes to the next player.": "दीवार खत्म हो गई और कोई नहीं जीता। डील अगले खिलाड़ी के पास जाती है।",
+    "That was the last deal of the game.": "यह गेम की आख़िरी डील थी।",
+    "Close the rules": "नियम बंद करें",
+    "Close the results": "नतीजे बंद करें",
+    "Close the strategies": "रणनीतियाँ बंद करें",
+    "Close Saved replays": "सेव किए गए रीप्ले बंद करें",
+    "Close Coach settings": "कोच सेटिंग्स बंद करें",
+    "Close the keyboard shortcuts": "कीबोर्ड शॉर्टकट बंद करें",
+    "Hand Patterns": "हाथ के पैटर्न",
+    "Basics": "बुनियादी",
+    "Triplets": "तिकड़ियाँ",
+    "Flushes": "फ़्लश",
+    "Majors": "बड़े हाथ",
+    "Dragons": "ड्रैगन",
+    "Winds": "हवाएँ",
+    "Situational": "स्थिति वाले",
+    "Flowers & Seasons": "फूल और ऋतुएँ",
+    "Beta": "बीटा",
+    "Who plays what": "कौन क्या खेलता है",
+    "Coach": "कोच",
+    "Not in use this game.": "इस गेम में इस्तेमाल नहीं हो रहा।",
+    "the coach": "कोच",
+    "Each computer player gets a random strategy every game. Click a strategy on the table to make it your coach, and that choice is saved.": "हर गेम में हर कंप्यूटर खिलाड़ी को एक रैंडम रणनीति मिलती है। किसी रणनीति को अपना कोच बनाने के लिए टेबल पर उस पर क्लिक करें, और आपकी पसंद सेव हो जाएगी।",
+    "How each strategy chooses a discard. The coach is the one named on the side panel.": "हर रणनीति टाइल फेंकने का फ़ैसला कैसे करती है। कोच वही है जिसका नाम साइड पैनल पर है।",
+    "Coach detail": "कोच का विवरण",
+    "Simple": "सरल",
+    "Detailed": "विस्तृत",
+    "Complex": "जटिल",
+    "Discard Four Bamboo. Go for Half Flush in Circles, about 3 faan. You need 6 more tiles to win.": "4 बांस फेंकें। बिंदु में हाफ़ फ़्लश बनाएँ, लगभग 3 फ़ान। जीतने के लिए आपको 6 और टाइलें चाहिए।",
+    "Discard Four Bamboo. Go for Half Flush using only Circles and honors and discard Characters and Bamboo first. You need 6 more tiles to win.": "4 बांस फेंकें। सिर्फ़ बिंदु और सम्मान टाइलों से हाफ़ फ़्लश बनाएँ, और पहले अक्षर और बांस फेंकें। जीतने के लिए आपको 6 और टाइलें चाहिए।",
+    "Discard Four Bamboo. Go for Half Flush using only Circles and honors and discard Characters and Bamboo first. The model expects +196 score from this discard, with an 8% chance to win. Next best discard is Five Character: +145 score. You need 6 more tiles to win.": "4 बांस फेंकें। सिर्फ़ बिंदु और सम्मान टाइलों से हाफ़ फ़्लश बनाएँ, और पहले अक्षर और बांस फेंकें। मॉडल को इस टाइल से +196 अंक की उम्मीद है, और जीतने का 8% मौका है। अगली सबसे अच्छी टाइल 5 अक्षर है: +145 अंक। जीतने के लिए आपको 6 और टाइलें चाहिए।",
+    "Everything in the game works from the keyboard. Press": "गेम में सब कुछ कीबोर्ड से होता है। यह सूची कभी भी देखने के लिए",
+    "any time to see this list.": "दबाएँ।",
+    "Your turn": "आपकी बारी",
+    "When a tile is thrown": "जब कोई टाइल फेंकी जाए",
+    "Any time": "कभी भी",
+    "Between hands": "दो हाथों के बीच",
+    "Watching a replay": "रीप्ले देखते समय",
+    "Move between your tiles, starting beside the coach's tile (or at an end when the coach is off)": "अपनी टाइलों के बीच चलें, कोच की टाइल के पास से शुरू करके (या कोच बंद हो तो एक सिरे से)",
+    "First or last tile": "पहली या आख़िरी टाइल",
+    "The first three tiles": "पहली तीन टाइलें",
+    "The last three tiles": "आख़िरी तीन टाइलें",
+    "Jump to the tiles in between": "बीच की टाइलों पर जाएँ",
+    "Pick the coach's tile": "कोच की टाइल चुनें",
+    "Discard the tile you picked": "चुनी हुई टाइल फेंकें",
+    "Win (Mahjong)": "जीतें (माहजोंग)",
+    "Replace your flowers": "अपने फूल बदलें",
+    "Pick a chow when there are several": "कई विकल्प हों तो चाउ चुनें",
+    "Do what the coach says": "कोच जो कहे वह करें",
+    "Coach: off, on, feedback": "कोच: बंद, चालू, फ़ीडबैक",
+    "Sound: off, on, music": "आवाज़: बंद, चालू, संगीत",
+    "Menu, or close a window": "मेनू, या कोई विंडो बंद करें",
+    "This list": "यह सूची",
+    "See the results, after the hands are shown": "हाथ दिखने के बाद नतीजे देखें",
+    "Next card in the tutorial": "ट्यूटोरियल का अगला कार्ड",
+    "Step back or forward": "एक कदम पीछे या आगे",
+    "Play or pause": "चलाएँ या रोकें",
+    "Start or end": "शुरुआत या अंत",
+    "Leave the replay": "रीप्ले से बाहर निकलें",
+    "Your five most recent finished hands are saved.": "आपके पूरे हुए आख़िरी पाँच हाथ सेव रहते हैं।",
+    "Recent hands": "हाल के हाथ",
+    "No finished hands yet. Each hand you finish is kept here, the last five.": "अभी कोई पूरा हुआ हाथ नहीं है। आपका पूरा किया हर हाथ यहाँ रहता है, आख़िरी पाँच।",
+    "Playing now": "अभी चल रहा है",
+    "Play": "चलाएँ",
+    "A replay": "एक रीप्ले",
+    "A replay that no longer plays": "एक रीप्ले जो अब नहीं चलता",
+    "No winner: the wall ran out": "कोई विजेता नहीं: दीवार खत्म हो गई",
+    "Still being played": "अभी खेला जा रहा है",
+    "Earlier": "पहले के",
+    "Notes": "नोट्स",
+    "Close the notes": "नोट्स बंद करें",
+    "Points": "अंक",
+    "Chance to win": "जीतने का मौका",
+    "Coach score:": "कोच स्कोर:",
+    "Tier": "स्तर",
+    "Feedback on your moves shows here.": "आपकी चालों पर फ़ीडबैक यहाँ दिखता है।",
+    "Turn your phone upright to play.": "खेलने के लिए अपना फ़ोन सीधा करें।",
+    "Payout · half spicy": "भुगतान · हाफ़ स्पाइसी",
+    "Payout · full spicy": "भुगतान · फ़ुल स्पाइसी",
+    "Notes are hidden. Click Show to see them.": "नोट्स छिपे हुए हैं। उन्हें देखने के लिए दिखाएँ पर क्लिक करें।",
+    "That replay doesn't play on the table.": "वह रीप्ले टेबल पर नहीं चलता।",
+    "Language": "भाषा",
+    "You won a half flush on East Wind.": "आपने पूर्वी हवा पर हाफ़ फ़्लश जीता।",
+    "Mahjong Lesson": "माहजोंग पाठ",
+    "Private Table": "प्राइवेट टेबल",
+    "Link to the table": "टेबल का लिंक",
+    "Copy": "कॉपी करें",
+    "Share": "शेयर करें",
+    "Start": "शुरू करें",
+    "Report or block a player": "किसी खिलाड़ी की रिपोर्ट करें या उसे ब्लॉक करें",
+    "Players": "खिलाड़ी",
+    "Nobody is told that you reported or blocked them.": "किसी को नहीं बताया जाता कि आपने उसकी रिपोर्ट की या उसे ब्लॉक किया।",
+    "Report a player": "खिलाड़ी की रिपोर्ट करें",
+    "Why?": "क्यों?",
+    "Offensive username": "आपत्तिजनक यूज़रनेम",
+    "Cheating or collusion": "धोखाधड़ी या मिलीभगत",
+    "Harassment": "परेशान करना",
+    "Something else": "कुछ और",
+    "Anything to add (optional)": "और कुछ जोड़ना है (वैकल्पिक)",
+    "Send report": "रिपोर्ट भेजें",
+    "Close the players": "खिलाड़ी बंद करें",
+    "Close the report": "रिपोर्ट बंद करें",
+    "Only computer players are at this table.": "इस टेबल पर सिर्फ़ कंप्यूटर खिलाड़ी हैं।",
+    "Reported": "रिपोर्ट की गई",
+    "Report": "रिपोर्ट करें",
+    "Blocked": "ब्लॉक किया गया",
+    "Block": "ब्लॉक करें",
+    "Block this player?": "इस खिलाड़ी को ब्लॉक करें?",
+    "Close without blocking": "ब्लॉक किए बिना बंद करें",
+    "You won't be seated with them in Quick Play or Ranked, and neither of you can join the other's private tables. If you're friends, you won't be any more. You can unblock them from your account page.": "क्विक प्ले या रैंक्ड में आपको उनके साथ नहीं बैठाया जाएगा, और आप दोनों एक-दूसरे की प्राइवेट टेबल में नहीं जुड़ पाएँगे। अगर आप दोस्त हैं, तो अब नहीं रहेंगे। आप उन्हें अपने अकाउंट पेज से अनब्लॉक कर सकते हैं।",
+    "Blocked. You won't be seated with them in Quick Play, and they can't join your private tables.": "ब्लॉक कर दिया। क्विक प्ले में आपको उनके साथ नहीं बैठाया जाएगा, और वे आपकी प्राइवेट टेबल में नहीं जुड़ सकते।",
+    "That didn't work. Try again.": "यह काम नहीं किया। फिर से कोशिश करें।",
+    "Pick a reason.": "कोई कारण चुनें।",
+    "Sending...": "भेज रहे हैं...",
+    "Thank you. The report was sent.": "धन्यवाद। रिपोर्ट भेज दी गई।",
+    "Too many reports. Try again later.": "बहुत ज़्यादा रिपोर्ट। बाद में फिर कोशिश करें।",
+    "The report couldn't be sent. Try again.": "रिपोर्ट नहीं भेजी जा सकी। फिर से कोशिश करें।",
+    "Host": "होस्ट",
+    "Open seat": "खाली सीट",
+    "Starting...": "शुरू हो रहा है...",
+    "Start with 1 computer player": "1 कंप्यूटर खिलाड़ी के साथ शुरू करें",
+    "Start with 2 computer players": "2 कंप्यूटर खिलाड़ियों के साथ शुरू करें",
+    "Start with 3 computer players": "3 कंप्यूटर खिलाड़ियों के साथ शुरू करें",
+    "Joining the table...": "टेबल से जुड़ रहे हैं...",
+    "Opening your table...": "आपकी टेबल खुल रही है...",
+    "Share the code or the link with your friends and start when everyone is ready.": "अपने दोस्तों के साथ कोड या लिंक शेयर करें और सबके तैयार होने पर शुरू करें।",
+    "The table is full. Start when you're ready.": "टेबल भर गई है। तैयार हों तो शुरू करें।",
+    "Waiting for the host to start the table.": "होस्ट के टेबल शुरू करने का इंतज़ार है।",
+    "Link copied.": "लिंक कॉपी हो गया।",
+    "Join my mahjong table.": "मेरी माहजोंग टेबल पर आइए।",
+    "A table code is 6 letters and numbers.": "टेबल कोड 6 अक्षरों और अंकों का होता है।",
+    "Press Join to sit at the table.": "टेबल पर बैठने के लिए जुड़ें दबाएँ।",
+    "You can't play online right now.": "आप अभी ऑनलाइन नहीं खेल सकते।",
+    "No table has that code. Check it and try again.": "इस कोड की कोई टेबल नहीं है। जाँचकर फिर से कोशिश करें।",
+    "That table is full.": "वह टेबल भर चुकी है।",
+    "Too many private tables are open. Try again in a minute.": "बहुत सारी प्राइवेट टेबल खुली हैं। एक मिनट बाद फिर कोशिश करें।",
+    "Only the host can start the table.": "सिर्फ़ होस्ट ही टेबल शुरू कर सकता है।",
+    "No table can be made right now. Try again in a minute.": "अभी कोई टेबल नहीं बन सकती। एक मिनट बाद फिर कोशिश करें।",
+    "The private table closed: nobody was there for 10 minutes.": "प्राइवेट टेबल बंद हो गई: 10 मिनट तक वहाँ कोई नहीं था।",
+    "The private table has closed.": "प्राइवेट टेबल बंद हो गई है।",
+    "Your account": "आपका अकाउंट",
+    "Play online": "ऑनलाइन खेलें",
+    "Accounts aren't open yet.": "अकाउंट अभी शुरू नहीं हुए हैं।",
+    "You're not logged in.": "आप लॉग इन नहीं हैं।",
+    "Log in": "लॉग इन करें",
+    "Sign up": "साइन अप करें",
+    "One moment...": "एक पल...",
+    "About you": "आपके बारे में",
+    "Username": "यूज़रनेम",
+    "Email": "ईमेल",
+    "Account": "अकाउंट",
+    "Account details": "अकाउंट की जानकारी",
+    "Confirmed": "पुष्टि हो गई",
+    "Not confirmed yet": "अभी पुष्टि नहीं हुई",
+    "Your email was removed: someone else proved the address is theirs. Your games, rating and username stay yours. Add an email below, and log in with your username until then.": "आपका ईमेल हटा दिया गया: किसी और ने साबित किया कि यह पता उनका है। आपके गेम, रेटिंग और यूज़रनेम आपके ही रहेंगे। नीचे एक ईमेल जोड़ें, और तब तक अपने यूज़रनेम से लॉग इन करें।",
+    "or log in with your email or username": "या अपने ईमेल या यूज़रनेम से लॉग इन करें",
+    "Email or username": "ईमेल या यूज़रनेम",
+    "Enter your email or username.": "अपना ईमेल या यूज़रनेम लिखें।",
+    "No email": "कोई ईमेल नहीं",
+    "Add an email first.": "पहले एक ईमेल जोड़ें।",
+    "Verify your email to see other players' profiles and add friends: open the link we sent you, or send a new one.": "दूसरे खिलाड़ियों की प्रोफ़ाइल देखने और दोस्त जोड़ने के लिए अपना ईमेल वेरिफ़ाई करें: हमारा भेजा लिंक खोलें, या नया लिंक भेजें।",
+    "We sent you a link a moment ago. You can ask again in a minute.": "हमने अभी-अभी आपको एक लिंक भेजा है। आप एक मिनट बाद फिर से माँग सकते हैं।",
+    "We sent you a link a little while ago. You can ask again in an hour.": "हमने थोड़ी देर पहले आपको एक लिंक भेजा है। आप एक घंटे बाद फिर से माँग सकते हैं।",
+    "We've sent you a few links today. You can ask again tomorrow.": "हम आज आपको कई लिंक भेज चुके हैं। आप कल फिर से माँग सकते हैं।",
+    "Verified": "वेरिफ़ाइड",
+    "Unverified": "वेरिफ़ाई नहीं हुआ",
+    "Verify your email to add friends, invite them to your table, and link Google or Apple.": "दोस्त जोड़ने, उन्हें अपनी टेबल पर बुलाने और Google या Apple लिंक करने के लिए अपना ईमेल वेरिफ़ाई करें।",
+    "Send verification email": "वेरिफ़िकेशन ईमेल भेजें",
+    "Your email isn't verified yet, so it changes at once, and the link to verify it goes to the new one.": "आपका ईमेल अभी वेरिफ़ाई नहीं हुआ है, इसलिए यह तुरंत बदल जाएगा, और वेरिफ़ाई करने का लिंक नए ईमेल पर जाएगा।",
+    "We sent the link to {email}. It works for 24 hours.": "हमने लिंक {email} पर भेज दिया है। यह 24 घंटे तक काम करेगा।",
+    "Log in to finish verifying your email.": "अपना ईमेल वेरिफ़ाई करना पूरा करने के लिए लॉग इन करें।",
+    "Your email is verified.": "आपका ईमेल वेरिफ़ाई हो गया है।",
+    "We couldn't send the link to verify your email just now. You can send it again from your account later.": "हम अभी आपका ईमेल वेरिफ़ाई करने का लिंक नहीं भेज सके। आप बाद में अपने अकाउंट से इसे फिर भेज सकते हैं।",
+    "You've asked for a few links already. Wait a little, then try again.": "आप पहले ही कई लिंक माँग चुके हैं। थोड़ा रुकें, फिर कोशिश करें।",
+    "Verify your email": "अपना ईमेल वेरिफ़ाई करें",
+    "Welcome! We sent you a link to verify your email.": "स्वागत है! हमने आपका ईमेल वेरिफ़ाई करने के लिए एक लिंक भेजा है।",
+    "Your email is changed, but we couldn't send the link to verify it just now. Try Send verification email later.": "आपका ईमेल बदल गया है, लेकिन हम अभी उसे वेरिफ़ाई करने का लिंक नहीं भेज सके। बाद में वेरिफ़िकेशन ईमेल भेजें आज़माएँ।",
+    "Your email is changed. We sent a link to verify it. It works for 24 hours.": "आपका ईमेल बदल गया है। हमने उसे वेरिफ़ाई करने का लिंक भेजा है। यह 24 घंटे तक काम करेगा।",
+    "Verify your email first: open the link we sent you.": "पहले अपना ईमेल वेरिफ़ाई करें: हमारा भेजा लिंक खोलें।",
+    "Verify your email first.": "पहले अपना ईमेल वेरिफ़ाई करें।",
+    "Verify your email to add friends: open the link we sent you, or send a new one.": "दोस्त जोड़ने के लिए अपना ईमेल वेरिफ़ाई करें: हमारा भेजा लिंक खोलें, या नया लिंक भेजें।",
+    "Verify your email to invite friends.": "दोस्तों को बुलाने के लिए अपना ईमेल वेरिफ़ाई करें।",
+    "Date joined": "जुड़ने की तारीख",
+    "Date of birth": "जन्म की तारीख",
+    "When it's visible, other players see your age, not your date of birth.": "दिखाई देने पर दूसरे खिलाड़ी आपकी उम्र देखते हैं, जन्म की तारीख नहीं।",
+    "Age": "उम्र",
+    "Visible": "दिखाई देता है",
+    "Hidden": "छिपा हुआ",
+    "Games kept": "रखे गए गेम",
+    "Send the link again": "लिंक फिर से भेजें",
+    "Only your username is shown to other players. Your date of birth can't be changed here: to fix a mistake, write to us.": "दूसरे खिलाड़ियों को सिर्फ़ आपका यूज़रनेम दिखता है। आपकी जन्म की तारीख यहाँ नहीं बदली जा सकती: कोई गलती ठीक करनी हो तो हमें लिखें।",
+    "New username": "नया यूज़रनेम",
+    "A username can be changed once every 30 days. Your old one is kept for you for 60 days.": "यूज़रनेम हर 30 दिन में एक बार बदला जा सकता है। आपका पुराना यूज़रनेम 60 दिन तक आपके लिए रखा जाता है।",
+    "Change username": "यूज़रनेम बदलें",
+    "Where you play": "आप कहाँ खेलते हैं",
+    "Country": "देश",
+    "City": "शहर",
+    "Postal code": "पिन कोड",
+    "Gender (optional)": "लिंग (वैकल्पिक)",
+    "Prefer not to say": "नहीं बताना चाहते",
+    "Woman": "महिला",
+    "Man": "पुरुष",
+    "Non-binary": "नॉन-बाइनरी",
+    "Other": "अन्य",
+    "Language for emails": "ईमेल की भाषा",
+    "Save changes": "बदलाव सेव करें",
+    "Avatar": "अवतार",
+    "Change your avatar": "अपना अवतार बदलें",
+    "Change": "बदलें",
+    "Change your email": "अपना ईमेल बदलें",
+    "Change your username": "अपना यूज़रनेम बदलें",
+    "New email": "नया ईमेल",
+    "Your password": "आपका पासवर्ड",
+    "We'll send a link to the new email. Opening it changes your email and logs you out everywhere else.": "हम नए ईमेल पर एक लिंक भेजेंगे। उसे खोलने पर आपका ईमेल बदल जाएगा और आप बाकी सब जगह से लॉग आउट हो जाएँगे।",
+    "We'll send a link to the new email.": "हम नए ईमेल पर एक लिंक भेजेंगे।",
+    "Send the link": "लिंक भेजें",
+    "Password": "पासवर्ड",
+    "Remove": "हटाएँ",
+    "Google": "Google",
+    "Unlink": "अनलिंक करें",
+    "Apple": "Apple",
+    "Link Google": "Google लिंक करें",
+    "Link Apple": "Apple लिंक करें",
+    "Change your password": "अपना पासवर्ड बदलें",
+    "Current password": "मौजूदा पासवर्ड",
+    "New password": "नया पासवर्ड",
+    "Changing it logs you out everywhere else.": "इसे बदलने पर आप बाकी सब जगह से लॉग आउट हो जाएँगे।",
+    "Change password": "पासवर्ड बदलें",
+    "Your account has no password. We can email you a link to add one.": "आपके अकाउंट में कोई पासवर्ड नहीं है। हम पासवर्ड जोड़ने के लिए आपको एक लिंक ईमेल कर सकते हैं।",
+    "Email me a link to add a password": "पासवर्ड जोड़ने का लिंक मुझे ईमेल करें",
+    "Blocked players": "ब्लॉक किए गए खिलाड़ी",
+    "Log out": "लॉग आउट करें",
+    "Google and Apple sign-in are off right now. Add a password to your account, then try again.": "Google और Apple से साइन इन अभी बंद है। अपने अकाउंट में पासवर्ड जोड़ें, फिर कोशिश करें।",
+    "Sign in again": "फिर से साइन इन करें",
+    "For your safety, sign in again to do that.": "आपकी सुरक्षा के लिए, यह करने से पहले फिर से साइन इन करें।",
+    "Continue": "आगे बढ़ें",
+    "Continue with Google": "Google से जारी रखें",
+    "Continue with Apple": "Apple से जारी रखें",
+    "Not now": "अभी नहीं",
+    "You're logged in.": "आप लॉग इन हैं।",
+    "Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet.": "EU, EEA, UK या स्विट्ज़रलैंड में अभी अकाउंट उपलब्ध नहीं हैं।",
+    "Have an account?": "अकाउंट है?",
+    "Log in to finish confirming your email.": "अपने ईमेल की पुष्टि पूरी करने के लिए लॉग इन करें।",
+    "or log in with your email": "या अपने ईमेल से लॉग इन करें",
+    "Forgot your password?": "पासवर्ड भूल गए?",
+    "New here?": "नए हैं?",
+    "Forgot your password": "पासवर्ड भूल गए",
+    "Enter your account's email. We'll send a link to choose a new password.": "अपने अकाउंट का ईमेल लिखें। हम नया पासवर्ड चुनने के लिए एक लिंक भेजेंगे।",
+    "Your email link": "आपका ईमेल लिंक",
+    "Save the password": "पासवर्ड सेव करें",
+    "Finish your account: the rest of the sign-up form.": "अपना अकाउंट पूरा करें: साइन-अप फ़ॉर्म का बाकी हिस्सा।",
+    "Signing in": "साइन इन हो रहा है",
+    "That username is free.": "वह यूज़रनेम उपलब्ध है।",
+    "Enter your email.": "अपना ईमेल लिखें।",
+    "That email doesn't look right.": "वह ईमेल सही नहीं लग रहा।",
+    "At most 128 characters.": "ज़्यादा से ज़्यादा 128 अक्षर।",
+    "Your password can't be your email.": "आपका पासवर्ड आपका ईमेल नहीं हो सकता।",
+    "Enter your password.": "अपना पासवर्ड लिखें।",
+    "You're at a table as a guest. Finish your game first, or sign up to keep it.": "आप मेहमान के रूप में एक टेबल पर हैं। पहले अपना गेम पूरा करें, या उसे रखने के लिए साइन अप करें।",
+    "If an account uses that email, we've sent it a link. The link works for 1 hour.": "अगर कोई अकाउंट उस ईमेल का इस्तेमाल करता है, तो हमने उस पर एक लिंक भेज दिया है। लिंक 1 घंटे तक काम करेगा।",
+    "Your email is confirmed.": "आपके ईमेल की पुष्टि हो गई है।",
+    "Your email is changed. You were logged out on your other devices.": "आपका ईमेल बदल गया है। आप अपने दूसरे डिवाइस पर लॉग आउट हो गए।",
+    "Log in to finish.": "पूरा करने के लिए लॉग इन करें।",
+    "Your username is changed.": "आपका यूज़रनेम बदल गया है।",
+    "We sent a link to your new email. Open it while you're logged in here. It works for 24 hours.": "हमने आपके नए ईमेल पर एक लिंक भेजा है। यहाँ लॉग इन रहते हुए उसे खोलें। यह 24 घंटे तक काम करेगा।",
+    "Your password is changed. You were logged out everywhere else.": "आपका पासवर्ड बदल गया है। आप बाकी सब जगह से लॉग आउट हो गए।",
+    "You're logged out.": "आप लॉग आउट हो गए हैं।",
+    "Use letters, digits, _ - and . only, starting with a letter or digit. No spaces.": "सिर्फ़ अक्षर, अंक, _ - और . इस्तेमाल करें, शुरुआत अक्षर या अंक से हो। कोई स्पेस नहीं।",
+    "Use one alphabet. Chinese characters may go with Japanese kana or Korean.": "एक ही लिपि इस्तेमाल करें। चीनी अक्षर जापानी काना या कोरियाई के साथ चल सकते हैं।",
+    "Too many accent marks on one letter.": "एक अक्षर पर बहुत ज़्यादा मात्राएँ या चिह्न हैं।",
+    "A username can't look like a web address, an email or a phone number.": "यूज़रनेम वेब पता, ईमेल या फ़ोन नंबर जैसा नहीं दिख सकता।",
+    "That username looks like the site's, a bot's or the staff's.": "वह यूज़रनेम साइट, किसी बॉट या स्टाफ़ जैसा लगता है।",
+    "That username isn't allowed.": "उस यूज़रनेम की अनुमति नहीं है।",
+    "That username is taken.": "वह यूज़रनेम पहले से लिया जा चुका है।",
+    "Confirm your email": "अपने ईमेल की पुष्टि करें",
+    "Confirm your new email": "अपने नए ईमेल की पुष्टि करें",
+    "Choose a new password": "नया पासवर्ड चुनें",
+    "Add a password": "पासवर्ड जोड़ें",
+    "Choose a username.": "एक यूज़रनेम चुनें।",
+    "Enter your date of birth.": "अपनी जन्म की तारीख लिखें।",
+    "That date doesn't look right.": "वह तारीख सही नहीं लग रही।",
+    "Choose your country.": "अपना देश चुनें।",
+    "Tick the box to accept the terms.": "शर्तें मानने के लिए बॉक्स पर टिक करें।",
+    "Your new password is saved. You're logged in.": "आपका नया पासवर्ड सेव हो गया है। आप लॉग इन हैं।",
+    "Your password is added. You're logged in.": "आपका पासवर्ड जुड़ गया है। आप लॉग इन हैं।",
+    "Welcome! We sent you a link to confirm your email.": "स्वागत है! हमने आपके ईमेल की पुष्टि के लिए एक लिंक भेजा है।",
+    "Google is linked.": "Google लिंक हो गया है।",
+    "Apple is linked.": "Apple लिंक हो गया है।",
+    "You're signed in again. Try that again.": "आप फिर से साइन इन हो गए हैं। अब फिर से कोशिश करें।",
+    "We sent the link again. It works for 24 hours.": "हमने लिंक फिर से भेज दिया है। यह 24 घंटे तक काम करेगा।",
+    "Your password is removed.": "आपका पासवर्ड हटा दिया गया है।",
+    "Google is unlinked.": "Google अनलिंक हो गया है।",
+    "Apple is unlinked.": "Apple अनलिंक हो गया है।",
+    "We emailed you a link to add a password. It works for 1 hour.": "हमने आपको पासवर्ड जोड़ने का लिंक ईमेल किया है। यह 1 घंटे तक काम करेगा।",
+    "Something in the form isn't right. Check it and try again.": "फ़ॉर्म में कुछ सही नहीं है। जाँचकर फिर से कोशिश करें।",
+    "An account already uses that email. Log in instead, or reset your password.": "उस ईमेल से पहले से एक अकाउंट है। उसके बजाय लॉग इन करें, या अपना पासवर्ड रीसेट करें।",
+    "Choose a longer or less common password.": "कोई लंबा या कम आम पासवर्ड चुनें।",
+    "That username can't be used.": "वह यूज़रनेम इस्तेमाल नहीं किया जा सकता।",
+    "Accounts are for players 13 or older.": "अकाउंट 13 साल या उससे ज़्यादा उम्र के खिलाड़ियों के लिए हैं।",
+    "Choose your city from the list.": "सूची से अपना शहर चुनें।",
+    "No matches.": "कोई मेल नहीं मिला।",
+    "Loading...": "लोड हो रहा है...",
+    "Can't load the list. Try again.": "सूची लोड नहीं हो सकी। फिर से कोशिश करें।",
+    "Sign up to play mahjong online for free.": "माहजोंग ऑनलाइन मुफ़्त में खेलने के लिए साइन अप करें।",
+    "terms & conditions": "नियम और शर्तें",
+    "privacy policy": "गोपनीयता नीति",
+    "I'm 13 or older, and I accept the {terms} and {privacy}.": "मेरी उम्र 13 साल या उससे ज़्यादा है, और मैं {terms} और {privacy} स्वीकार करता/करती हूँ।",
+    "Use 3 to 20 characters: letters, digits, _ - and . only.": "3 से 20 अक्षर इस्तेमाल करें: सिर्फ़ अक्षर, अंक, _ - और .।",
+    "Accounts aren't offered in that country yet.": "उस देश में अभी अकाउंट उपलब्ध नहीं हैं।",
+    "That postal code doesn't look right for the country.": "वह पिन कोड उस देश के लिए सही नहीं लग रहा।",
+    "That email and password don't match.": "वह ईमेल और पासवर्ड मेल नहीं खाते।",
+    "Too many tries. Wait 15 minutes, or reset your password.": "बहुत ज़्यादा कोशिशें। 15 मिनट रुकें, या अपना पासवर्ड रीसेट करें।",
+    "Finish your game first.": "पहले अपना गेम पूरा करें।",
+    "Too many tries. Wait a little and try again.": "बहुत ज़्यादा कोशिशें। थोड़ा रुककर फिर कोशिश करें।",
+    "Your account is suspended.": "आपका अकाउंट निलंबित है।",
+    "Your account is suspended for good.": "आपका अकाउंट हमेशा के लिए निलंबित है।",
+    "Your username was changed. Choose a new one.": "आपका यूज़रनेम बदल दिया गया। नया यूज़रनेम चुनें।",
+    "Unblock": "अनब्लॉक करें",
+    "Unblocked.": "अनब्लॉक कर दिया।",
+    "Quick Play never seats you with a player you blocked.": "क्विक प्ले आपको कभी उस खिलाड़ी के साथ नहीं बैठाता जिसे आपने ब्लॉक किया है।",
+    "You haven't blocked anyone.": "आपने किसी को ब्लॉक नहीं किया है।",
+    "The server is busy. Try again in a moment.": "सर्वर व्यस्त है। थोड़ी देर में फिर कोशिश करें।",
+    "You've been logged out. Log in again.": "आप लॉग आउट हो गए हैं। फिर से लॉग इन करें।",
+    "Log in first.": "पहले लॉग इन करें।",
+    "This link has expired or was used already.": "यह लिंक खत्म हो गया है या पहले इस्तेमाल हो चुका है।",
+    "This link is for another account. Log out, then log in to that one.": "यह लिंक किसी दूसरे अकाउंट का है। लॉग आउट करें, फिर उस अकाउंट में लॉग इन करें।",
+    "This is the only way to sign in to your account, so it can't be removed.": "आपके अकाउंट में साइन इन करने का यही एक तरीका है, इसलिए इसे हटाया नहीं जा सकता।",
+    "Your account doesn't sign in that way.": "आपका अकाउंट इस तरह साइन इन नहीं करता।",
+    "A username can be changed once every 30 days.": "यूज़रनेम हर 30 दिन में एक बार बदला जा सकता है।",
+    "Your account has no password.": "आपके अकाउंट में कोई पासवर्ड नहीं है।",
+    "Your account has a password already.": "आपके अकाउंट में पहले से पासवर्ड है।",
+    "Log in again.": "फिर से लॉग इन करें।",
+    "This page can't reach the server.": "यह पेज सर्वर तक नहीं पहुँच पा रहा।",
+    "That way of signing in isn't on here.": "साइन इन का यह तरीका यहाँ उपलब्ध नहीं है।",
+    "That sign-in has expired or was used already. Try again.": "वह साइन इन खत्म हो गया है या पहले इस्तेमाल हो चुका है। फिर से कोशिश करें।",
+    "That sign-in was started in another tab or browser. Try again here.": "वह साइन इन किसी दूसरे टैब या ब्राउज़र में शुरू हुआ था। यहाँ फिर से कोशिश करें।",
+    "That sign-in was started by another account.": "वह साइन इन किसी दूसरे अकाउंट ने शुरू किया था।",
+    "Sign-in was cancelled.": "साइन इन रद्द हो गया।",
+    "Google or Apple didn't finish the sign-in. Try again.": "Google या Apple ने साइन इन पूरा नहीं किया। फिर से कोशिश करें।",
+    "Google or Apple can't be reached. Try again soon.": "Google या Apple तक नहीं पहुँच पा रहे। जल्द फिर कोशिश करें।",
+    "That sign-in couldn't be checked. Try again.": "वह साइन इन जाँचा नहीं जा सका। फिर से कोशिश करें।",
+    "That sign-in took too long. Try again.": "वह साइन इन बहुत देर तक चला। फिर से कोशिश करें।",
+    "Share your email to sign in that way.": "इस तरह साइन इन करने के लिए अपना ईमेल शेयर करें।",
+    "That email can't be used for an account.": "उस ईमेल से अकाउंट नहीं बन सकता।",
+    "Confirm your email with Google or Apple first.": "पहले Google या Apple के साथ अपने ईमेल की पुष्टि करें।",
+    "Sign in with a way your account already uses.": "उसी तरीके से साइन इन करें जो आपका अकाउंट पहले से इस्तेमाल करता है।",
+    "That Google or Apple sign-in is used by another account.": "वह Google या Apple साइन इन किसी दूसरे अकाउंट में इस्तेमाल हो रहा है।",
+    "Confirm your email first.": "पहले अपने ईमेल की पुष्टि करें।",
+    "Your account signs in that way already.": "आपका अकाउंट पहले से इस तरह साइन इन करता है।",
+    "Something changed meanwhile. Try again.": "इस बीच कुछ बदल गया। फिर से कोशिश करें।",
+    "Something went wrong. Try again.": "कुछ गड़बड़ हो गई। फिर से कोशिश करें।",
+    "Can't reach the server. Check your connection and try again.": "सर्वर तक नहीं पहुँच पा रहे। अपना कनेक्शन जाँचें और फिर से कोशिश करें।",
+    "Sign up to keep this game": "यह गेम रखने के लिए साइन अप करें",
+    "Your date of birth can't be changed here: to fix a mistake, write to us.": "आपकी जन्म की तारीख यहाँ नहीं बदली जा सकती: कोई गलती ठीक करनी हो तो हमें लिखें।",
+    "Friends and profile": "दोस्त और प्रोफ़ाइल",
+    "Other players see only your profile: your username, country and online game statistics, and your city and gender (if you gave one) when you choose to show them. If you're under 18, only you see your city and gender.": "दूसरे खिलाड़ी सिर्फ़ आपकी प्रोफ़ाइल देखते हैं: आपका यूज़रनेम, देश और ऑनलाइन गेम के आँकड़े, और आपका शहर और लिंग (अगर आपने बताया है) जब आप उन्हें दिखाना चुनें। अगर आपकी उम्र 18 से कम है, तो आपका शहर और लिंग सिर्फ़ आप देखते हैं।",
+    "Other players see only your profile: your username, country and online game statistics, and, if you're 18 or older, your name, Instagram, city and gender if you gave them.": "दूसरे खिलाड़ी सिर्फ़ आपकी प्रोफ़ाइल देखते हैं: आपका यूज़रनेम, देश और ऑनलाइन गेम के आँकड़े, और अगर आपकी उम्र 18 या उससे ज़्यादा है, तो आपका नाम, Instagram, शहर और लिंग, अगर आपने बताए हैं।",
+    "Show my city and gender on my profile": "मेरी प्रोफ़ाइल पर मेरा शहर और लिंग दिखाएँ",
+    "You can show your city and gender when you're 18.": "18 साल के होने पर आप अपना शहर और लिंग दिखा सकते हैं।",
+    "You can show your name, city and gender when you're 18.": "18 साल के होने पर आप अपना नाम, शहर और लिंग दिखा सकते हैं।",
+    "Confirm your email first: open the link we sent you. Then you can see other players' profiles and add friends.": "पहले अपने ईमेल की पुष्टि करें: हमारा भेजा लिंक खोलें। फिर आप दूसरे खिलाड़ियों की प्रोफ़ाइल देख सकते हैं और दोस्त जोड़ सकते हैं।",
+    "They can't take more friend requests now. Try again later.": "वे अभी और फ़्रेंड रिक्वेस्ट नहीं ले सकते। बाद में फिर कोशिश करें।",
+    "View profile": "प्रोफ़ाइल देखें",
+    "Your profile": "आपकी प्रोफ़ाइल",
+    "Friends": "दोस्त",
+    "Show friends when I'm online": "ऑनलाइन होने पर दोस्तों को दिखाएँ",
+    "Log in to see your friends and profile.": "अपने दोस्त और प्रोफ़ाइल देखने के लिए लॉग इन करें।",
+    "Profile": "प्रोफ़ाइल",
+    "Add friend": "दोस्त जोड़ें",
+    "Request sent": "रिक्वेस्ट भेजी गई",
+    "Cancel request": "रिक्वेस्ट रद्द करें",
+    "Accept": "स्वीकार करें",
+    "Decline": "मना करें",
+    "Decline and mute for an hour": "मना करें और एक घंटे के लिए म्यूट करें",
+    "Friends ✓": "दोस्त ✓",
+    "Remove friend": "दोस्त हटाएँ",
+    "Online games": "ऑनलाइन गेम",
+    "No completed games yet.": "अभी कोई पूरा हुआ गेम नहीं।",
+    "Places": "स्थान",
+    "Recent games": "हाल के गेम",
+    "Only completed online games count.": "सिर्फ़ पूरे हुए ऑनलाइन गेम गिने जाते हैं।",
+    "Add a friend": "एक दोस्त जोड़ें",
+    "No friends yet. Add one by their username.": "अभी कोई दोस्त नहीं। यूज़रनेम से किसी को जोड़ें।",
+    "Request sent.": "रिक्वेस्ट भेज दी गई।",
+    "You're friends now.": "अब आप दोस्त हैं।",
+    "Request declined.": "रिक्वेस्ट मना कर दी गई।",
+    "Request cancelled.": "रिक्वेस्ट रद्द कर दी गई।",
+    "Friend removed.": "दोस्त हटा दिया गया।",
+    "No player has that username.": "इस यूज़रनेम का कोई खिलाड़ी नहीं है।",
+    "Online": "ऑनलाइन",
+    "Playing": "खेल रहे हैं",
+    "Offline": "ऑफ़लाइन",
+    "1st": "पहला",
+    "2nd": "दूसरा",
+    "3rd": "तीसरा",
+    "4th": "चौथा",
+    "Mode": "मोड",
+    "Place": "स्थान",
+    "That's you.": "यह आप हैं।",
+    "You have as many friends as you can.": "आपके जितने दोस्त हो सकते हैं, उतने हो चुके हैं।",
+    "They have as many friends as they can.": "उनके जितने दोस्त हो सकते हैं, उतने हो चुके हैं।",
+    "You've sent as many friend requests as you can. Wait for some answers.": "आप जितनी फ़्रेंड रिक्वेस्ट भेज सकते हैं, भेज चुके हैं। कुछ जवाबों का इंतज़ार करें।",
+    "That request isn't there any more.": "वह रिक्वेस्ट अब मौजूद नहीं है।",
+    "Close the friends list": "दोस्तों की सूची बंद करें",
+    "Played": "खेले",
+    "Gender": "लिंग",
+    "Games played": "खेले गए गेम",
+    "Hands won": "जीते गए हाथ",
+    "Total points": "कुल अंक",
+    "Average points": "औसत अंक",
+    "Friend requests": "फ़्रेंड रिक्वेस्ट",
+    "Your friends": "आपके दोस्त",
+    "Sent requests": "भेजी गई रिक्वेस्ट",
+    "Confirm your email: open the link we sent you. Until then you can play Quick Play and private tables, but not ranked games, friends, or Google and Apple.": "अपने ईमेल की पुष्टि करें: हमारा भेजा लिंक खोलें। तब तक आप क्विक प्ले और प्राइवेट टेबल खेल सकते हैं, लेकिन रैंक्ड गेम, दोस्त, या Google और Apple नहीं।",
+    "An account whose email isn't confirmed by {date} is deleted.": "जिस अकाउंट के ईमेल की पुष्टि {date} तक नहीं होती, वह हटा दिया जाता है।",
+    "One last step, so we can match you with nearby players.": "बस एक आख़िरी कदम, ताकि हम आपको आसपास के खिलाड़ियों से मिला सकें।",
+    "You choose in your account whether your profile shows your city and gender.": "आप अपने अकाउंट में चुनते हैं कि आपकी प्रोफ़ाइल पर आपका शहर और लिंग दिखे या नहीं।",
+    "If you're 18 or older, your profile shows your name, city and gender when you give them.": "अगर आपकी उम्र 18 या उससे ज़्यादा है, तो आपकी प्रोफ़ाइल पर आपका नाम, शहर और लिंग दिखते हैं, अगर आपने बताए हैं।",
+    "Your name": "आपका नाम",
+    "Your name can be at most 50 characters, on one line.": "आपका नाम ज़्यादा से ज़्यादा 50 अक्षरों का, एक ही लाइन में हो सकता है।",
+    "Use an email address you'll keep. Throwaway addresses can't make an account.": "ऐसा ईमेल पता इस्तेमाल करें जो आप रखेंगे। अस्थायी पतों से अकाउंट नहीं बन सकता।",
+    "Tick the box to show you're a person, then try again.": "यह दिखाने के लिए कि आप इंसान हैं, बॉक्स पर टिक करें, फिर कोशिश करें।",
+    "We couldn't check that you're a person. Try again in a moment.": "हम जाँच नहीं सके कि आप इंसान हैं। थोड़ी देर में फिर कोशिश करें।",
+    "Finish setting up your account first.": "पहले अपना अकाउंट सेट अप करना पूरा करें।",
+    "Confirm your email first: open the link we sent you.": "पहले अपने ईमेल की पुष्टि करें: हमारा भेजा लिंक खोलें।",
+    "Ranked play needs an account. Sign up or log in first.": "रैंक्ड खेल के लिए अकाउंट चाहिए। पहले साइन अप या लॉग इन करें।",
+    "Ranked play is coming soon.": "रैंक्ड खेल जल्द आ रहा है।",
+    "Finish setting up your account to play online.": "ऑनलाइन खेलने के लिए अपना अकाउंट सेट अप करना पूरा करें।",
+    "Finish setting up": "सेट अप पूरा करें",
+    "We couldn't send the link just now. Try again later.": "हम अभी लिंक नहीं भेज सके। बाद में फिर कोशिश करें।",
+    "We couldn't send the link to confirm your email just now. You can send it again from your account later.": "हम अभी आपके ईमेल की पुष्टि का लिंक नहीं भेज सके। आप बाद में अपने अकाउंट से इसे फिर भेज सकते हैं।",
+    "This form was open too long. Try again.": "यह फ़ॉर्म बहुत देर तक खुला रहा। फिर से कोशिश करें।",
+    "Your email is changed. We sent a link to confirm it. It works for 24 hours.": "आपका ईमेल बदल गया है। हमने उसकी पुष्टि के लिए एक लिंक भेजा है। यह 24 घंटे तक काम करेगा।",
+    "Your email is changed, but we couldn't send the link to confirm it just now. Try Send the link again later.": "आपका ईमेल बदल गया है, लेकिन हम अभी उसकी पुष्टि का लिंक नहीं भेज सके। बाद में लिंक फिर से भेजें आज़माएँ।",
+    "Your email isn't confirmed yet, so it changes at once, and the link to confirm it goes to the new one.": "आपके ईमेल की अभी पुष्टि नहीं हुई है, इसलिए यह तुरंत बदल जाएगा, और पुष्टि का लिंक नए ईमेल पर जाएगा।",
+    "Enter your postal code.": "अपना पिन कोड लिखें।",
+    "Invite": "बुलाएँ",
+    "Invited": "बुलाया गया",
+    "Invite friend": "दोस्त को बुलाएँ",
+    "10s": "10 से.",
+    "30s": "30 से.",
+    "60s": "60 से.",
+    "Invite a friend": "एक दोस्त को बुलाएँ",
+    "No friends yet. Share the code or the link to invite people.": "अभी कोई दोस्त नहीं। लोगों को बुलाने के लिए कोड या लिंक शेयर करें।",
+    "Share the code or the link to invite people.": "लोगों को बुलाने के लिए कोड या लिंक शेयर करें।",
+    "Confirm your email to invite friends.": "दोस्तों को बुलाने के लिए अपने ईमेल की पुष्टि करें।",
+    "You can invite friends while your table has an open seat.": "जब तक आपकी टेबल पर कोई सीट खाली है, आप दोस्तों को बुला सकते हैं।",
+    "In a game": "गेम में",
+    "Only friends who are online show here.": "यहाँ सिर्फ़ वे दोस्त दिखते हैं जो ऑनलाइन हैं।",
+    "None of your friends is online right now.": "अभी आपका कोई दोस्त ऑनलाइन नहीं है।",
+    "Cancel": "रद्द करें",
+    "Settings": "सेटिंग्स",
+    "Invite sent. It can take a moment to reach them.": "न्योता भेज दिया गया। उन तक पहुँचने में थोड़ा समय लग सकता है।",
+    "Leave your table to join this one?": "इस टेबल से जुड़ने के लिए अपनी टेबल छोड़ें?",
+    "Sign in to join this table.": "इस टेबल से जुड़ने के लिए साइन इन करें।",
+    "That invite has ended.": "वह न्योता खत्म हो गया है।",
+    "You can only invite your friends.": "आप सिर्फ़ अपने दोस्तों को बुला सकते हैं।",
+    "Create or join a private table first. Then you can invite friends to it.": "पहले कोई प्राइवेट टेबल बनाएँ या उससे जुड़ें। फिर आप उस पर दोस्तों को बुला सकते हैं।",
+    "Your table is full.": "आपकी टेबल भर गई है।",
+    "They're at your table already.": "वे पहले से आपकी टेबल पर हैं।",
+    "They aren't online now.": "वे अभी ऑनलाइन नहीं हैं।",
+    "They're invited to this table already.": "उन्हें पहले ही इस टेबल पर बुलाया जा चुका है।",
+    "You've sent as many invites as you can for now. Try again later.": "आप अभी जितने न्योते भेज सकते थे, भेज चुके हैं। बाद में फिर कोशिश करें।"
+  },
+  "hands": {
+    "Chicken Hand": "चिकन हाथ",
+    "All Sequences": "सब क्रम",
+    "Seven Pairs": "सात जोड़ियाँ",
+    "All Honors": "सब सम्मान टाइलें",
+    "All Triplets": "सब तिकड़ियाँ",
+    "Concealed Triplets": "छिपी तिकड़ियाँ",
+    "Four Quads": "चार कोंग",
+    "Half Flush": "हाफ़ फ़्लश",
+    "Full Flush": "फ़ुल फ़्लश",
+    "Nine Gates": "नौ द्वार",
+    "Mixed Orphans": "मिश्रित अनाथ",
+    "All Terminals": "सब टर्मिनल",
+    "Thirteen Orphans": "तेरह अनाथ",
+    "Dragon Triplet": "ड्रैगन पुंग",
+    "Dragon Quad": "ड्रैगन कोंग",
+    "Small Three Dragons": "छोटे तीन ड्रैगन",
+    "Big Three Dragons": "बड़े तीन ड्रैगन",
+    "Seat Wind": "सीट की हवा",
+    "Round Wind": "राउंड की हवा",
+    "Seat and Round Wind": "सीट और राउंड की हवा",
+    "Small Four Winds": "छोटी चार हवाएँ",
+    "Big Four Winds": "बड़ी चार हवाएँ",
+    "Self-Draw": "खुद खींचकर जीत",
+    "Concealed": "छिपा हुआ हाथ",
+    "Win on Last Tile": "आख़िरी टाइल पर जीत",
+    "Robbing the Kong": "कोंग लूटकर जीत",
+    "Win by Kong": "कोंग से जीत",
+    "Win by Double Kong": "डबल कोंग से जीत",
+    "Heavenly Hand": "स्वर्गीय हाथ",
+    "Earthly Hand": "धरती का हाथ",
+    "No Flowers": "बिना फूल",
+    "Seat Flower": "सीट का फूल",
+    "Seat Season": "सीट की ऋतु",
+    "Four Flowers": "चार फूल",
+    "Four Seasons": "चार ऋतुएँ",
+    "Seven Robbing One": "सात छीनें एक",
+    "Eight Immortals Crossing the Sea": "समुद्र पार करते आठ अमर",
+    "Dragon Set": "ड्रैगन पुंग / कोंग",
+    "Seat or Round Wind": "सीट / राउंड की हवा",
+    "Eight Immortals": "समुद्र पार करते आठ अमर",
+    "Concealed Straights": "छिपे क्रम"
+  },
+  "patterns": {
+    "rulesIntro": "चार सेट और आँखों (एक जोड़ी) से जीतें, कम से कम {min} फ़ान के साथ। आपके हाथ में जितने पैटर्न हैं सबको जोड़ें, लेकिन हर समूह में सिर्फ़ सबसे ज़्यादा फ़ान वाला गिनें। लिमिट हाथ {limit} फ़ान का होता है।",
+    "example": "{name|t} का उदाहरण",
+    "scoresWithPoints": "हर खिलाड़ी ने कितने फ़ान और अंक जीते या गँवाए, हर हाथ की एक पंक्ति। कुल में हर खिलाड़ी {start} से शुरू करता है।",
+    "scoresFaanOnly": "हर खिलाड़ी ने कितने फ़ान जीते या गँवाए, हर हाथ की एक पंक्ति।",
+    "replayRow": "{action|in:rowAction}{hand|t}, {result|t}",
+    "playing": "खेल रहे हैं: {name}",
+    "bot": "बॉट {n}",
+    "seat": "सीट {n}",
+    "playerSide": "{name|t} ({side|in:side})",
+    "lessonStep": "{of} में से चरण {n} ·",
+    "hand": "हाथ {n}",
+    "handMove": "हाथ {n} · चाल {move}",
+    "move": "चाल {n}",
+    "handRound": "हाथ {n} · {wind|in:windAdj} राउंड",
+    "won": [
+      {
+        "if": "who = You",
+        "then": "आपने",
+        "else": "{who|t} ने"
+      },
+      {
+        "if": "selfDraw",
+        "then": " खुद खींचकर"
+      },
+      " हाथ जीता",
+      {
+        "if": "hands",
+        "then": " ({hands|t})"
+      },
+      {
+        "if": "faan",
+        "then": " · {faan} फ़ान"
+      }
+    ],
+    "dayTime": [
+      {
+        "select": "day",
+        "cases": {
+          "Today": "आज, "
+        },
+        "else": "कल, "
+      },
+      "{.|clock}"
+    ],
+    "dateTime": [
+      "{weekday|in:weekday}, {day} {month|in:month}",
+      {
+        "if": "year",
+        "then": " {year}"
+      },
+      ", {.|clock}"
+    ],
+    "roundHand": "{wind|in:windAdj} राउंड · हाथ {n}",
+    "tilesLeft": {
+      "select": "n",
+      "cases": {
+        "1": "1 टाइल बची"
+      },
+      "else": "{n} टाइलें बचीं"
+    },
+    "left": {
+      "select": "n",
+      "cases": {
+        "1": "1 बची"
+      },
+      "else": "{n} बचीं"
+    },
+    "theme": "थीम: {color|in:theme}",
+    "modeVersion": "{mode|t} · {version}",
+    "selectedStrategy": "चुनी गई रणनीति: {name}",
+    "strategy": "रणनीति: {name}",
+    "coach": "कोच {name}",
+    "call": "{call|t} {what}",
+    "winSelfDraw": "जीतें · खुद खींचकर",
+    "winFaan": [
+      "जीतें · ",
+      {
+        "if": "selfDraw",
+        "then": "खुद खींचकर · "
+      },
+      "{n} फ़ान"
+    ],
+    "faan": "{n} फ़ान",
+    "handFaan": "{name|t} · {n} फ़ान",
+    "moves": {
+      "select": "n",
+      "cases": {
+        "1": "1 चाल"
+      },
+      "else": "{n} चालें"
+    },
+    "hands": "{n} हाथ",
+    "youWin": [
+      "आपने",
+      {
+        "select": "how",
+        "cases": {
+          "by self-draw": " खुद खींचकर",
+          "by robbing the kong": " कोंग लूटकर",
+          "with flowers": " फूलों से"
+        }
+      },
+      " हाथ जीत लिया!"
+    ],
+    "wins": [
+      "{name} ने",
+      {
+        "select": "how",
+        "cases": {
+          "by self-draw": " खुद खींचकर",
+          "by robbing the kong": " कोंग लूटकर",
+          "with flowers": " फूलों से"
+        }
+      },
+      " हाथ जीत लिया!"
+    ],
+    "dealtIn": {
+      "if": "name = You",
+      "then": "आपने जीतने वाली टाइल फेंकी।",
+      "else": "{name|t} ने जीतने वाली टाइल फेंकी।"
+    },
+    "seatRound": "{seat|in:windAdj} सीट · {round|in:windAdj} राउंड",
+    "roundWindNow": "अब राउंड की हवा {wind|in:windAdj} हवा है।",
+    "selfDrawPays": "खुद खींचकर जीत: सब {amount} देते हैं",
+    "youPay": "आप {amount} देते हैं",
+    "pays": "{name} {amount} देता है",
+    "seatLeft": "{name|t} चले गए। उनकी जगह कंप्यूटर खेल रहा है।",
+    "seatLeftRanked": "{name|t} चले गए। यह उनकी हार गिनी जाएगी।",
+    "playAgainIn": "फिर से खेलें ({n})",
+    "seeResultsIn": "नतीजे देखें ({n})",
+    "seatJoined": "{name|t} टेबल पर आ गए।",
+    "seatAway": "{name|t} का कनेक्शन टूट गया। उनके लौटने तक टाइमर उनके लिए खेलेगा।",
+    "seatBack": "{name|t} वापस आ गए।",
+    "onlinePlayingAs": "आप {name} के रूप में खेल रहे हैं",
+    "onlinePlayers": "{n} खिलाड़ी ऑनलाइन",
+    "onlineWaiting": "खिलाड़ी ढूँढ रहे हैं... ({n} इंतज़ार में)",
+    "onlineFillIn": "{time} में शुरू होगा।",
+    "onlineRetryIn": "इस नेटवर्क से बहुत सारे नए मेहमान। {time} बाद फिर कोशिश करें।",
+    "rating": "रेटिंग {rating}",
+    "ratingChange": "रेटिंग {rating} ({change})",
+    "onlineWaited": "इंतज़ार {time}।",
+    "accountPasswordMin": "कम से कम {n} अक्षर।",
+    "accountSuspendedUntil": "आपका अकाउंट {date} तक निलंबित है।",
+    "accountReason": "कारण: {reason}",
+    "friendsOnline": "{n} दोस्त ऑनलाइन",
+    "friendsCount": "{n} दोस्त",
+    "handsTogether": "{n} हाथ साथ में",
+    "season": [
+      {
+        "select": "season",
+        "cases": {
+          "Spring": "वसंत",
+          "Summer": "गर्मी",
+          "Fall": "शरद"
+        },
+        "else": "सर्दी"
+      },
+      " {year}"
+    ],
+    "gamesCount": "{n} गेम",
+    "inviteToTable": "{name} ने आपको अपनी टेबल पर बुलाया है।",
+    "verifySentTo": "हमने लिंक {email} पर भेज दिया है। यह 24 घंटे तक काम करेगा।",
+    "invitedNames": "बुलाए गए: {names}।"
+  },
+  "tables": {
+    "wind": {
+      "East": "पूर्व",
+      "South": "दक्षिण",
+      "West": "पश्चिम",
+      "North": "उत्तर"
+    },
+    "windAdj": {
+      "East": "पूर्वी",
+      "South": "दक्षिणी",
+      "West": "पश्चिमी",
+      "North": "उत्तरी"
+    },
+    "theme": {
+      "Red": "लाल",
+      "Green": "हरा",
+      "Blue": "नीला"
+    },
+    "side": {
+      "your right": "आपके दाईं ओर",
+      "across": "आपके सामने",
+      "your left": "आपके बाईं ओर"
+    },
+    "rowAction": {
+      "Play": "चलाएँ: ",
+      "Playing now:": "अभी चल रहा है: "
+    },
+    "month": {
+      "Jan": "जनवरी",
+      "Feb": "फ़रवरी",
+      "Mar": "मार्च",
+      "Apr": "अप्रैल",
+      "May": "मई",
+      "Jun": "जून",
+      "Jul": "जुलाई",
+      "Aug": "अगस्त",
+      "Sep": "सितंबर",
+      "Oct": "अक्टूबर",
+      "Nov": "नवंबर",
+      "Dec": "दिसंबर"
+    },
+    "weekday": {
+      "Sun": "रवि",
+      "Mon": "सोम",
+      "Tue": "मंगल",
+      "Wed": "बुध",
+      "Thu": "गुरु",
+      "Fri": "शुक्र",
+      "Sat": "शनि"
+    },
+    "suits": {
+      "c": "अक्षर",
+      "d": "बिंदु",
+      "b": "बांस"
+    },
+    "honors": {
+      "we": "पूर्वी हवा",
+      "ws": "दक्षिणी हवा",
+      "ww": "पश्चिमी हवा",
+      "wn": "उत्तरी हवा",
+      "dr": "लाल ड्रैगन",
+      "dg": "हरा ड्रैगन",
+      "dw": "सफ़ेद ड्रैगन",
+      "f1": "बेर का फूल",
+      "f2": "ऑर्किड",
+      "f3": "गुलदाउदी",
+      "f4": "बांस का फूल",
+      "s1": "वसंत",
+      "s2": "गर्मी",
+      "s3": "शरद",
+      "s4": "सर्दी"
+    },
+    "honorsObl": {
+      "f1": "बेर के फूल",
+      "f4": "बांस के फूल"
+    },
+    "catalog": {
+      "chicken": {
+        "name": "चिकन हाथ",
+        "is": "कोई भी चार सेट और आँखें, जिसे न्यूनतम तक पहुँचने के लिए दूसरे फ़ान चाहिए"
+      },
+      "standard": {
+        "name": "साधारण हाथ",
+        "is": "कोई भी चार सेट और आँखें"
+      },
+      "straights": {
+        "name": "छिपे क्रम",
+        "is": "आपकी अपनी खींची टाइलों से चार चाउ और आँखें, हालाँकि जीतने वाली टाइल फेंकी गई टाइल हो सकती है"
+      },
+      "runs": {
+        "name": "सब क्रम",
+        "is": "चार चाउ और आँखें, बिना सम्मान टाइलों के"
+      },
+      "half": {
+        "name": "हाफ़ फ़्लश",
+        "is": "एक ही सूट और सम्मान टाइलें"
+      },
+      "full": {
+        "name": "फ़ुल फ़्लश",
+        "is": "सिर्फ़ एक ही सूट"
+      },
+      "triplets": {
+        "name": "सब तिकड़ियाँ",
+        "is": "चार पुंग और आँखें, बिना चाउ के"
+      },
+      "concealed-triplets": {
+        "name": "छिपी तिकड़ियाँ",
+        "is": "आपकी अपनी खींची टाइलों से चार पुंग, जहाँ फेंकी गई टाइल सिर्फ़ आँखों के लिए ली जा सकती है"
+      },
+      "pairs": {
+        "name": "सात जोड़ियाँ",
+        "is": "सात अलग-अलग जोड़ियाँ, छिपे हुए हाथ में"
+      },
+      "pairs-honors": {
+        "name": "सम्मान टाइलों की सात जोड़ियाँ",
+        "is": "हवाओं और ड्रैगनों की सात जोड़ियाँ"
+      },
+      "pairs-terminals": {
+        "name": "टर्मिनलों की सात जोड़ियाँ",
+        "is": "1 और 9 की सात जोड़ियाँ"
+      },
+      "pairs-orphans": {
+        "name": "मिश्रित अनाथों की सात जोड़ियाँ",
+        "is": "1, 9 और सम्मान टाइलों की सात जोड़ियाँ"
+      },
+      "orphans": {
+        "name": "तेरह अनाथ",
+        "is": "हर 1, 9, हवा और ड्रैगन की एक-एक टाइल, और इनमें से किसी की एक और"
+      },
+      "gates": {
+        "name": "नौ द्वार",
+        "is": "एक सूट में 1112345678999, और उसी सूट की एक और टाइल"
+      },
+      "honors": {
+        "name": "सब सम्मान टाइलें",
+        "is": "सिर्फ़ हवाएँ और ड्रैगन"
+      },
+      "terminals": {
+        "name": "सब टर्मिनल, या सम्मान टाइलों के साथ मिश्रित अनाथ",
+        "is": "सिर्फ़ 1 और 9, और मिश्रित अनाथ में सम्मान टाइलें भी"
+      },
+      "all-terminals": {
+        "name": "सब टर्मिनल",
+        "is": "सिर्फ़ 1 और 9"
+      },
+      "mixed-orphans": {
+        "name": "सब तिकड़ियों वाले मिश्रित अनाथ",
+        "is": "सिर्फ़ 1, 9 और सम्मान टाइलों के पुंग"
+      },
+      "small-dragons": {
+        "name": "छोटे तीन ड्रैगन",
+        "is": "ड्रैगन के दो पुंग और ड्रैगन की एक जोड़ी"
+      },
+      "big-dragons": {
+        "name": "बड़े तीन ड्रैगन",
+        "is": "हर ड्रैगन का एक पुंग"
+      },
+      "winds": {
+        "name": "बड़ी या छोटी चार हवाएँ",
+        "is": "हवाओं के पुंग, और छोटी चार हवाएँ में एक हवा आँखों के रूप में"
+      },
+      "small-winds": {
+        "name": "छोटी चार हवाएँ",
+        "is": "हवा के तीन पुंग और हवा की एक जोड़ी"
+      },
+      "big-winds": {
+        "name": "बड़ी चार हवाएँ",
+        "is": "हर हवा का एक पुंग"
+      },
+      "triplets-or-pairs": {
+        "name": "सब तिकड़ियाँ या सात जोड़ियाँ",
+        "is": "पुंग, या सात जोड़ियाँ"
+      },
+      "honor-hand": {
+        "name": "सम्मान टाइलों वाला हाथ",
+        "is": "ज़्यादातर हवाएँ और ड्रैगन"
+      },
+      "meld": {
+        "name": "ड्रैगन या हवा का सेट",
+        "is": "किसी ड्रैगन, आपकी सीट की हवा या राउंड की हवा का पुंग"
+      }
+    },
+    "callThe": {
+      "chow": "यह चाउ",
+      "pung": "यह पुंग",
+      "kong": "यह कोंग"
+    },
+    "moves": {
+      "pass": [
+        "करें",
+        "करना",
+        "करेगा"
+      ],
+      "pung": [
+        "करें",
+        "करना",
+        "करेगा"
+      ],
+      "chow": [
+        "करें",
+        "करना",
+        "करेगा"
+      ],
+      "kong": [
+        "करें",
+        "करना",
+        "करेगा"
+      ],
+      "win": [
+        "जीतें",
+        "जीतना",
+        "जीतेगा"
+      ],
+      "skip": [
+        "कोंग न करें",
+        "कोंग न करना",
+        "कोंग नहीं करेगा"
+      ]
+    },
+    "calls": {
+      "pung": "पुंग",
+      "chow": "चाउ",
+      "kong": "कोंग",
+      "win": "माहजोंग"
+    },
+    "seats": [
+      "आपके दाईं ओर वाला खिलाड़ी",
+      "आपके सामने वाला खिलाड़ी",
+      "आपके बाईं ओर वाला खिलाड़ी"
+    ]
+  },
+  "terms": {
+    "clock": "{.|h24}:{min}",
+    "tileO": {
+      "if": ".|in:honorsObl",
+      "then": "{.|in:honorsObl}",
+      "else": "{.|tile}"
+    },
+    "tile": {
+      "if": ".|in:honors",
+      "then": "{.|in:honors}",
+      "else": {
+        "if": ".|rankOf",
+        "then": "{.|rankOf} {.|suitOf|in:suits}",
+        "else": "{.}"
+      }
+    },
+    "tiles": {
+      "each": ".",
+      "as": "{.|tile}",
+      "join": {
+        "sep": ", ",
+        "last": " या "
+      },
+      "max": 5,
+      "more": " और {more} अन्य"
+    },
+    "tilesAnd": {
+      "each": ".",
+      "as": "{.|tile}",
+      "join": {
+        "sep": ", ",
+        "last": " और "
+      },
+      "max": 5,
+      "more": " और {more} अन्य"
+    },
+    "tilesAnd3": {
+      "each": ".",
+      "as": "{.|tile}",
+      "join": {
+        "sep": ", ",
+        "last": " और "
+      },
+      "max": 3,
+      "more": " और {more} अन्य"
+    },
+    "hand": {
+      "if": "list",
+      "then": {
+        "each": "list",
+        "as": "{.|hand}",
+        "join": {
+          "sep": ", ",
+          "last": " और "
+        }
+      },
+      "else": {
+        "if": "name",
+        "then": "{name|handName|mark}",
+        "else": {
+          "if": "key = meld",
+          "then": "{.|meld}",
+          "else": "{.|plan}"
+        }
+      }
+    },
+    "meld": {
+      "if": "tile",
+      "then": "{tile|tileO} का सेट",
+      "else": "{.|plan}"
+    },
+    "plan": {
+      "if": "key|in:catalog",
+      "then": [
+        {
+          "if": "suit",
+          "then": "{suit|suit} में "
+        },
+        "{key|planName}"
+      ],
+      "else": {
+        "if": "label",
+        "then": "{label|mark}"
+      }
+    },
+    "planName": "{.|in:catalog:name|mark}",
+    "suit": "{.|in:suits}",
+    "suits": {
+      "each": ".",
+      "as": {
+        "if": ".|in:suits",
+        "then": "{.|suit}",
+        "else": {
+          "select": ".",
+          "cases": {
+            "honors": "सम्मान टाइलें"
+          },
+          "else": "{.}"
+        }
+      },
+      "join": {
+        "sep": ", ",
+        "last": " और "
+      }
+    },
+    "name": {
+      "if": ". ~ ^(East|South|West|North)$",
+      "then": "{.|in:windAdj} खिलाड़ी",
+      "else": {
+        "if": ". ~ ^Seat \\d+$",
+        "then": "{.|t}",
+        "else": "{.}"
+      }
+    },
+    "who": {
+      "if": ". in 0,You",
+      "then": "आप",
+      "else": "{.|name}"
+    },
+    "ne": {
+      "if": ". in 0,You",
+      "then": "आपने",
+      "else": "{.|name} ने"
+    },
+    "ko": {
+      "if": ". in 0,You",
+      "then": "आपको",
+      "else": "{.|name} को"
+    },
+    "se": {
+      "if": ". in 0,You",
+      "then": "आपसे",
+      "else": "{.|name} से"
+    },
+    "ki": {
+      "if": ". in 0,You",
+      "then": "आपकी",
+      "else": "{.|name} की"
+    },
+    "ke": {
+      "if": ". in 0,You",
+      "then": "आपके",
+      "else": "{.|name} के"
+    },
+    "steps": {
+      "if": ". = -1",
+      "then": "पूरा",
+      "else": {
+        "if": ". <= 0",
+        "then": "तैयार",
+        "else": "तैयार होने से {.} टाइल दूर"
+      }
+    },
+    "faan": "{.} फ़ान",
+    "score": "{.|signed} अंक",
+    "chance": "{.|pct}",
+    "moveAs": [
+      {
+        "select": "type",
+        "cases": {
+          "pass": "पास ",
+          "pung": "पुंग ",
+          "chow": [
+            "चाउ",
+            {
+              "if": "ranks",
+              "then": " {ranks}"
+            },
+            " "
+          ],
+          "kong": [
+            {
+              "if": "tile",
+              "then": "{tile|tileO} का "
+            },
+            "कोंग "
+          ]
+        }
+      },
+      {
+        "if": "type|in:moves",
+        "then": "{type|in:moves:$1}",
+        "else": "{type}"
+      }
+    ],
+    "move": "{.|moveAs:1}",
+    "moveIf": "अगर आप {.|moveAs:0}",
+    "moveWould": "{.|moveAs:2}",
+    "callName": [
+      {
+        "if": "type|in:calls",
+        "then": "{type|in:calls}",
+        "else": "{type}"
+      },
+      {
+        "select": "type",
+        "cases": {
+          "chow": {
+            "if": "ranks",
+            "then": " {ranks}"
+          },
+          "kong": {
+            "if": "tile",
+            "then": " {tile|tile}"
+          }
+        }
+      }
+    ],
+    "callWord": {
+      "if": ".|in:calls",
+      "then": "{.|in:calls}",
+      "else": "{.}"
+    }
+  },
+  "sentences": {
+    "discard": "{tile|tile} फेंकें।",
+    "kong": "{tile|tileO} का कोंग करें।",
+    "pung": "पुंग करें।",
+    "chow": "चाउ {ranks} {suit|suit} करें।",
+    "pass": "पास करें।",
+    "claimAsk": "{tile|tile} लें?",
+    "further": "{tile|tile} आपको जीत से और दूर ले जाता है।",
+    "okChoice": "{mine|tile} भी ठीक है।",
+    "thenDiscard": "फिर {tile|tile} फेंकें।",
+    "win": [
+      "माहजोंग! ",
+      {
+        "select": "how",
+        "cases": {
+          "selfDraw": "खुद खींचकर",
+          "robKong": "कोंग लूटकर"
+        },
+        "else": "{tile|tileO} पर"
+      },
+      " जीतें",
+      {
+        "if": "hands",
+        "then": " ({hands|hand})"
+      },
+      " और {faan|faan} पाएँ!"
+    ],
+    "aim": { "if": "bare", "then": "{hand|hand} बनाएँ।", "else": ["{hand|hand} बनाएँ, ", { "if": "faan >= 13", "then": "13 फ़ान की लिमिट", "else": ["लगभग {faan|faan}", { "if": "bonus > 0", "then": ", बोनस के +{bonus} फ़ान" }, { "if": "short", "then": ", जो {short} फ़ान के न्यूनतम से कम है" }]}, "।"]},
+    "need": {
+      "if": "n = 1",
+      "then": "जीतने के लिए आपको 1 और टाइल चाहिए।",
+      "else": "जीतने के लिए आपको {n} और टाइलें चाहिए।"
+    },
+    "ready": [
+      "तैयार। जीतने के लिए आपको {tiles|tiles} चाहिए (",
+      {
+        "if": "left = 1",
+        "then": "1 टाइल बची है",
+        "else": "{left} टाइलें बची हैं"
+      },
+      ")।"
+    ],
+    "playSafe": "सुरक्षित खेलें। दीवार लगभग खत्म है और जीत की संभावना कम है।",
+    "completeShort": {
+      "if": "faan = null",
+      "then": "हाथ पूरा है, लेकिन {min|faan} से कम का है।",
+      "else": [
+        {
+          "if": "tile",
+          "then": "{tile|tileO} से आपका हाथ पूरा होता है",
+          "else": "हाथ पूरा है"
+        },
+        ", लेकिन सिर्फ़ {faan|faan} का। आपको {min|faan} चाहिए।"
+      ]
+    },
+    "whyFast": "आपकी टाइलों के {min} फ़ान तक पहुँचने का यह सबसे तेज़ तरीका है।",
+    "whyMeld": "{tile|tileO} का सेट {faan|faan} का होता है।",
+    "pattern": {
+      "if": "hand.key|in:catalog",
+      "then": [
+        "{hand.key|planName} यानी {hand.key|in:catalog:is}",
+        {
+          "if": "drop.length",
+          "then": [
+            "; पहले ",
+            {
+              "if": "drop.0 = middle",
+              "then": "2 से 8 तक की टाइलें",
+              "else": "{drop|suits}"
+            },
+            " फेंकें"
+          ]
+        },
+        "।"
+      ]
+    },
+    "dead": [
+      "{tiles|tilesAnd3} अब {hand|hand} के लिए बेकार ",
+      {
+        "if": "tiles.length = 1",
+        "then": "है",
+        "else": "हैं"
+      },
+      ": ",
+      {
+        "if": "pairs",
+        "then": "जोड़ी बनाने",
+        "else": "सेट बनाने"
+      },
+      " के लिए कोई कॉपी नहीं बची।"
+    ],
+    "builds": "यह {hand|hand} बनाने में मदद करता है।",
+    "speeds": "यह आपके हाथ को तेज़ करता है।",
+    "offPlan": "यह {hand|hand} के काम का नहीं है।",
+    "noClaims": "{hand|hand} में जीतने वाली टाइल के सिवा कुछ नहीं लिया जाता।",
+    "noChows": "{hand|hand} में चाउ नहीं लिए जाते।",
+    "holdSuit": "उस सूट में चाउ करने से पहले {suit|suit} की 7 टाइलें जमा करें।",
+    "stayConcealed": "1 फ़ान के लिए हाथ छिपा रखें, और चाउ को तैयार हाथ या फ़्लश के लिए बचाकर रखें।",
+    "saveChows": "चाउ को तैयार हाथ या फ़्लश के लिए बचाकर रखें।",
+    "shortMin": "टाइल लेने से आप {min} फ़ान से पीछे रह जाएँगे।",
+    "notEnough": "यह काफ़ी मदद नहीं करता।",
+    "noteTurn": {
+      "if": "move",
+      "then": "बारी {turn} · चाल {move}",
+      "else": "बारी {turn}"
+    },
+    "topPick": [
+      "सबसे अच्छा विकल्प: {tile|tile}।",
+      {
+        "if": "at != none",
+        "then": [
+          " ",
+          {
+            "select": "at",
+            "cases": {
+              "top": "आपकी टाइल ही सबसे अच्छा विकल्प थी।",
+              "last": "आपकी टाइल आख़िरी विकल्प थी।",
+              "nth": "आपकी टाइल {n}वें नंबर का विकल्प थी।"
+            }
+          }
+        ]
+      }
+    ],
+    "buildsCall": "{call|in:callThe} {hand|hand} बनाने में मदद करता है।",
+    "speedsCall": "{call|in:callThe} आपके हाथ को तेज़ करता है।",
+    "offPlanCall": "{call|in:callThe} {hand|hand} के काम का नहीं है।",
+    "notEnoughCall": "{call|in:callThe} काफ़ी मदद नहीं करता।",
+    "modelEv": ["मॉडल को इस टाइल को फेंकने से {ev|score} की उम्मीद है", { "if": "pWin >= 0.01", "then": [", और जीतने का {pWin|chance} मौका है", { "if": "faan >= 1", "then": ", जीतने पर लगभग {faan|faan}" }]}, "।"],
+    "modelNext": [
+      "फेंकने के लिए अगली सबसे अच्छी टाइल {tile|tile} है: ",
+      {
+        "if": "ev != null",
+        "then": "{ev|score}",
+        "else": "लगभग {p|pct}"
+      },
+      "।"
+    ],
+    "policy": "{name} यह टाइल {p|pct} बार फेंकता है।",
+    "policyNext": "फेंकने के लिए अगली सबसे संभावित टाइल {tile|tile} है: {p|pct} बार।",
+    "odds": [
+      "दीवार खत्म होने से पहले {hand|hand} पूरा करने की संभावना: लगभग {p|pct}",
+      {
+        "if": "live",
+        "then": {
+          "if": "live = 1",
+          "then": ", और 1 मददगार टाइल बची है",
+          "else": ", और {live} मददगार टाइलें बची हैं"
+        }
+      },
+      "।"
+    ],
+    "claimOdds": [
+      "दीवार खत्म होने से पहले {hand|hand} पूरा करने की संभावना: ",
+      {
+        "each": "items",
+        "as": "{move|moveIf} तो लगभग {p|pct}",
+        "join": {
+          "sep": ", ",
+          "last": " और "
+        }
+      },
+      "।"
+    ],
+    "choices": [
+      "मॉडल की उम्मीद: ",
+      {
+        "each": "items",
+        "as": "{move|moveIf} तो {ev|score}",
+        "join": {
+          "sep": ", ",
+          "last": " और "
+        }
+      },
+      "।"
+    ],
+    "choicesWin": ["इससे जीतने का {p|chance} मौका मिलता है", { "if": "faan >= 1", "then": ", जीतने पर लगभग {faan|faan}" }, "।"],
+    "policyChoices": [
+      "{name} ",
+      {
+        "each": "items",
+        "as": "{p|pct} बार {move|moveWould}",
+        "join": {
+          "sep": ", ",
+          "last": " और "
+        }
+      },
+      "।"
+    ],
+    "usualCall": "यहाँ आम तौर पर {move|move} ठीक माना जाता, लेकिन मॉडल को उससे कम की उम्मीद है।",
+    "modelPick": ["{name} इस टाइल को सबसे ऊपर रखता है, {p|pct} पर", { "if": "pWin >= 0.01", "then": [", और जीतने का {pWin|chance} मौका है", { "if": "faan >= 1", "then": ", जीतने पर लगभग {faan|faan}" }]}, "।"],
+    "modelChoices": ["{name} की रेटिंग: ", { "each": "items", "as": "{move|move} {p|pct}", "join": { "sep": ", ", "last": " और " }}, "।"],
+    "compareShare": "{name} {bestTile|tileO} को {best|pct} और {mineTile|tileO} को {mine|pct} देता है।",
+    "searchPick": ["आगे", { "if": "draws", "then": " {draws} ड्रॉ तक" }, " देखकर, {name} इस टाइल को जल्दी जीतने के लिए सबसे अच्छा मानता है", { "if": "p >= 0.01", "then": ": आगे देखने का स्कोर {p|pct}" }, "।"],
+    "followPlan": ["{hand|hand} की आपकी योजना के अनुसार: इसके बजाय ", { "select": "move.type", "cases": { "pass": "पास करें", "discard": "{move.tile|tile} फेंकें" }, "else": "{move|move}" }, "।"],
+    "heldBack": { "select": "by", "cases": { "consistentFirst": "{held|tile} का स्कोर ज़्यादा है, लेकिन उसे फेंकने से {hand|hand} की योजना टूट जाएगी, इसलिए {name} उसे रखता है और {tile|tileO} फेंकता है।", "mustGo": "{held|tile} का स्कोर ज़्यादा है, लेकिन {name} पहले वे टाइलें फेंकता है जो {hand|hand} के काम की नहीं हैं।", "loneDragon": "{held|tile} का स्कोर ज़्यादा है, लेकिन जिस ड्रैगन को किसी ने नहीं दिखाया, उसे हाथ तैयार होने तक रखा जाता है।", "neighborHold": "{held|tile} का स्कोर ज़्यादा है, लेकिन वह किसी पड़ोसी के हाथ के काम आ सकती है, इसलिए {name} उसे रोके रखता है।", "flushBackup": "{held|tile} का स्कोर ज़्यादा है, लेकिन {name} उसका सूट {hand|hand} के बैकअप के लिए रखता है।", "pivot": "{held|tile} का स्कोर ज़्यादा है, लेकिन उसे फेंकने से हाथ तैयार होने से और दूर वाले हाथ पर चला जाएगा।", "widerFirst": "{held|tile} का स्कोर ज़्यादा है, लेकिन {tile|tileO} फेंकने से चौड़ा इंतज़ार बना रहता है।", "nearReady": "{held|tile} का स्कोर ज़्यादा है, लेकिन उसे फेंकने से तैयार होने के इतने करीब का हाथ दूर हो जाएगा।", "deadTile": "{held|tile} का स्कोर ज़्यादा है, लेकिन {tile|tile} {hand|hand} के काम की नहीं, इसलिए वह पहले जाती है।", "honors": "{held|tile} का स्कोर ज़्यादा है, लेकिन {name} ऑनर टाइलें अपने सामान्य क्रम में फेंकता है।" }, "else": "{held|tile} का स्कोर ज़्यादा है, लेकिन इस हाथ के लिए {name} के नियम पहले {tile|tileO} फेंकते हैं।" },
+    "mustGo": "{tile|tile} {hand|hand} के काम की नहीं, इसलिए वह पहले जाती है।",
+    "readReady": "मॉडल के हिसाब से {seat|in:seats} तैयार है ({p|pct} संभावना)।",
+    "readDeal": "मॉडल के हिसाब से इस टाइल से अभी किसी के हाथ जीतने का {p|chance} मौका है।",
+    "readHand": "अगर आप जीतते हैं, तो मॉडल को {hand|hand} की उम्मीद है ({p|pct} संभावना)।",
+    "great": "बहुत बढ़िया टाइल फेंकी।",
+    "good": "अच्छी टाइल फेंकी।",
+    "fine": "वह टाइल फेंकना ठीक था।",
+    "better": "इससे बेहतर टाइल फेंकी जा सकती थी।",
+    "worst": "फेंकने के लिए वह सबसे खराब टाइल थी।",
+    "slows": "उस टाइल को फेंकने से आपका हाथ धीमा हो गया।",
+    "risky": "वह टाइल फेंकना जोखिम भरा था।",
+    "goodCall": "अच्छी कॉल।",
+    "progress": [
+      {
+        "select": "kind",
+        "cases": {
+          "call": "उस कॉल से",
+          "kong": "उस कोंग से"
+        },
+        "else": "उस टाइल को फेंकने से"
+      },
+      {
+        "if": "closer > 0",
+        "then": " आपका हाथ तैयार होने के करीब आ गया",
+        "else": {
+          "if": "closer < 0",
+          "then": " आपका हाथ तैयार होने से और दूर हो गया",
+          "else": " आपका हाथ तैयार होने से उतना ही दूर रहा"
+        }
+      },
+      {
+        "if": "faan > 0",
+        "then": ", और उसकी कीमत बढ़कर लगभग {worth} फ़ान हो गई",
+        "else": {
+          "if": "faan < 0",
+          "then": ", और उसकी कीमत घटकर लगभग {worth} फ़ान रह गई"
+        }
+      },
+      "।"
+    ],
+    "goodPass": "अच्छा पास।",
+    "rated": {
+      "select": "rating",
+      "cases": {
+        "best": {
+          "select": "kind",
+          "cases": {
+            "pass": "अच्छा पास।",
+            "call": "सबसे अच्छी कॉल।",
+            "kong": "सबसे अच्छा कोंग।"
+          },
+          "else": "सबसे अच्छी टाइल फेंकी।"
+        },
+        "good": {
+          "select": "kind",
+          "cases": {
+            "pass": "अच्छा पास।",
+            "call": "अच्छी कॉल।",
+            "kong": "अच्छा कोंग।"
+          },
+          "else": "अच्छी टाइल फेंकी।"
+        },
+        "inaccuracy": "थोड़ी चूक।",
+        "mistake": "गलती।",
+        "blunder": "बड़ी गलती।"
+      }
+    },
+    "ratedBy": {
+      "if": "missedWin",
+      "then": "आपने लगभग {lost} अंक की जीत छोड़ दी।",
+      "else": [
+        "सबसे अच्छी चाल से लगभग {lost} अपेक्षित अंक कम; सबसे अच्छी चाल थी ",
+        {
+          "select": "best.type",
+          "cases": {
+            "discard": "{best.tile|tile} फेंकना",
+            "pass": "पास करना"
+          },
+          "else": "{best|move}"
+        },
+        {
+          "if": "winDrop",
+          "then": ", जिसमें जीतने का मौका लगभग {winDrop}% ज़्यादा था"
+        },
+        "।"
+      ]
+    },
+    "wouldHave": {
+      "select": "move.type",
+      "cases": {
+        "pass": "मैं पास करता।",
+        "discard": "मैं {move.tile|tile} फेंकता।",
+        "skip": "मैं कोंग नहीं करता।",
+        "chow": {
+          "if": "move.suit",
+          "then": "मैं चाउ {move.ranks} {move.suit|suit} बोलता।",
+          "else": "मैं {move|callName} बोलता।"
+        }
+      },
+      "else": "मैं {move|callName} बोलता।"
+    },
+    "passedOn": [
+      "आपने {tile|tileO} पर ",
+      {
+        "each": "calls",
+        "as": "{.|callWord}",
+        "join": " या "
+      },
+      " का मौका छोड़ दिया।"
+    ],
+    "ratedAgree": [
+      {
+        "if": "agrees",
+        "then": "मैं भी ",
+        "else": "मैं इसके बजाय "
+      },
+      {
+        "select": "move.type",
+        "cases": {
+          "pass": "पास करता",
+          "discard": {
+            "if": "move.tile",
+            "then": "{move.tile|tile} फेंकता",
+            "else": "एक टाइल फेंकता"
+          },
+          "kong": {
+            "if": "move.tile",
+            "then": "{move.tile|tileO} का कोंग करता",
+            "else": "कोंग करता"
+          },
+          "skip": "कोंग नहीं करता"
+        },
+        "else": "{move|callName} बोलता"
+      },
+      "।"
+    ],
+    "iPick": {
+      "if": "close",
+      "then": "दोनों ठीक हैं, लेकिन मैं {tile|tile} चुनता हूँ।",
+      "else": "मैं {tile|tile} चुनता हूँ।"
+    },
+    "youDid": {
+      "select": "move.type",
+      "cases": {
+        "pass": "आपने पास किया।",
+        "kong": {
+          "if": "move.tile",
+          "then": "आपने {move.tile|tileO} का कोंग किया।",
+          "else": "आपने कोंग लिया।"
+        }
+      },
+      "else": "आपने {move.type|callWord} लिया।"
+    },
+    "topChoice": "{tile|tile} सबसे अच्छा विकल्प था।",
+    "asGood": "{mine|tile} भी {best|tile} जितना ही अच्छा है।",
+    "slower": "{mine|tileO} से आपका हाथ {steps|steps} रह जाता है, यानी {best|tileO} के मुकाबले {more} टाइल ज़्यादा दूर।",
+    "fewerOuts": "{mine|tileO} से सुधार के कम रास्ते बचते हैं।",
+    "compareEv": "मॉडल को {bestTile|tileO} से {best|score} और {mineTile|tileO} से {mine|score} की उम्मीद है।",
+    "compareWin": "{tile|tileO} के साथ आपके जीतने का मौका {mine|pct} के बजाय {best|pct} है।",
+    "comparePolicy": "{name} {bestTile|tileO} को {best|pct} बार और {mineTile|tileO} को {mine|pct} बार फेंकता है।",
+    "act": {
+      "select": "act",
+      "cases": {
+        "flower": "{who|ne} {tiles.0|tile} अलग रखा।",
+        "draw": "{who|ne} {tiles.0|tile} खींचा।",
+        "replace": "{who|ne} बदले में {tiles.0|tile} खींचा।",
+        "discard": "{who|ne} {tiles.0|tile} फेंका।",
+        "addKong": "{who|ne} पुंग में {tiles.0|tile} जोड़ा।",
+        "concealedKong": "{who|ne} {tiles.0|tileO} का छिपा हुआ कोंग घोषित किया।",
+        "chow": [
+          "{who|ne} {from|se} टाइल लेकर चाउ बनाया: ",
+          {
+            "each": "tiles",
+            "as": "{.|tile}",
+            "join": ", "
+          },
+          "।"
+        ],
+        "kong": [
+          "{who|ne} {from|se} टाइल लेकर कोंग बनाया: ",
+          {
+            "each": "tiles",
+            "as": "{.|tile}",
+            "join": ", "
+          },
+          "।"
+        ]
+      },
+      "else": [
+        "{who|ne} {from|se} टाइल लेकर पुंग बनाया: ",
+        {
+          "each": "tiles",
+          "as": "{.|tile}",
+          "join": ", "
+        },
+        "।"
+      ]
+    },
+    "pbWin": {
+      "select": "how",
+      "cases": {
+        "flowers": "{who|ne} फूलों से हाथ जीता।",
+        "selfDraw": "{who|ne} {tile|tile} खुद खींचकर हाथ जीता।",
+        "robKong": "{who|ne} {from|se} {tile|tileO} का कोंग लूटकर हाथ जीता।"
+      },
+      "else": "{who|ne} {from|ki} फेंकी गई टाइल {tile|tileO} से हाथ जीता।"
+    },
+    "stage": {
+      "select": "stage",
+      "cases": {
+        "deal": "बँटवारा।",
+        "flowers": "फूल बदले जा रहे हैं।",
+        "wallOut": "दीवार खत्म हो गई। ड्रॉ गेम।"
+      },
+      "else": "चाल।"
+    },
+    "deal": "बँटवारा, सभी हाथ खुले हुए।",
+    "dealtIn": "आपकी फेंकी गई टाइल से {who|ne} हाथ जीता।",
+    "sameSpeed": "रफ़्तार वही, पर मददगार टाइलें कम।",
+    "readyGood": "हाथ तैयार, और अच्छी टाइल फेंकी।",
+    "closer": "तैयार होने के और करीब।",
+    "isReady": {
+      "if": "who in 0,You",
+      "then": "आप तैयार हैं।",
+      "else": "{who|who} तैयार है।"
+    },
+    "called": "{who|ne} {tile|tileO} पर {kind|callWord} बोला।",
+    "missedWin": "जीत हाथ से निकल गई!",
+    "callReady": "एक कॉल से आपका हाथ तैयार हो जाता।",
+    "nobody": [
+      "कोई नहीं जीता। सबसे करीब ",
+      {
+        "if": "who in 0,You",
+        "then": "आपका हाथ",
+        "else": "{who|who} का हाथ"
+      },
+      " था: {steps|steps}।"
+    ],
+    "won": [
+      "{who|ne} ",
+      {
+        "select": "how",
+        "cases": {
+          "selfDraw": "खुद खींचकर",
+          "robKong": "कोंग लूटकर",
+          "discard": "{from|ki} फेंकी गई टाइल से"
+        },
+        "else": "फूलों से"
+      },
+      " हाथ जीता।"
+    ],
+    "youStart": "शुरुआत में आपका हाथ {steps|steps} है।",
+    "fastest": {
+      "if": "who in 0,You",
+      "then": "यह टेबल का सबसे तेज़ शुरुआती हाथ है।",
+      "else": "{who|who} का शुरुआती हाथ सबसे तेज़ है: {steps|steps}।"
+    },
+    "youDeal": "आप डीलर हैं, इसलिए इस हाथ में आप दोगुना देते और दोगुना पाते हैं।",
+    "leaves": [
+      "{tile|tile} फेंकने पर हाथ {steps|steps} रहता है",
+      {
+        "if": "live != null",
+        "then": {
+          "if": "live = 1",
+          "then": ", और काम की 1 टाइल अभी बाहर है",
+          "else": ", और काम की {live} टाइलें अभी बाहर हैं"
+        }
+      },
+      "।"
+    ],
+    "outs": [
+      {
+        "if": "waiting",
+        "then": [
+          "आप {tiles|tiles} का इंतज़ार कर रहे हैं",
+          {
+            "if": "faan",
+            "then": " (ज़्यादा से ज़्यादा {faan|faan})"
+          }
+        ],
+        "else": "मददगार टाइलें: {tiles|tiles}"
+      },
+      {
+        "if": "wall",
+        "then": [
+          ", दीवार में {wall} बची हैं",
+          {
+            "if": "hands",
+            "then": " और दूसरे हाथों में {hands}"
+          },
+          "।"
+        ],
+        "else": [
+          ", लेकिन दीवार में एक भी नहीं बची",
+          {
+            "if": "waiting",
+            "then": ": हो सके तो किसी और टाइल का इंतज़ार करें।",
+            "else": "।"
+          }
+        ]
+      }
+    ],
+    "othersReady": [
+      {
+        "each": "who",
+        "as": "{.|who}",
+        "join": {
+          "sep": ", ",
+          "last": " और "
+        }
+      },
+      {
+        "if": "who.length > 1",
+        "then": " तैयार थे",
+        "else": " तैयार था"
+      },
+      {
+        "if": "tiles",
+        "then": " ({tiles|tiles} पर)"
+      },
+      ", और {tile|tile} उनमें से नहीं था।"
+    ],
+    "wouldLose": "अगर आप इसके बजाय {tile|tile} फेंकते, तो आप हार जाते।",
+    "stepBack": "यह पिछली बारी से एक कदम पीछे है।",
+    "waitingOn": {
+      "if": "past",
+      "then": {
+        "if": "who in 0,You",
+        "then": "आप {faan|faan} के लिए {tiles|tiles} का इंतज़ार कर रहे थे।",
+        "else": "{who|who} {faan|faan} के लिए {tiles|tiles} का इंतज़ार कर रहा था।"
+      },
+      "else": [
+        {
+          "if": "who in 0,You",
+          "then": "आप ज़्यादा से ज़्यादा {faan|faan} के लिए {tiles|tiles} का इंतज़ार कर रहे हैं",
+          "else": "{who|who} ज़्यादा से ज़्यादा {faan|faan} के लिए {tiles|tiles} का इंतज़ार कर रहा है"
+        },
+        ", और ",
+        {
+          "if": "unseen = 1",
+          "then": "1 टाइल अभी दिखी नहीं है",
+          "else": "{unseen} टाइलें अभी दिखी नहीं हैं"
+        },
+        "।"
+      ]
+    },
+    "safer": {
+      "if": "tile",
+      "then": [
+        "{tile|tile} सुरक्षित था और ",
+        {
+          "if": "same",
+          "then": "हाथ को उतना ही करीब रखता था।",
+          "else": "इसकी कीमत लगभग एक कदम थी।"
+        }
+      ],
+      "else": "आपके हाथ में कुछ भी सुरक्षित नहीं था, इसलिए यह मजबूरी थी।"
+    },
+    "safety": {
+      "if": "held.length",
+      "then": [
+        "आपके पास {held|tilesAnd} ",
+        {
+          "if": "held.length = 1",
+          "then": "है, जिससे",
+          "else": "हैं, जिनसे"
+        },
+        " ",
+        {
+          "if": "who in 0,You",
+          "then": "आप जीत सकते हैं",
+          "else": "{who|who} जीत सकता है"
+        },
+        "; बाकी हर टाइल सुरक्षित है।"
+      ],
+      "else": "आपकी हर टाइल {who|ke} ख़िलाफ़ सुरक्षित है।"
+    },
+    "foldOrPush": {
+      "if": "steps >= 2",
+      "then": "आपका हाथ {steps|steps} है: तैयार हाथ के सामने यह बहुत दूर है, इसलिए सुरक्षित टाइलें फेंककर पीछे हटें।",
+      "else": {
+        "if": "steps = 0",
+        "then": "आप भी तैयार हैं, इसलिए यह दौड़ है: आगे बढ़ें।",
+        "else": "आपका हाथ {steps|steps} है: सावधानी से आगे बढ़ते रहें, लेकिन सुधार न हो तो पीछे हटें।"
+      }
+    },
+    "went": [
+      {
+        "if": "who in 0,You",
+        "then": "हाथ",
+        "else": "उनका हाथ"
+      },
+      " पहले {from|steps} था, अब {to|steps} है।"
+    ],
+    "valueFaan": [
+      "यह ",
+      {
+        "select": "kind",
+        "cases": {
+          "dragon": "एक ड्रैगन है",
+          "round": "राउंड की हवा है"
+        },
+        "else": "उसकी अपनी सीट की हवा है"
+      },
+      ", 1 फ़ान",
+      {
+        "if": "min",
+        "then": ", उन {min|faan} में से जो आपको चाहिए"
+      },
+      "।"
+    ],
+    "building": [
+      {
+        "if": "who in 0,You",
+        "then": "आप ",
+        "else": "वे "
+      },
+      "{hand|hand} बना रहे हैं।"
+    ],
+    "couldWin": [
+      {
+        "if": "who in 0,You",
+        "then": "आप अपनी फेंकी गई {tile|tile} पर",
+        "else": "आप {who|ki} फेंकी गई टाइल {tile|tile} पर"
+      },
+      " {faan|faan} से जीत सकते थे",
+      {
+        "if": "hands",
+        "then": " ({hands|hand})"
+      },
+      "।"
+    ],
+    "callWouldReady": [
+      "{tile|tileO} पर {kind|callWord} लेने से टाइल फेंकने के बाद आपका हाथ तैयार हो जाता है (पहले आपका हाथ {steps|steps} था)",
+      {
+        "if": "opens",
+        "then": ", लेकिन इससे आपका हाथ खुल जाता है और \u0001छिपा हुआ हाथ\u0002 का फ़ान चला जाता है"
+      },
+      "।"
+    ],
+    "wonFaan": [
+      "{faan|faan}",
+      {
+        "if": "items.length",
+        "then": [
+          ": ",
+          {
+            "each": "items",
+            "as": "{.|hand} {faan|faan}",
+            "join": ", "
+          }
+        ]
+      },
+      "।"
+    ],
+    "youEnded": "खेल खत्म होने पर आपका हाथ {steps|steps} था।",
+    "srHandStart": [
+      "हाथ {hand}। ",
+      {
+        "if": "who in 0,You",
+        "then": "आप डीलर हैं।",
+        "else": "{who|who} डीलर है।"
+      }
+    ],
+    "srReveal": "{who|ne} {tile|tile} दिखाया।",
+    "srDiscard": "{who|ne} {tile|tile} फेंका।",
+    "srClaim": "{who|ne} {kind|callWord} के लिए {tile|tile} लिया।",
+    "srKong": [
+      "{who|ne} ",
+      {
+        "if": "hidden",
+        "then": "एक छिपा हुआ कोंग",
+        "else": {
+          "if": "concealed",
+          "then": "{tile|tileO} का छिपा हुआ कोंग",
+          "else": "{tile|tileO} का कोंग"
+        }
+      },
+      " घोषित किया।"
+    ],
+    "srWin": "{who|ne} {faan|faan} से हाथ जीता।",
+    "srWon": "{who|ne} {faan|faan} से हाथ जीता।",
+    "srNoWinner": "कोई विजेता नहीं: दीवार खत्म हो गई।",
+    "srWallEmpty": "ड्रॉ गेम। दीवार खाली है।",
+    "srYourTurn": "आपकी बारी। फेंकने के लिए एक टाइल चुनें।",
+    "srLoaded": "गेम लोड हो गया। हाथ {hand}।",
+    "srTile": [
+      "{tile|tile}",
+      {
+        "if": "left != null",
+        "then": ", {left} बची"
+      },
+      "।"
+    ],
+    "srAutoPlayOn": "ऑटो-प्ले चालू: {name} आपकी चालें चलता है। रोकने के लिए अपनी हवा पर क्लिक करें।",
+    "srAutoPlayOff": "ऑटो-प्ले बंद।",
+    "srAllFaceUp": "चारों हाथ खुले हैं।",
+    "srOpponentsShown": "विरोधियों के हाथ खुले हैं।",
+    "srOpponentsHidden": "विरोधियों के हाथ छिपे हैं।",
+    "srMove": "{of} में से चाल {n}।",
+    "srSpeed": "रफ़्तार {speed}x।",
+    "srLastMove": "आख़िरी चाल।",
+    "srPaused": "रुका हुआ है।",
+    "srPlaying": "चल रहा है।",
+    "srReplayStopped": "वह चाल बँटवारे से मेल नहीं खाती, इसलिए रीप्ले रुक गया।",
+    "srDraw": "आपने {tile|tile} खींचा।",
+    "srYourTurnWin": "आपकी बारी। आप जीत सकते हैं।",
+    "srCanClaim": [
+      "{tile|tile}: ",
+      {
+        "each": "can",
+        "as": "{.|t}",
+        "join": ", "
+      },
+      "।"
+    ],
+    "srNotYourTurn": "अभी आपकी बारी नहीं है।",
+    "srMoreMoves": {
+      "if": "n = 1",
+      "then": "1 और चाल।",
+      "else": "{n} और चालें।"
+    },
+    "srSeatName": "{who|who}, {wind|in:wind}",
+    "srDiscards": {
+      "if": "who in 0,You",
+      "then": "आपकी फेंकी गई टाइलें",
+      "else": "{who|who} की फेंकी गई टाइलें"
+    },
+    "srPond": {
+      "if": "tiles.length",
+      "then": [
+        "{tiles.length} ",
+        {
+          "if": "tiles.length = 1",
+          "then": "टाइल",
+          "else": "टाइलें"
+        },
+        ": ",
+        {
+          "each": "tiles",
+          "as": "{.|tile}",
+          "join": ", "
+        }
+      ],
+      "else": "कोई नहीं"
+    },
+    "srSeatView": [
+      {
+        "if": "up",
+        "then": {
+          "each": "tiles",
+          "as": "{.|tile}",
+          "join": ", "
+        },
+        "else": [
+          "हाथ में {n} ",
+          {
+            "if": "n = 1",
+            "then": "टाइल",
+            "else": "टाइलें"
+          }
+        ]
+      },
+      {
+        "each": "melds",
+        "as": [
+          "; ",
+          {
+            "if": "hidden",
+            "then": "एक छिपा हुआ कोंग",
+            "else": [
+              "{type|t}: ",
+              {
+                "each": "tiles",
+                "as": "{.|tile}",
+                "join": ", "
+              }
+            ]
+          }
+        ],
+        "join": ""
+      },
+      {
+        "if": "flowers.length",
+        "then": [
+          "; फूल: ",
+          {
+            "each": "flowers",
+            "as": "{.|tile}",
+            "join": ", "
+          }
+        ]
+      },
+      {
+        "if": "pay",
+        "then": "; {points} अंक"
+      }
+    ]
+  },
+  "format": [],
+  "rules": {
+    "Chicken Hand": {
+      "desc": "चार सेट और आँखें, बस इतना ही",
+      "note": "मिले-जुले सूट, चाउ और एक पुंग, जिसमें एक सेट फेंकी गई टाइल से बना है।"
+    },
+    "All Sequences": {
+      "desc": "चार चाउ और एक जोड़ी, बिना सम्मान टाइलों के"
+    },
+    "Seven Pairs": {
+      "desc": "सात अलग-अलग जोड़ियाँ, छिपे हुए हाथ में"
+    },
+    "All Honors": {
+      "desc": "सिर्फ़ हवाएँ और ड्रैगन"
+    },
+    "All Triplets": {
+      "desc": "चार पुंग या कोंग और एक जोड़ी"
+    },
+    "Concealed Triplets": {
+      "desc": "चार छिपे हुए पुंग और एक जोड़ी",
+      "note": "हर पुंग आपने खुद खींचा। फेंकी गई टाइल से जीत तभी होती है जब वह जोड़ी पूरी करे; अगर वह पुंग पूरा करे, तो हाथ सब तिकड़ियाँ बन जाता है।"
+    },
+    "Four Quads": {
+      "desc": "चार कोंग और एक जोड़ी"
+    },
+    "Half Flush": {
+      "desc": "एक ही सूट और सम्मान टाइलें"
+    },
+    "Full Flush": {
+      "desc": "सिर्फ़ एक ही सूट"
+    },
+    "Nine Gates": {
+      "desc": "एक सूट में 1112345678999, और एक टाइल",
+      "note": "हाथ छिपा हुआ होना चाहिए। जोड़ी उस सूट की कोई भी टाइल हो सकती है।"
+    },
+    "Mixed Orphans": {
+      "desc": "सिर्फ़ 1, 9 और सम्मान टाइलें",
+      "note": "सब तिकड़ियाँ होने के लिए +3 फ़ान।"
+    },
+    "All Terminals": {
+      "desc": "सिर्फ़ 1 और 9"
+    },
+    "Thirteen Orphans": {
+      "desc": "हर 1, हर 9 और हर सम्मान टाइल, और एक जोड़ी",
+      "note": "जोड़ी उदाहरण की कोई भी टाइल हो सकती है।"
+    },
+    "Dragon Set": {
+      "desc": "ड्रैगन का हर पुंग या कोंग"
+    },
+    "Small Three Dragons": {
+      "desc": "ड्रैगन के दो सेट और आँखों के रूप में ड्रैगन की एक जोड़ी"
+    },
+    "Big Three Dragons": {
+      "desc": "हर ड्रैगन का एक पुंग या कोंग"
+    },
+    "Seat or Round Wind": {
+      "desc": "आपकी सीट की हवा या राउंड की हवा का हर पुंग या कोंग",
+      "note": "दक्षिण आपकी सीट की हवा है।"
+    },
+    "Small Four Winds": {
+      "desc": "हवा के तीन सेट और आँखों के रूप में हवा की एक जोड़ी"
+    },
+    "Big Four Winds": {
+      "desc": "हर हवा का एक पुंग या कोंग"
+    },
+    "Self-Draw": {
+      "desc": "जीतने वाली टाइल आप खुद खींचते हैं",
+      "note": "आपने दीवार से आख़िरी 2 बिंदु खींचा।"
+    },
+    "Concealed": {
+      "desc": "कोई भी सेट फेंकी गई टाइल से नहीं बना",
+      "note": "जीतने वाली टाइल से पहले आपने कुछ नहीं लिया।"
+    },
+    "Win on Last Tile": {
+      "desc": "दीवार की आख़िरी टाइल से जीत",
+      "note": "2 बिंदु दीवार की आख़िरी टाइल था।"
+    },
+    "Robbing the Kong": {
+      "desc": "कोंग में जोड़ी जा रही टाइल से जीत",
+      "note": "किसी ने अपने पुंग में 2 बिंदु जोड़ा, और आपने उसे ले लिया।"
+    },
+    "Win by Kong": {
+      "desc": "कोंग की बदले की टाइल से जीत",
+      "note": "आपके सफ़ेद ड्रैगन के कोंग के बाद आपने 2 बिंदु खींचा।"
+    },
+    "Win by Double Kong": {
+      "desc": "लगातार दो कोंग के बाद जीत",
+      "note": "पहले कोंग की टाइल से दूसरा कोंग बना, और उसके बाद आपने जीतने वाली टाइल खींची।"
+    },
+    "Heavenly Hand": {
+      "desc": "डीलर बँटे हुए हाथ से ही जीतता है",
+      "note": "आप डीलर हैं और आपकी पहली 14 टाइलें ही जीत जाती हैं।"
+    },
+    "Earthly Hand": {
+      "desc": "डीलर की पहली फेंकी गई टाइल पर जीत",
+      "note": "डीलर की सबसे पहली फेंकी गई टाइल से आपका हाथ पूरा होता है।"
+    },
+    "No Flowers": {
+      "desc": "न कोई फूल, न कोई ऋतु"
+    },
+    "Seat Flower": {
+      "desc": "आपका अपना फूल",
+      "note": "ऑर्किड दक्षिण का फूल है।"
+    },
+    "Seat Season": {
+      "desc": "आपकी अपनी ऋतु",
+      "note": "गर्मी दक्षिण की ऋतु है।"
+    },
+    "Four Flowers": {
+      "desc": "चारों फूल, सीट के फूल के बजाय"
+    },
+    "Four Seasons": {
+      "desc": "चारों ऋतुएँ, सीट की ऋतु के बजाय"
+    },
+    "Seven Robbing One": {
+      "desc": "सात फूल और ऋतुएँ",
+      "note": "सात बोनस टाइलें अपने आप में जीत हैं।"
+    },
+    "Eight Immortals": {
+      "desc": "आठों फूल और ऋतुएँ",
+      "note": "आठों अपने आप में जीत हैं।"
+    }
+  },
+  "strategies": {
+    "jorge-yau": {
+      "summary": "Lucky Cat के संस्थापक जैसे माहजोंग खेलते हैं, वैसे ही खेलता है। शुरुआती हाथ पढ़ता है, तेरह अनाथ से लेकर छिपे क्रम तक कोई एक हाथ चुनता है, और उस हाथ के लिए ज़रूरी टाइलें रखता है। उसे सम्मान टाइलें बहुत पसंद हैं: उन्हें आख़िर तक रखता है और अंक देने वाले ड्रैगन और हवाओं का हमेशा पुंग करता है। कीमत के पीछे जाता है: जब 7 या उससे ज़्यादा फ़ान का हाथ करीब हो तो उसी पर टिका रहता है, और जब हाथ में पहले से फ़ान हो तो तेज़ खेलता है। जब तक दीवार खत्म होने वाली न हो, बचाव नहीं करता।",
+      "details": [
+        "शुरुआती हाथ देखकर इस क्रम में एक लक्ष्य चुनता है: तेरह अनाथ, नौ द्वार, बड़ी चार हवाएँ, बड़े तीन ड्रैगन, सब टर्मिनल, सब सम्मान टाइलें, सात जोड़ियाँ, फ़ुल फ़्लश, छिपी तिकड़ियाँ, हाफ़ फ़्लश, सब तिकड़ियाँ और छिपे क्रम। जो टाइलें लक्ष्य के काम की नहीं, वे पहले फेंकी जाती हैं।",
+        "हर बारी में हाथ को फिर से पढ़ता है। ज़्यादा मज़बूत लक्ष्य पुराने की जगह ले लेता है, और जब कोई लक्ष्य बन ही न सके तो सबसे करीबी लक्ष्य पर चला जाता है: छिपी तिकड़ियाँ से सात जोड़ियाँ और फिर सब तिकड़ियाँ; फ़ुल फ़्लश से हाफ़ फ़्लश; बड़ी चार हवाएँ से छोटी चार हवाएँ; बड़े तीन ड्रैगन से छोटे तीन ड्रैगन; सब सम्मान टाइलें से हाफ़ फ़्लश या सब तिकड़ियाँ; और तेरह अनाथ से सात जोड़ियाँ, या मिश्रित अनाथ वाली सब तिकड़ियाँ।",
+        "सीट की हवा, राउंड की हवा या सीट के फूल के साथ हाथ में पहले से फ़ान होता है, इसलिए तेज़ खेलता है। 3 फ़ान के न्यूनतम तक पहुँचने के लिए आख़िरी टाइल पर जीत और कोंग से जीत को भी गिनता है।",
+        "अगर पहली 8 बारियों में उसके पास 7 या उससे ज़्यादा फ़ान वाले हाथ (फ़ुल फ़्लश, तेरह अनाथ, नौ द्वार, सब सम्मान टाइलें, सब टर्मिनल, बड़ी चार हवाएँ, बड़े तीन ड्रैगन या मिश्रित अनाथ) की 8 टाइलें हों, तो उसी हाथ पर टिक जाता है और जीत नामुमकिन होने तक वे टाइलें रखता है।",
+        "सम्मान टाइलें जितनी देर हो सके रखता है। पहले वे नंबर वाली टाइलें जाती हैं जो उसे तैयार होने से दूर नहीं करतीं, फिर अकेली सम्मान टाइलें, और सम्मान टाइलों की जोड़ियाँ सबसे देर तक रहती हैं। ऐसी अकेली सम्मान टाइल जिसकी बाकी तीनों कॉपियाँ टेबल पर दिख चुकी हों, सबसे पहले जाती है।",
+        "शुरुआत में हाथ छिपा रखता है, जब तक कोई कॉल उसे तैयार होने से दो या तीन टाइल दूर न कर दे और वह तेज़ी से जीत सके; तब वह चाउ से ज़्यादा पुंग पसंद करता है। शुरुआत में शायद ही चाउ करता है, जब तक यह पता न चले कि पिछला खिलाड़ी उसे टाइलें दे रहा है या खुद रख रहा है। अंक देने वाले ड्रैगन और हवाओं का हमेशा पुंग करता है, सिवाय तब जब वह तेरह अनाथ बना रहा हो।",
+        "बचाव नहीं करता: कभी पीछे नहीं हटता और इसकी परवाह नहीं करता कि दूसरों को कौन-सी टाइलें दे रहा है। अपवाद सिर्फ़ दीवार का आख़िरी हिस्सा है, जब वह अब भी तैयार होने से दो या ज़्यादा टाइल दूर हो और किसी हाथ पर टिका न हो। तब हाथ बनाना छोड़कर सुरक्षित खेलता है: हर विरोधी जो इकट्ठा कर रहा लगता है उसके हिसाब से, वे टाइलें रोक लेता है जिनसे चाउ बन सकते हैं और वे सम्मान टाइलें जो अभी तक नहीं निकलीं।"
+      ]
+    },
+    "neural-cat": {
+      "summary": "{name} हाथ को Jorge Yau की तरह पढ़ता है, फिर दो न्यूरल नेटवर्क हर चाल को स्कोर देते हैं: जीतने का मौका, जीत कितनी बड़ी होगी, किसी और की जीतने वाली टाइल फेंकने का जोखिम, और हाथ के खत्म होने का हर तरीका पूरे खेल में उसकी जगह पर क्या असर डालेगा। यह पूरा खेल जीतने के लिए खेलता है: जबकि Lucky Cat सबसे ज़्यादा जीतों के पीछे जाता है और Only Orphans सबसे बड़े हाथों के, यह खेल के अंत में सबसे ज़्यादा अंकों के पीछे जाता है। यह अक्सर जीतता है, ज़्यादातर छोटे हाथों से, और ज़्यादा सुरक्षित खेलता है क्योंकि दूसरों को जीत देना हर स्कोर का हिस्सा है।",
+      "details": [
+        "पहले हाथ को Jorge Yau की तरह पढ़ता है: कौन-सा हाथ बनाना है, कौन-से दूसरे हाथ अब भी पहुँच में हैं, वह तैयार होने से कितनी टाइल दूर है, कौन-सी टाइलें अभी ज़िंदा हैं और हर टाइल फेंकना कितना जोखिम भरा है। इससे हर फ़ैसला उसके कुछ सबसे अच्छे विकल्पों तक सिमट जाता है।",
+        "फिर दो न्यूरल नेटवर्क हर विकल्प को स्कोर देते हैं। वे अनुमान लगाते हैं कि उसके बाद हाथ कैसे खत्म होगा: खुद खींचकर जीत या फेंकी गई टाइल पर जीत, किसी और को जीत देना, किसी दूसरे खिलाड़ी की जीत या ड्रॉ, और जीत कितने फ़ान की होगी। पहला वह स्कोर देता है जिससे Neural Cat पहले खेलता था: विकल्प के लिए नेटवर्क की अपनी पसंद, साथ में जीतने के मौके का बोनस जो जीत जितनी बड़ी हो उतना बढ़ता है, और आखिरी राउंड में आगे होने पर कम जोखिम और पीछे होने पर बड़ी जीत। दूसरा इसमें जोड़ता है कि वह विकल्प पूरे खेल में उसकी जगह के लिए कितना कीमती है, और इस हाथ को जीतने का उसका मौका। सबसे ऊँचे स्कोर वाला विकल्प खेला जाता है, और कोच वही स्कोर दिखाता है और उसी से चालों को आँकता है।",
+        "यह किसलिए है: पूरा खेल जीतना। हाथ के खत्म होने के हर तरीके को इससे तौला जाता है कि वह खेल के अंत में सबसे ज़्यादा अंक रखने के मौके को कितना बदलता है, हर खिलाड़ी के अंकों और बचे हुए हाथों के आधार पर, जो सबको दिखते हैं। इसलिए आगे होने पर यह ज़्यादा सुरक्षित खेलता है, और जब फासला पाटना हो तो बड़ा हाथ ज़्यादा कीमती हो जाता है। ज़्यादातर यह जल्दी वाली जीत चुनता है, और क्योंकि दूसरों को जीत देना हर स्कोर का हिस्सा है, वह किसी अलग नियम के बिना ही सुरक्षित खेलता है।",
+        "कॉल और कोंग भी ऐसे ही चलते हैं: पास करना, हर पुंग, चाउ या कोंग, और उसके बाद सबसे अच्छी फेंकी गई टाइल, सबको स्कोर मिलता है। जब नेटवर्क का विकल्प Jorge Yau के फ़ैसले से ज़्यादा स्कोर करे, तो नेटवर्क का विकल्प खेला जाता है।"
+      ]
+    },
+    "lucky-cat": {
+      "summary": "{name} एक न्यूरल नेटवर्क है जिसने बिना किसी बने-बनाए नियम के खुद खेलना सीखा। उसका लक्ष्य जितने हो सकें उतने हाथ जीतना है। हर बारी वह वही देखता है जो उसकी सीट देख सकती है, बिना किसी लक्ष्य हाथ या योजना के। टाइल फेंकने से पहले आगे देखता है: अपने नेटवर्क के कुछ सबसे अच्छे विकल्पों की तुलना इस आधार पर करता है कि हर एक के बाद उसके अपने अगले खींचने से जीतने का कितना मौका है, और सबसे अच्छे मौके वाली टाइल फेंकता है। रफ़्तार पर ज़ोर: कम फ़ान की छोटी तेज़ जीतें जो हाथ पक्का कर दें, और इनके लिए जोखिम लेता है। जब टाइलें साथ दें और वह तैयार होने के करीब हो, तो बड़ा हाथ बनाता है।",
+      "details": [
+        "उसकी न कोई योजना है न कोई नियम। हर बारी वह वही देखता है जो उसकी सीट देख सकती है (अपनी टाइलें और सेट, हर फेंकी गई टाइल, दूसरों के दिखाए सेट और फूल, हवाएँ और कितनी टाइलें बची हैं), और उसका न्यूरल नेटवर्क हर सही चाल को एक वज़न देता है। वह सबसे ज़्यादा वज़न वाली चाल खेलता है।",
+        "यह हर चाल पर लागू होता है: कौन-सी टाइल फेंकनी है, हर चाउ, पुंग और कोंग, और पास करना है या नहीं। वह यह नहीं गिनता कि तैयार होने से कितनी टाइल दूर है, कोई लक्ष्य हाथ नहीं चुनता और सुरक्षित टाइलों की कोई सूची नहीं रखता। जो योजना जैसा दिखता है, वह नेटवर्क की सीखी हुई आदत है।",
+        "यह किसलिए है: सबसे ज़्यादा हाथ जीतना। वह आकार से ज़्यादा रफ़्तार को महत्व देता है। अक्सर और कम टाइलें फेंककर जीतता है, ज़्यादातर 4 से 5 फ़ान के छोटे हाथ, और इनके लिए जोखिम लेता है, इसलिए Neural Cat से ज़्यादा बार दूसरों को जीत दे देता है। जब मौका अच्छा हो और हाथ लगभग तैयार हो तो बड़ा हाथ बनाना फ़ायदेमंद है, और उसकी ट्रेनिंग यह पक्का करती है कि जीतें बढ़ते हुए उसके अंक कम न हों।",
+        "3 या उससे ज़्यादा फ़ान की जीत हमेशा घोषित की जाती है।"
+      ]
+    },
+    "only-orphans": {
+      "summary": "{name} अपने हाथ 1, 9 और सम्मान टाइलों से बनाता है: तेरह अनाथ, इन टाइलों के पुंग या जोड़ियाँ, छिपी तिकड़ियाँ और सात जोड़ियाँ, और बैकअप के तौर पर हाफ़ फ़्लश। उसका लक्ष्य इन हाथों को पहले रखते हुए ज़्यादा बार जीतना है। हर बँटवारे में वह सबसे कीमती हाथ चुनता है, और ज़्यादा संभावित हाथ का वज़न बड़े हाथ से ज़्यादा होता है; हाथ तय हो जाने पर लक्ष्य बदलने के बजाय उसी पर टिका रहता है। नंबर वाली टाइलें फेंकते समय एक सूट रखता है, वह जो उसके पड़ोसी नहीं चाहते, और हाथ आगे बढ़ने पर एक बार उस सूट के हाफ़ फ़्लश पर जा सकता है। कौन-सी टाइल जाए और कौन-से पुंग और कोंग लिए जाएँ, यह एक न्यूरल नेटवर्क तय करता है।",
+      "details": [
+        "हर बँटवारे में एक लक्ष्य चुनता है और हर बारी उसे जाँचता है: तेरह अनाथ; 1, 9 और सम्मान टाइलों के पुंग (मिश्रित अनाथ, सब टर्मिनल, सब सम्मान टाइलें); यही हाथ जोड़ियों के साथ; सात जोड़ियाँ; या किसी भी टाइल की छिपी तिकड़ियाँ। वह लक्ष्य चुनता है जो औसतन सबसे ज़्यादा अंक का हो, यानी हाथ कितना देता है और उसके पूरा होने का कितना मौका है (जो टाइलें अभी ज़िंदा हैं और जितनी बार खींचना बाकी है)। मौके का वज़न भुगतान से ज़्यादा है, इसलिए ज़्यादा संभावित छोटा हाथ पहले आ सकता है।",
+        "अपने लक्ष्य पर टिका रहता है। पहली टाइल फेंकने तक, किसी दूसरे लक्ष्य को उसकी जगह लेने के लिए 2 गुना कीमती होना चाहिए; उसके बाद 4 गुना कीमती और तैयार हाथ से 2 टाइल ज़्यादा करीब। तेरह अनाथ एक बार लक्ष्य बन जाए तो तब तक रहता है जब तक वह तैयार हाथ से 3 या कम टाइल दूर हो।",
+        "बैकअप हाफ़ फ़्लश: नंबर वाली टाइलें फेंकते समय वह एक सूट रखता है और बाकी दो पहले फेंकता है। वह सूट रखता है जो उसकी सबसे ज़्यादा मदद करे: उस सूट की उसकी अपनी टाइलें और उसके बाएँ और दाएँ बैठे खिलाड़ी क्या दिखाते हैं। जो सूट वे फेंकते हैं, वह उन्हें नहीं चाहिए; जिसे वे रखते हैं या जिससे सेट बनाते हैं, वह उन्हें चाहिए। पहली टाइल फेंकने के बाद, उस सूट का हाफ़ फ़्लश (वह सूट और सम्मान टाइलें) तब लक्ष्य बन जाता है जब वह मौजूदा लक्ष्य की कम से कम 0.7 गुना कीमत का हो, और फिर जब तक पूरा हो सके तब तक रहता है।",
+        "1, 9 और सम्मान टाइलें बाकी हर लक्ष्य का दिल हैं: वे आख़िर तक रहती हैं, और उनकी जोड़ियाँ आँखें या पुंग बन जाती हैं। जो टाइलें लक्ष्य के काम की नहीं, वे पहले जाती हैं, हाथ के आख़िर में भी, जब वह सुरक्षित खेलता है। सात जोड़ियाँ और छिपी तिकड़ियाँ में इसका मतलब है कि अकेली टाइलें पहले जाती हैं, और किसी भी टाइल की जोड़ियाँ और पुंग रहते हैं।",
+        "कभी चाउ नहीं करता। जब लक्ष्य 1, 9 या सम्मान टाइलों के पुंग हों तो उनका पुंग या कोंग करता है, और हाफ़ फ़्लश में अपने सूट की टाइल या सम्मान टाइल का। तेरह अनाथ, जोड़ियों वाले हाथों और छिपी तिकड़ियाँ में वह जीतने वाली टाइल के सिवा कोई फेंकी गई टाइल नहीं लेता। फेंकी गई टाइल का पुंग शायद ही करता है: सिर्फ़ तब लेता है जब यह पास करने से साफ़ तौर पर ज़्यादा कीमती हो।",
+        "यह किसलिए है: तेरह अनाथ और 1, 9 और सम्मान टाइलों वाले हाथों को पहले रखते हुए ज़्यादा हाथ जीतना। वह हाथ पूरा करने की ओर ज़ोर से झुकता है: हर विकल्प के स्कोर में जीतने के मौके के लिए एक बोनस जुड़ता है (पक्की जीत के लिए 5,000 अंक), इसलिए अक्सर वह ऐसा हाथ चुनता है जिसे वह पूरा कर सकता है, बजाय किसी बड़े हाथ के जो शायद पूरा न हो।"
+      ]
+    }
+  },
+  "usedBy": [
+    "इसे इस्तेमाल करते हैं: ",
+    {
+      "each": "names",
+      "join": {
+        "sep": ", ",
+        "last": " और "
+      }
+    },
+    "।"
+  ],
+  "lessonTerms": {
+    "spaced": true,
+    "terms": [
+      "हांगकांग माहजोंग",
+      "फूल बदलें",
+      "चाउ",
+      "पुंग",
+      "कोंग",
+      "सेट",
+      "खुला",
+      "छिपी हुई",
+      "आँखें",
+      "फ़ान",
+      "खुद खींचकर जीत",
+      "सीट की हवा",
+      "राउंड की हवा",
+      "हवा",
+      "ड्रैगन",
+      "फूल",
+      "ऋतु",
+      "फेंकी गई टाइल",
+      "हाथ",
+      "पूर्व",
+      "राउंड"
+    ]
+  },
+  "app": {
+    "Made by Jorge Yau Lee": "Jorge Yau Lee ने बनाया",
+    "Free Hong Kong Mahjong": "मुफ़्त हांगकांग माहजोंग",
+    "Play Mahjong": "माहजोंग खेलें",
+    "AI Coach": "AI कोच",
+    "Full Scoring": "पूरी स्कोरिंग",
+    "Analyze Games": "गेम का विश्लेषण",
+    "Your game saves itself and works offline.": "आपका गेम अपने आप सेव होता है और ऑफ़लाइन चलता है।",
+    "Game mode": "गेम मोड",
+    "Resume game": "गेम जारी रखें",
+    "No payouts. Play just to see each hand's results.": "कोई भुगतान नहीं। बस हर हाथ के नतीजे देखने के लिए खेलें।",
+    "Play all 4 rounds. The most points at the end wins.": "चारों राउंड खेलें। आख़िर में सबसे ज़्यादा अंक वाला जीतता है।",
+    "Stats": "आँकड़े",
+    "Leaderboard": "लीडरबोर्ड",
+    "Replays": "रीप्ले",
+    "A newer version is on the App Store.": "App Store पर नया वर्ज़न उपलब्ध है।",
+    "Update": "अपडेट करें",
+    "Dismiss": "हटाएँ",
+    "All games": "सभी गेम",
+    "Full games": "पूरे गेम",
+    "Practice": "अभ्यास",
+    "Hands": "हाथ",
+    "Wins": "जीत",
+    "Deal-ins": "जीत दी",
+    "Win rate": "जीत की दर",
+    "Win rate over time": "समय के साथ जीत की दर",
+    "Faan per win over time": "समय के साथ हर जीत के फ़ान",
+    "Self-draw rate": "खुद खींचकर जीत की दर",
+    "Deal-in rate": "जीत देने की दर",
+    "Draws": "ड्रॉ",
+    "Average faan per win": "हर जीत के औसत फ़ान",
+    "Biggest unlimited hand": "बिना लिमिट का सबसे बड़ा हाथ",
+    "Streaks": "लगातार जीत",
+    "Current streak": "मौजूदा सिलसिला",
+    "Best streak": "सबसे अच्छा सिलसिला",
+    "Best full-game score": "पूरे गेम का सबसे अच्छा स्कोर",
+    "Statistics": "आँकड़े",
+    "1 day": "1 दिन",
+    "%d days": "%d दिन",
+    "Games finished": "पूरे किए गेम",
+    "Games won": "जीते गए गेम",
+    "Wins by hand pattern": "हाथ के पैटर्न के हिसाब से जीत",
+    "Wins by situation": "स्थिति के हिसाब से जीत",
+    "No hands in this range yet.": "इस अवधि में अभी कोई हाथ नहीं।",
+    "Against each strategy": "हर रणनीति के ख़िलाफ़",
+    "Hands per day": "हर दिन के हाथ",
+    "Hands per week": "हर हफ़्ते के हाथ",
+    "Day": "दिन",
+    "Count": "गिनती",
+    "From": "से",
+    "%.1f faan": "%.1f फ़ान",
+    "%d points": "%d अंक",
+    "Replay": "रीप्ले",
+    "your wins %d · theirs %d · dealt in %d": "आपकी जीत %d · उनकी %d · जीत दी %d",
+    "%d won": "%d जीते",
+    "%d deal-ins": "%d बार जीत दी",
+    "Loading…": "लोड हो रहा है…",
+    "On a discard": "फेंकी गई टाइल पर",
+    "Dealt in": "जीत दी",
+    "Another won": "किसी और की जीत",
+    "Drawn": "ड्रॉ",
+    "Limit hands": "लिमिट हाथ",
+    "Dealer stays": "डीलर बना रहा",
+    "Restarts": "फिर से शुरू",
+    "Outcome": "नतीजा",
+    "Pattern": "पैटर्न",
+    "Situation": "स्थिति",
+    "Date": "तारीख",
+    "Any": "कोई भी",
+    "Won": "जीते",
+    "This week": "इस हफ़्ते",
+    "All time": "अब तक",
+    "Last week": "पिछले हफ़्ते",
+    "Past month": "पिछला महीना",
+    "Past year": "पिछला साल",
+    "Delete": "मिटाएँ",
+    "Clear history": "इतिहास साफ़ करें",
+    "Opens the link": "लिंक खोलता है",
+    "Announcement dismissed.": "घोषणा हटा दी गई।",
+    "Tap for next.": "अगले के लिए टैप करें।",
+    "Tap to dismiss.": "हटाने के लिए टैप करें।",
+    "Next announcement": "अगली घोषणा",
+    "Previous announcement": "पिछली घोषणा",
+    "Announcement": "घोषणा",
+    "Open link": "लिंक खोलें",
+    "No hands match.": "कोई हाथ मेल नहीं खाता।",
+    "This hand's replay is not on this device.": "इस हाथ का रीप्ले इस डिवाइस पर नहीं है।",
+    "Share replay": "रीप्ले शेयर करें",
+    "Moves": "चालें",
+    "Seed": "सीड",
+    "Faan": "फ़ान",
+    "Winner": "विजेता",
+    "The replay view is coming in a later update. You can share the signed replay file and open it on the website.": "रीप्ले व्यू बाद के अपडेट में आएगा। आप साइन की हुई रीप्ले फ़ाइल शेयर करके वेबसाइट पर खोल सकते हैं।",
+    "Save": "सेव करें",
+    "Name": "नाम",
+    "Saved": "सेव किया गया",
+    "Load": "लोड करें",
+    "Rename": "नाम बदलें",
+    "No games yet. Finished games show up here.": "अभी कोई गेम नहीं। पूरे हुए गेम यहाँ दिखेंगे।",
+    "Your most recent 100 hands are saved automatically.": "आपके हाल के 100 हाथ अपने आप सेव होते हैं।",
+    "Older saves": "पुराने सेव",
+    "The other device's copy": "दूसरे डिवाइस की कॉपी",
+    "Load the other copy": "दूसरी कॉपी लोड करें",
+    "Keep this one": "यही रखें",
+    "Delete this saved game?": "यह सेव किया गया गेम मिटाएँ?",
+    "Sound": "आवाज़",
+    "Music and sound": "संगीत और आवाज़",
+    "Sound only": "सिर्फ़ आवाज़",
+    "Off": "बंद",
+    "On": "चालू",
+    "Theme": "थीम",
+    "Red": "लाल",
+    "Green": "हरा",
+    "Blue": "नीला",
+    "Coach strategy": "कोच की रणनीति",
+    "iCloud sync": "iCloud सिंक",
+    "Stats and leaderboard": "आँकड़े और लीडरबोर्ड",
+    "Privacy": "गोपनीयता",
+    "Share anonymous usage data": "गुमनाम इस्तेमाल का डेटा शेयर करें",
+    "Which buttons are used and how hands end, never your tiles or anything about you. Helps make the game better.": "कौन-से बटन इस्तेमाल होते हैं और हाथ कैसे खत्म होते हैं, आपकी टाइलें या आपके बारे में कुछ भी नहीं। इससे गेम बेहतर बनता है।",
+    "Credits": "आभार",
+    "App version": "ऐप वर्ज़न",
+    "Game version": "गेम वर्ज़न",
+    "Last update check": "आख़िरी बार अपडेट की जाँच",
+    "Never": "कभी नहीं",
+    "Models": "मॉडल",
+    "iCloud unavailable": "iCloud उपलब्ध नहीं",
+    "This build has no iCloud entitlement yet.": "इस बिल्ड में अभी iCloud की अनुमति नहीं है।",
+    "Off: everything stays on this device.": "बंद: सब कुछ इसी डिवाइस पर रहता है।",
+    "Synced": "सिंक हो गया",
+    "Waiting for the network": "नेटवर्क का इंतज़ार",
+    "Waiting to retry": "फिर से कोशिश का इंतज़ार",
+    "No iCloud account": "कोई iCloud अकाउंट नहीं",
+    "iCloud is full: downloads only": "iCloud भरा हुआ है: सिर्फ़ डाउनलोड",
+    "Checking…": "जाँच हो रही है…",
+    "Your iCloud data was deleted. Upload again?": "आपका iCloud डेटा मिटा दिया गया। फिर से अपलोड करें?",
+    "Upload again": "फिर से अपलोड करें",
+    "Sign in": "साइन इन करें",
+    "Open dashboard": "डैशबोर्ड खोलें",
+    "Signed in": "साइन इन है",
+    "Not signed in": "साइन इन नहीं है",
+    "Restricted on this device": "इस डिवाइस पर प्रतिबंधित",
+    "Unavailable": "उपलब्ध नहीं",
+    "Game Center did not answer.": "Game Center ने जवाब नहीं दिया।",
+    "No scores yet.": "अभी कोई स्कोर नहीं।",
+    "Sign in to Game Center to see the leaderboards.": "लीडरबोर्ड देखने के लिए Game Center में साइन इन करें।",
+    "See how your scores compare with other players. The boards cover your best game, most points, longest streak, and total wins, for this week or all time.": "देखें कि आपके स्कोर दूसरे खिलाड़ियों के मुकाबले कैसे हैं। बोर्ड में आपका सबसे अच्छा गेम, सबसे ज़्यादा अंक, सबसे लंबा सिलसिला और कुल जीत हैं, इस हफ़्ते के या अब तक के।",
+    "%d in a row": "लगातार %d",
+    "Best Game": "सबसे अच्छा गेम",
+    "Most Points": "सबसे ज़्यादा अंक",
+    "Win Streak": "जीत का सिलसिला",
+    "Total Wins": "कुल जीत",
+    "Achievements": "उपलब्धियाँ",
+    "Achievements and leaderboards. Off: nothing is sent.": "उपलब्धियाँ और लीडरबोर्ड। बंद: कुछ नहीं भेजा जाता।",
+    "Game data": "गेम डेटा",
+    "Gameplay": "गेमप्ले",
+    "About": "जानकारी",
+    "This game was started with other bot data.": "यह गेम दूसरे बॉट डेटा के साथ शुरू हुआ था।",
+    "Resuming replays the hand with today's bots, so it may not play out the same. Start a new game instead?": "जारी रखने पर हाथ आज के बॉट के साथ दोबारा चलेगा, इसलिए हो सकता है वैसा न खेला जाए। इसके बजाय नया गेम शुरू करें?",
+    "Resume anyway": "फिर भी जारी रखें",
+    "New game": "नया गेम",
+    "Show name": "नाम दिखाएँ",
+    "Lifts the tile": "टाइल उठाता है",
+    "Tap again to discard": "फेंकने के लिए फिर से टैप करें",
+    "Opens the results": "नतीजे खोलता है",
+    "Your seat wind": "आपकी सीट की हवा",
+    "Copies the hand's seed": "हाथ का सीड कॉपी करता है",
+    "Switches the language": "भाषा बदलता है",
+    "Pause": "रोकें",
+    "Previous": "पिछला",
+    "Speed": "रफ़्तार",
+    "%d faan · limit": "%d फ़ान · लिमिट",
+    "app %@": "ऐप %@",
+    ", ": ", ",
+    "Lucky Cat replay %@": "Lucky Cat रीप्ले %@",
+    "Sync failed": "सिंक नहीं हुआ",
+    "The hand stopped: %@": "हाथ रुक गया: %@",
+    "Game Developer": "गेम डेवलपर",
+    "Music": "संगीत",
+    "Jorge Yau Lee is a software engineer and mahjong instructor from New York City. He builds backend systems, frontend web applications, and mobile apps. He also designs and trains AI models. Jorge also loves designing and developing games and bringing people together. He cares a lot about perfecting the user experience.": "Jorge Yau Lee न्यूयॉर्क सिटी के एक सॉफ़्टवेयर इंजीनियर और माहजोंग प्रशिक्षक हैं। वे बैकएंड सिस्टम, फ़्रंटएंड वेब ऐप्लिकेशन और मोबाइल ऐप बनाते हैं। वे AI मॉडल डिज़ाइन और ट्रेन भी करते हैं। Jorge को गेम डिज़ाइन और डेवलप करना और लोगों को साथ लाना भी बहुत पसंद है। उन्हें यूज़र अनुभव को बेहतरीन बनाने की बहुत परवाह है।",
+    "Lucky Cat Mahjong is here to help anyone learn and enjoy Hong Kong mahjong. You play a full game against three computer players, with a coach that suggests moves as you go and a short lesson to start you off. The app is free and works offline.": "Lucky Cat Mahjong इसलिए है ताकि कोई भी हांगकांग माहजोंग सीख सके और उसका मज़ा ले सके। आप तीन कंप्यूटर खिलाड़ियों के ख़िलाफ़ पूरा गेम खेलते हैं, साथ में एक कोच जो खेलते-खेलते चालें सुझाता है और शुरुआत के लिए एक छोटा पाठ। ऐप मुफ़्त है और ऑफ़लाइन चलता है।",
+    "Come to one of our in-person events, where we collaborate with local businesses to create unique and memorable mahjong pop-up experiences.": "हमारे किसी आमने-सामने के इवेंट में आइए, जहाँ हम स्थानीय व्यवसायों के साथ मिलकर अनोखे और यादगार माहजोंग पॉप-अप अनुभव बनाते हैं।",
+    "“Some of the strongest connections are built one tile at a time.” — Jorge, Founder of Lucky Cat": "“सबसे मज़बूत रिश्ते एक-एक टाइल से बनते हैं।” — Jorge, Lucky Cat के संस्थापक",
+    "About Lucky Cat Mahjong": "Lucky Cat Mahjong के बारे में",
+    "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0.": "संगीत: Kevin MacLeod (incompetech.com), Creative Commons: By Attribution 4.0 लाइसेंस के तहत।"
+  }
+}
