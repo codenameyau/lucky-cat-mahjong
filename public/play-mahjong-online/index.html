@@ -32,8 +32,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
-  <link rel="stylesheet" href="/css/play.06e5754b65.css">
+  <link rel="stylesheet" href="/css/styles.da06786f5f.css">
+  <link rel="stylesheet" href="/css/play.966df672ef.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-9b319dec37.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-e1b6c0fed1.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page">
@@ -90,24 +90,26 @@
       <div class="online-top">
         <div class="online-top-start">
           <a id="online-back" href="/play-mahjong/" class="online-back" data-evt="online_back_click" data-loc="online_header"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span>Back</span></a>
+        </div>
+        <div class="online-top-end">
           <span class="online-lang-wrap">
             <button type="button" id="online-lang" class="online-account-link online-lang" aria-haspopup="menu" aria-expanded="false" aria-controls="online-lang-menu" hidden><span class="visually-hidden">Language</span><span id="online-lang-flag" class="online-lang-flag" aria-hidden="true"></span><span id="online-lang-label" class="online-lang-label"></span></button>
             <span id="online-lang-menu" class="lang-menu online-lang-menu" role="menu" aria-label="Language" hidden></span>
           </span>
+          <nav id="online-account" class="online-account" aria-label="Your account" hidden>
+            <a id="online-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-account-link" data-evt="online_account_click" data-loc="online_header">Log in</a>
+            <a id="online-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-account-link is-gold" data-evt="online_account_click" data-loc="online_header">Sign up</a>
+            <a id="online-friends-link" href="/account/friends/" class="online-account-link" data-evt="online_account_click" data-loc="online_header_friends" hidden>Friends</a>
+            <a id="online-profile" href="/account/" class="online-account-link is-me" data-evt="online_account_click" data-loc="online_header" hidden></a>
+            <a id="online-unverified" href="/account/" class="online-account-link is-warn" hidden>Unverified</a>
+          </nav>
         </div>
-        <nav id="online-account" class="online-account" aria-label="Your account" hidden>
-          <a id="online-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-account-link" data-evt="online_account_click" data-loc="online_header">Log in</a>
-          <a id="online-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-account-link is-gold" data-evt="online_account_click" data-loc="online_header">Sign up</a>
-          <a id="online-profile" href="/account/" class="online-account-link is-me" data-evt="online_account_click" data-loc="online_header" hidden></a>
-          <a id="online-unverified" href="/account/" class="online-account-link is-warn" hidden>Unverified</a>
-        </nav>
       </div>
       <header class="online-head">
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
-        <h1 class="online-title">Play mahjong online <span class="online-tag online-beta">Beta</span></h1>
-        <p id="online-live" class="online-live" data-online-live hidden></p>
-        <div id="online-friends-slot" class="online-friends-slot" hidden>
-          <button type="button" id="online-friends" class="online-btn online-friends" aria-haspopup="dialog" aria-controls="friends-sheet" hidden>Friends: 0 online</button>
+        <h1 class="online-title">Play mahjong online</h1>
+        <div class="online-counts">
+          <p id="online-live" class="online-live" data-online-live hidden></p>
         </div>
       </header>
       <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
@@ -135,22 +137,25 @@
         <button type="button" id="online-invited-guest" class="online-btn" hidden>Join as a guest</button>
         <button type="button" id="online-invited-lobby" class="online-btn online-invited-lobby">Back to the lobby</button>
       </section>
-      <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title" hidden>
-        <h2 id="online-quick-title" class="online-mode-title">Quick Play</h2>
-        <p id="online-me" class="online-me" hidden></p>
+      <section id="online-settings" class="online-mode online-settings" aria-labelledby="online-settings-title" hidden>
+        <h2 id="online-settings-title" class="online-mode-title">Settings</h2>
         <fieldset id="online-speeds" class="online-speeds">
           <legend class="visually-hidden">Table speed</legend>
           <label class="online-speed"><input type="radio" name="online-speed" value="blitz"><span class="online-speed-name">Blitz</span><span class="online-speed-time">10s per move</span></label>
           <label class="online-speed"><input type="radio" name="online-speed" value="fast" checked><span class="online-speed-name">Fast</span><span class="online-speed-time">30s per move</span></label>
           <label class="online-speed"><input type="radio" name="online-speed" value="normal"><span class="online-speed-name">Normal</span><span class="online-speed-time">60s per move</span></label>
         </fieldset>
+      </section>
+      <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title" hidden>
+        <h2 id="online-quick-title" class="online-mode-title">Quick Play</h2>
+        <p id="online-me" class="online-me" hidden></p>
         <button type="button" id="online-play" class="online-btn online-btn-gold online-play">Play now</button>
         <div id="online-queue" class="online-queue" role="status" aria-live="polite" hidden>
           <span class="online-spinner" aria-hidden="true"></span>
           <p id="online-queue-text" class="online-queue-text">Finding players...</p>
           <p id="online-fill" class="online-fill"></p>
           <div id="online-alone" class="online-alone" hidden>
-            <p class="online-mode-note">Nobody near your rating is free right now.</p>
+            <p class="online-mode-note">Nobody else is free for ranked play right now.</p>
             <div class="online-row">
               <button type="button" id="online-alone-wait" class="online-btn">Keep waiting</button>
               <button type="button" id="online-alone-quick" class="online-btn online-btn-gold">Play Quick Play</button>
@@ -161,26 +166,18 @@
       </section>
       <div id="online-more" class="online-more" hidden>
         <section id="online-ranked" class="online-mode online-ranked" aria-labelledby="online-ranked-title">
-          <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>
-          <p id="online-ranked-note" class="online-mode-note">Play for a rating. Needs an account.</p>
-          <p id="online-ranked-rating" class="online-ranked-rating" hidden></p>
-          <p id="online-ranked-settling" class="online-mode-note online-ranked-settling" hidden>A rating with ? is still settling: it's sure after 10 rated hands.</p>
+          <div class="online-mode-head">
+            <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>
+            <p id="online-ranked-rating" class="online-ranked-rating" hidden></p>
+          </div>
+          <p class="online-mode-note"><span id="online-ranked-note">Play all four rounds for a rating. Needs an account.</span> <span id="online-ranked-leave">Leaving a ranked game counts as a loss.</span></p>
           <button type="button" id="online-ranked-play" class="online-btn online-btn-gold" aria-describedby="online-ranked-leave">Play Ranked</button>
-          <p id="online-ranked-leave" class="online-mode-note online-ranked-leave">Leaving a ranked game counts as a loss.</p>
         </section>
         <section id="online-private" class="online-mode online-private" aria-labelledby="online-private-title">
           <div class="online-mode-head">
             <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
-            <span class="online-speed-wrap">
-              <button type="button" id="online-private-speed" class="online-btn online-speed-pick" aria-haspopup="menu" aria-expanded="false" aria-controls="online-private-speed-menu"><span class="visually-hidden">Table speed</span><span id="online-private-speed-label" class="online-speed-pick-label"></span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
-              <span id="online-private-speed-menu" class="lang-menu online-speed-menu" role="menu" aria-label="Table speed" hidden>
-                <button type="button" id="online-private-speed-blitz" class="online-speed-row" role="menuitemradio" aria-checked="false"><span class="online-speed-row-name">Blitz</span><span class="online-speed-row-time">10s per move</span></button>
-                <button type="button" id="online-private-speed-fast" class="online-speed-row" role="menuitemradio" aria-checked="true"><span class="online-speed-row-name">Fast</span><span class="online-speed-row-time">30s per move</span></button>
-                <button type="button" id="online-private-speed-normal" class="online-speed-row" role="menuitemradio" aria-checked="false"><span class="online-speed-row-name">Normal</span><span class="online-speed-row-time">60s per move</span></button>
-              </span>
-            </span>
           </div>
-          <p class="online-mode-note">Invite your friends and play in a private table.</p>
+          <p class="online-mode-note">Play in a private table with friends.</p>
           <form id="online-private-form" class="online-private-row" novalidate>
             <button type="button" id="online-private-create" class="online-btn">Create a table</button>
             <div class="online-row online-private-join">
@@ -327,7 +324,7 @@
         <button type="button" class="rules-sheet-close" aria-label="Close without blocking">Close</button>
       </header>
       <p id="block-who" class="rules-sheet-intro block-who"></p>
-      <p id="block-what" class="block-what">You won't be seated with them in Quick Play or Ranked, and neither of you can join the other's private tables. If you're friends, you won't be any more. They aren't told. You can unblock them from your account page.</p>
+      <p id="block-what" class="block-what">You won't be seated with them in Quick Play or Ranked, and neither of you can join the other's private tables. If you're friends, you won't be any more. You can unblock them from your account page.</p>
       <div class="online-row report-actions">
         <button type="button" id="block-cancel" class="online-btn">Cancel</button>
         <button type="button" id="block-confirm" class="online-btn online-btn-gold">Block</button>

@@ -2,6 +2,14 @@
 <html lang="en-US">
 <head>
   <meta charset="UTF-8">
+  <script>
+    // A player's profile, /account/player/<account id>: the site is static, so its page is
+    // opened with the id, and it puts this address back (js/account-pages.js).
+    (function () {
+      var m = /^\/account\/player\/([0-9a-fA-F-]{36})\/?$/.exec(location.pathname);
+      if (m) location.replace("/account/player/?id=" + m[1] + location.hash);
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Page not found | Lucky Cat Mahjong</title>
   <meta name="description" content="This page isn't on the table. Head back to Lucky Cat Mahjong.">
@@ -15,7 +23,7 @@
   <link rel="preload" as="image" href="/assets/logo.webp" type="image/webp" fetchpriority="high">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
+  <link rel="stylesheet" href="/css/styles.da06786f5f.css">
   <link rel="stylesheet" href="/css/404.4c422f3c45.css">
 </head>
 <body class="page-404">
@@ -81,7 +89,7 @@
       </a>
     </div>
   </main>
-  <script src="/js/bundle-91ddb41de5.js" defer></script>
+  <script src="/js/bundle-1d960d1f17.js" defer></script>
   <script>
     (function () {
       var tiles = document.querySelectorAll(".not-found-tile");

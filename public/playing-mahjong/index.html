@@ -33,8 +33,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
-  <link rel="stylesheet" href="/css/play.06e5754b65.css">
+  <link rel="stylesheet" href="/css/styles.da06786f5f.css">
+  <link rel="stylesheet" href="/css/play.966df672ef.css">
   <script>
     // The table covers the page from the first paint.
     document.documentElement.classList.add("is-playing");
@@ -85,13 +85,13 @@
       }
     }
   </script>
-  <script src="/js/bundle-266431b8cb.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-e07c13b872.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <div id="play-stage" class="play-stage">
     <canvas id="play-canvas" class="play-canvas" tabindex="0" role="application" aria-label="Mahjong table. With the coach on, a panel beside your hand, headed Strategies, shows the tile each strategy would discard, and what it would chow, pung, kong, or pass. Feedback shows the tile each strategy would have discarded after you throw one. Both panels hide when the coach is off. Click one to make it the coach. Pick a tile with the arrow keys, Enter to discard, Escape for the menu."></canvas>
     <p id="play-live" class="visually-hidden" aria-live="polite"></p>
-    <canvas id="playback-canvas" class="play-canvas" tabindex="0" role="application" hidden aria-label="Mahjong replay. A replay saved from your wind opens on its own. Upload, in the center, reads a JSON replay file. Command+V or Ctrl+V pastes one too. Strategies, Rules, and Sound sit at the top right. The hand then plays through the moves in that file. A panel under the coach column, headed Strategies, shows the tile each strategy would discard. Click one to make it the coach. The coach on the right is titled Coach and that strategy, and comments on your moves. Space pauses. Left and right arrows step one move. Drag the bar to a move. Back returns to the game. Escape clears the hand."></canvas>
+    <canvas id="playback-canvas" class="play-canvas" tabindex="0" role="application" hidden aria-label="Mahjong replay. A replay saved from your wind opens on its own. Saved replays, in the center, lists your recent hands. Strategies, Rules, and Sound sit at the top right. The hand then plays through its moves. A panel under the coach column, headed Strategies, shows the tile each strategy would discard. Click one to make it the coach. The coach on the right is titled Coach and that strategy, and comments on your moves. Space pauses. Left and right arrows step one move. Drag the bar to a move. Back returns to the game. Escape clears the hand."></canvas>
     <p id="playback-live" class="visually-hidden" aria-live="polite"></p>
     <section id="replay-notes-panel" class="rn rn-panel" aria-label="Notes" hidden>
       <header class="rn-head"><h2 class="rn-title-row"><span class="rn-title">Coach</span><span class="rn-tier" hidden></span></h2></header>
@@ -125,12 +125,9 @@
           <h2 id="playbacks-sheet-title">Saved replays</h2>
           <button type="button" class="rules-sheet-close" aria-label="Close Saved replays">Close</button>
         </header>
-        <p class="rules-sheet-intro">Your three most recent finished hands and your last upload are saved.</p>
+        <p class="rules-sheet-intro">Your five most recent finished hands are saved.</p>
         <h3 class="playbacks-heading">Recent hands</h3>
         <ul id="playbacks-recent" class="playbacks-list"></ul>
-        <h3 class="playbacks-heading">Uploaded</h3>
-        <ul id="playbacks-uploaded" class="playbacks-list"></ul>
-        <button type="button" id="playbacks-upload" class="playbacks-upload">Upload replay</button>
       </div>
     </dialog>
     <dialog id="coach-notes-sheet" class="rules-sheet coach-notes-sheet" aria-labelledby="coach-notes-title">
@@ -141,16 +138,6 @@
         </header>
         <div class="rn-body"></div>
         <div class="rn-strategies" role="group" aria-label="Strategy"></div>
-      </div>
-    </dialog>
-    <dialog id="upload-error-sheet" class="rules-sheet upload-error-sheet" role="alertdialog" aria-labelledby="upload-error-title" aria-describedby="upload-error-why">
-      <div class="rules-sheet-inner">
-        <header class="rules-sheet-head">
-          <h2 id="upload-error-title">Upload failed</h2>
-          <button type="button" class="rules-sheet-close" aria-label="Close">Close</button>
-        </header>
-        <p id="upload-error-lead" class="upload-error-lead">This replay could not be uploaded.</p>
-        <p id="upload-error-why" class="rules-sheet-intro"></p>
       </div>
     </dialog>
     <dialog id="coach-settings-sheet" class="rules-sheet coach-settings-sheet" aria-labelledby="coach-settings-title">

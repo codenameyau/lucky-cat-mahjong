@@ -12,9 +12,9 @@
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
-  <link rel="stylesheet" href="/css/play.06e5754b65.css">
-  <link rel="stylesheet" href="/css/account.06a3225c3f.css">
+  <link rel="stylesheet" href="/css/styles.da06786f5f.css">
+  <link rel="stylesheet" href="/css/play.966df672ef.css">
+  <link rel="stylesheet" href="/css/account.a24891711c.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="onboarding">
@@ -40,14 +40,25 @@
       <div id="account-body" hidden>
         <form id="onboarding-form" class="account-form" novalidate>
           <div class="account-field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="realName" type="text" dir="auto" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="200" required>
+          </div>
+          <div class="account-field">
+            <label for="f-gender">Gender</label>
+            <div class="combo">
+              <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
+              <ul id="f-gender-list" class="combo-list" hidden></ul>
+            </div>
+          </div>
+          <div class="account-field">
             <label for="f-country">Country</label>
             <div class="combo">
               <input id="f-country" name="country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required aria-describedby="f-country-hint">
               <ul id="f-country-list" class="combo-list" hidden></ul>
             </div>
-            <p id="f-country-hint" class="account-hint">Accounts aren't offered in Europe yet.</p>
+            <p id="f-country-hint" class="account-hint">Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet.</p>
           </div>
-          <div class="account-pair">
+          <div class="account-pair account-pair-place">
             <div class="account-field">
               <label for="f-city">City</label>
               <div class="combo">
@@ -60,20 +71,12 @@
               <input id="f-postal" name="postalCode" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="16">
             </div>
           </div>
-          <div class="account-field">
-            <label for="f-gender">Gender (optional)</label>
-            <div class="combo">
-              <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
-              <ul id="f-gender-list" class="combo-list" hidden></ul>
-            </div>
-          </div>
-          <p class="account-hint">You choose in your account whether your profile shows your city and gender.</p>
           <button type="submit" class="online-btn online-btn-gold account-submit">Done</button>
         </form>
       </div>
       <p id="account-status" class="account-status" role="alert"></p>
     </div>
   </main>
-  <script src="/js/bundle-de8d6e919a.js" defer></script>
+  <script src="/js/bundle-8baf5d14d2.js" defer></script>
 </body>
 </html>

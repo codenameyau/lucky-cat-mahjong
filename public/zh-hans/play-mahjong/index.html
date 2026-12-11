@@ -54,13 +54,19 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
-  <link rel="stylesheet" href="/css/play.06e5754b65.css">
+  <link rel="stylesheet" href="/css/styles.da06786f5f.css">
+  <link rel="stylesheet" href="/css/play.966df672ef.css">
   <script>
     // Class the first paint. The form's default is Practice and a red Start,
     // and a script after the buttons is already too late to stop that flash.
     (function () {
       var root = document.documentElement;
+      // Online is offered on a development address, and on the live site once
+      // js/online-config.js's PRODUCTION_ONLINE_LINK is true (keep the two the
+      // same: js/play-page.test.js checks). Its option is there from the first
+      // paint, turned off until the lobby answers, so nothing moves.
+      var onlineLink = false;
+      if (onlineLink || /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|0\.0\.0\.0|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local|.+\.localhost|.+\.test)$/i.test(location.hostname)) root.classList.add("play-online-on");
       var mode = "practice";
       var hasSave = false;
       try {
@@ -80,7 +86,7 @@
       } catch (e) {}
       root.classList.add("play-mode-" + mode);
       // play-has-save: there's a saved game in the selected mode, so Resume
-      // game is the button; otherwise it's New Game.
+      // game is the button; otherwise it's New game.
       if (hasSave) root.classList.add("play-has-save");
     })();
   </script>
@@ -117,7 +123,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-0c8ec27754.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-8120396dd9.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,7 +167,7 @@
     }
   }
   </script>
-  <script>window.LCM_WORDS = {"New Game":"新一场","1 player online":"1 位玩家在线","{n} players online":"{n} 位玩家在线","Play mahjong online (beta)":"在线玩麻将（测试版）"};</script>
+  <script>window.LCM_WORDS = {"Play online":"在线对局","New game":"新一场","1 player online":"1 位玩家在线","{n} players online":"{n} 位玩家在线"};</script>
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -194,28 +200,32 @@
       <div class="play-hero-copy">
         <p class="play-eyebrow">免费香港麻将</p>
         <h1 id="play-title" class="play-title">打麻将</h1>
-        <p class="play-lead">点一下就开始你的第一局。</p>
         <ul class="play-perks">
           <li>AI 教练</li>
           <li>完整算番</li>
           <li>分析牌局</li>
         </ul>
 
-        <form id="play-settings" class="play-form">
+        <form id="play-settings" class="play-form" autocomplete="off">
           <fieldset class="play-field">
             <legend>游戏模式</legend>
             <div class="play-options">
               <label class="play-option">
                 <input type="radio" name="mode" value="practice" checked>
-                <span><strong>练习</strong><small>不计分，不用赔。尽管打，看看每局牌有几番。</small></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="18" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg><span class="play-option-words"><strong>练习</strong><small>不用赔。跟着教练轻松玩。</small></span></span>
               </label>
               <label class="play-option">
                 <input type="radio" name="mode" value="payout">
-                <span><strong>完整一场</strong><small>打满四圈，每人2,000分起步。最后分数最多的人赢。</small></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v4.5a5 5 0 0 1-10 0z"/><path d="M7 6H4.5v1a3 3 0 0 0 3 3M17 6h2.5v1a3 3 0 0 1-3 3"/><path d="M12 13.5V17M9.5 17h5M8 20.5h8"/></svg><span class="play-option-words"><strong>完整一场</strong><small>跟着教练打满 4 圈。最后点数最多的人获胜。</small></span></span>
+              </label>
+              <label class="play-option play-option-online is-connecting" data-online-link>
+                <input type="radio" name="mode" value="online" disabled>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><span class="play-option-words"><strong>在线</strong><small>与真人和好友在线对战。</small></span></span>
               </label>
             </div>
-            <p class="play-mode-note" data-mode="practice">不计分，不用赔。尽管打，看看每局牌有几番。</p>
-            <p class="play-mode-note" data-mode="payout">打满四圈。每人2,000分起步，分数最多的人赢。</p>
+            <p class="play-mode-note" data-mode="practice">不用赔。跟着教练轻松玩。</p>
+            <p class="play-mode-note" data-mode="payout">跟着教练打满 4 圈。最后点数最多的人获胜。</p>
+            <div class="play-mode-note" data-mode="online"><p>与真人和好友在线对战。</p></div>
           </fieldset>
 
           <div class="play-actions">
@@ -239,7 +249,7 @@
               if (radio) radio.checked = true;
             }
             // Two buttons: Resume game when there's a saved game in the selected
-            // mode, else New Game (red), and Learn to play (white).
+            // mode, else New game (red), and Learn to play (white).
             var picked = form.querySelector("input[name=\"mode\"]:checked");
             var save = read(picked && picked.value === "payout" ? "lcm-play-autosave-full" : "lcm-play-autosave-practice");
             var here = !!(save && save.payload && save.payload.game);
@@ -251,7 +261,6 @@
             if (learn) { learn.hidden = false; learn.classList.add("btn-white"); learn.classList.remove("btn-primary"); }
           })();
         </script>
-        <p class="play-online" data-online-link hidden><a data-evt="play_online_click" data-loc="play_hero" data-online-link-text></a><span class="play-online-live" data-online-live hidden></span></p>
         <p class="play-note">为手机设计，用电脑玩最好。游戏自动保存，没网也能玩。</p>
       </div>
     </section>

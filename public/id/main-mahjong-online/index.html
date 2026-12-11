@@ -54,13 +54,19 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
-  <link rel="stylesheet" href="/css/styles.60680dbf35.css">
-  <link rel="stylesheet" href="/css/play.06e5754b65.css">
+  <link rel="stylesheet" href="/css/styles.da06786f5f.css">
+  <link rel="stylesheet" href="/css/play.966df672ef.css">
   <script>
     // Class the first paint. The form's default is Practice and a red Start,
     // and a script after the buttons is already too late to stop that flash.
     (function () {
       var root = document.documentElement;
+      // Online is offered on a development address, and on the live site once
+      // js/online-config.js's PRODUCTION_ONLINE_LINK is true (keep the two the
+      // same: js/play-page.test.js checks). Its option is there from the first
+      // paint, turned off until the lobby answers, so nothing moves.
+      var onlineLink = false;
+      if (onlineLink || /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|0\.0\.0\.0|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local|.+\.localhost|.+\.test)$/i.test(location.hostname)) root.classList.add("play-online-on");
       var mode = "practice";
       var hasSave = false;
       try {
@@ -80,7 +86,7 @@
       } catch (e) {}
       root.classList.add("play-mode-" + mode);
       // play-has-save: there's a saved game in the selected mode, so Resume
-      // game is the button; otherwise it's New Game.
+      // game is the button; otherwise it's New game.
       if (hasSave) root.classList.add("play-has-save");
     })();
   </script>
@@ -117,7 +123,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-0c8ec27754.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-8120396dd9.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -161,7 +167,7 @@
     }
   }
   </script>
-  <script>window.LCM_WORDS = {"New Game":"Permainan Baru","1 player online":"1 pemain online","{n} players online":"{n} pemain online","Play mahjong online (beta)":"Main mahjong online (beta)"};</script>
+  <script>window.LCM_WORDS = {"Play online":"Main online","New game":"Permainan Baru","1 player online":"1 pemain online","{n} players online":"{n} pemain online"};</script>
 </head>
 <body>
   <header class="site-header" id="site-header">
@@ -194,28 +200,32 @@
       <div class="play-hero-copy">
         <p class="play-eyebrow">Mahjong Hong Kong Gratis</p>
         <h1 id="play-title" class="play-title">Main Mahjong</h1>
-        <p class="play-lead">Tangan pertama Anda tinggal satu ketukan lagi.</p>
         <ul class="play-perks">
           <li>Pelatih AI</li>
           <li>Poin Lengkap</li>
           <li>Analisis Permainan</li>
         </ul>
 
-        <form id="play-settings" class="play-form">
+        <form id="play-settings" class="play-form" autocomplete="off">
           <fieldset class="play-field">
             <legend>Mode permainan</legend>
             <div class="play-options">
               <label class="play-option">
                 <input type="radio" name="mode" value="practice" checked>
-                <span><strong>Latihan</strong><small>Tanpa poin atau pembayaran. Main saja dan lihat faan setiap tangan.</small></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="6" y="3" width="12" height="18" rx="2.5"/><circle cx="12" cy="12" r="2.6"/></svg><span class="play-option-words"><strong>Latihan</strong><small>Tanpa pembayaran. Main santai bersama pelatih.</small></span></span>
               </label>
               <label class="play-option">
                 <input type="radio" name="mode" value="payout">
-                <span><strong>Permainan penuh</strong><small>Mainkan keempat putaran. Setiap pemain mulai dengan 2.000 poin. Poin terbanyak di akhir yang menang.</small></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v4.5a5 5 0 0 1-10 0z"/><path d="M7 6H4.5v1a3 3 0 0 0 3 3M17 6h2.5v1a3 3 0 0 1-3 3"/><path d="M12 13.5V17M9.5 17h5M8 20.5h8"/></svg><span class="play-option-words"><strong>Permainan penuh</strong><small>Mainkan keempat ronde bersama pelatih. Poin terbanyak di akhir menang.</small></span></span>
+              </label>
+              <label class="play-option play-option-online is-connecting" data-online-link>
+                <input type="radio" name="mode" value="online" disabled>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><span class="play-option-words"><strong>Online</strong><small>Main online dengan orang sungguhan dan teman.</small></span></span>
               </label>
             </div>
-            <p class="play-mode-note" data-mode="practice">Tanpa poin atau pembayaran. Main saja dan lihat faan setiap tangan.</p>
-            <p class="play-mode-note" data-mode="payout">Mainkan keempat putaran. Setiap pemain mulai dengan 2.000 poin, dan poin terbanyak yang menang.</p>
+            <p class="play-mode-note" data-mode="practice">Tanpa pembayaran. Main santai bersama pelatih.</p>
+            <p class="play-mode-note" data-mode="payout">Mainkan keempat ronde bersama pelatih. Poin terbanyak di akhir menang.</p>
+            <div class="play-mode-note" data-mode="online"><p>Main online dengan orang sungguhan dan teman.</p></div>
           </fieldset>
 
           <div class="play-actions">
@@ -239,7 +249,7 @@
               if (radio) radio.checked = true;
             }
             // Two buttons: Resume game when there's a saved game in the selected
-            // mode, else New Game (red), and Learn to play (white).
+            // mode, else New game (red), and Learn to play (white).
             var picked = form.querySelector("input[name=\"mode\"]:checked");
             var save = read(picked && picked.value === "payout" ? "lcm-play-autosave-full" : "lcm-play-autosave-practice");
             var here = !!(save && save.payload && save.payload.game);
@@ -251,7 +261,6 @@
             if (learn) { learn.hidden = false; learn.classList.add("btn-white"); learn.classList.remove("btn-primary"); }
           })();
         </script>
-        <p class="play-online" data-online-link hidden><a data-evt="play_online_click" data-loc="play_hero" data-online-link-text></a><span class="play-online-live" data-online-live hidden></span></p>
         <p class="play-note">Dibuat untuk ponsel dan paling nyaman di komputer. Permainan Anda tersimpan sendiri dan bisa dimainkan offline.</p>
       </div>
     </section>
