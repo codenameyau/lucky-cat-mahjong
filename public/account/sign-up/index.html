@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.82621b7700.css">
-  <link rel="stylesheet" href="/css/play.744db738f8.css">
-  <link rel="stylesheet" href="/css/account.a24891711c.css">
+  <link rel="stylesheet" href="/css/play.0f12f81c8c.css">
+  <link rel="stylesheet" href="/css/account.9dbbe8bb7f.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="sign-up">
@@ -26,7 +26,7 @@
       <div class="account-head">
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
         <h1 class="online-title">Sign up</h1>
-        <p class="online-lead">Sign up to play mahjong online for free.</p>
+        <p class="online-lead">Create an account to play mahjong online</p>
       </div>
       <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
       <p id="account-signed-in" class="account-alt" hidden><span>You're logged in.</span> <a href="/account/">Your account</a></p>
@@ -42,9 +42,11 @@
             <p id="f-email-hint" class="account-hint"></p>
           </div>
           <div class="account-field">
-            <label for="f-password">Password</label>
+            <div class="account-field-head">
+              <label for="f-password">Password</label>
+              <p id="f-password-hint" class="account-hint" data-min-hint>At least 10 characters</p>
+            </div>
             <input id="f-password" name="password" type="password" autocomplete="new-password" maxlength="128" required aria-describedby="f-password-hint">
-            <p id="f-password-hint" class="account-hint" data-min-hint>At least 10 characters.</p>
           </div>
           <div class="account-field">
             <label for="f-username">Username</label>
@@ -52,14 +54,16 @@
             <p id="f-username-check" class="account-hint" aria-live="polite"></p>
           </div>
           <div class="account-field">
-            <label for="f-birth">Date of birth</label>
+            <div class="account-field-head">
+              <label for="f-birth">Date of birth</label>
+              <p id="f-birth-hint" class="account-hint">Cannot be changed later</p>
+            </div>
             <input id="f-birth" name="dateOfBirth" type="date" min="1900-01-01" required aria-describedby="f-birth-hint">
-            <p id="f-birth-hint" class="account-hint">Accounts are for players 13 or older.</p>
           </div>
           <div class="account-trap" aria-hidden="true">
             <input id="f-trap" name="lcm-hp-field" type="text" tabindex="-1" autocomplete="off" data-1p-ignore data-lpignore="true" data-bwignore data-form-type="other">
           </div>
-          <label class="account-check account-terms"><input id="f-terms" name="terms" type="checkbox" required> <span data-sentence="I'm 13 or older, and I accept the {terms} and {privacy}."><a href="/terms-and-conditions/" target="_blank" rel="noopener" data-slot="terms">terms &amp; conditions</a> <a href="/privacy-policy/" target="_blank" rel="noopener" data-slot="privacy">privacy policy</a></span></label>
+          <label class="account-check account-terms"><input id="f-terms" name="terms" type="checkbox" required> <span data-sentence="I accept the {terms} and {privacy}."><a href="/terms-and-conditions/" target="_blank" rel="noopener" data-slot="terms">terms &amp; conditions</a> <a href="/privacy-policy/" target="_blank" rel="noopener" data-slot="privacy">privacy policy</a></span></label>
           <div id="f-turnstile" class="account-turnstile" hidden></div>
           <button type="submit" class="online-btn online-btn-gold account-submit">Sign up</button>
           <p id="account-status" class="account-status" role="alert"></p>
@@ -68,6 +72,6 @@
       </div>
     </div>
   </main>
-  <script src="/js/bundle-1508464e36.js" defer></script>
+  <script src="/js/bundle-9fa347a03f.js" defer></script>
 </body>
 </html>

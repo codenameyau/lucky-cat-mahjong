@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.82621b7700.css">
-  <link rel="stylesheet" href="/css/play.744db738f8.css">
-  <link rel="stylesheet" href="/css/account.a24891711c.css">
+  <link rel="stylesheet" href="/css/play.0f12f81c8c.css">
+  <link rel="stylesheet" href="/css/account.9dbbe8bb7f.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="onboarding">
@@ -40,23 +40,25 @@
       <div id="account-body" hidden>
         <form id="onboarding-form" class="account-form" novalidate>
           <div class="account-field">
-            <label for="f-name">Your name</label>
+            <label for="f-name">Full name</label>
             <input id="f-name" name="realName" type="text" dir="auto" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="200" required>
           </div>
           <div class="account-field">
             <label for="f-gender">Gender</label>
             <div class="combo">
-              <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
+              <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false" required>
               <ul id="f-gender-list" class="combo-list" hidden></ul>
             </div>
           </div>
           <div class="account-field">
-            <label for="f-country">Country</label>
+            <div class="account-field-head">
+              <label for="f-country">Country</label>
+              <p id="f-country-hint" class="account-hint">Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet</p>
+            </div>
             <div class="combo">
               <input id="f-country" name="country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required aria-describedby="f-country-hint">
               <ul id="f-country-list" class="combo-list" hidden></ul>
             </div>
-            <p id="f-country-hint" class="account-hint">Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet.</p>
           </div>
           <div class="account-pair account-pair-place">
             <div class="account-field">
@@ -77,6 +79,6 @@
       <p id="account-status" class="account-status" role="alert"></p>
     </div>
   </main>
-  <script src="/js/bundle-ae03b4c911.js" defer></script>
+  <script src="/js/bundle-626442b295.js" defer></script>
 </body>
 </html>

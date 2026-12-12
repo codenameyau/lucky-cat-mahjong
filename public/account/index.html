@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.82621b7700.css">
-  <link rel="stylesheet" href="/css/play.744db738f8.css">
-  <link rel="stylesheet" href="/css/account.a24891711c.css">
+  <link rel="stylesheet" href="/css/play.0f12f81c8c.css">
+  <link rel="stylesheet" href="/css/account.9dbbe8bb7f.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="profile">
@@ -48,16 +48,16 @@
               <a id="link-player" href="/account/player/" class="account-disclosure">View profile</a>
             </div>
             <dl class="account-facts">
-              <dt>Date of birth</dt><dd><span id="v-birth"></span> <button type="button" id="show-age" class="account-badge" aria-pressed="false" title="When it's visible, other players see your age, not your date of birth." disabled>Hidden</button></dd>
+              <dt>Date of birth</dt><dd><span id="v-birth"></span> <button type="button" id="show-age" class="account-badge" aria-pressed="false" title="When it's visible, your friends see your age, not your date of birth." disabled>Hidden</button></dd>
             </dl>
             <form id="details-form" class="account-form" novalidate>
               <div class="account-field">
-                <label for="f-name">Your name</label>
+                <label for="f-name">Full name</label>
                 <input id="f-name" name="realName" type="text" dir="auto" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="200">
               </div>
               <div class="account-field">
                 <label for="f-instagram">Instagram <span class="account-optional">(optional)</span></label>
-                <input id="f-instagram" name="instagram" type="text" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" placeholder="@username">
+                <input id="f-instagram" name="instagram" type="text" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" placeholder="username">
               </div>
               <div class="account-field">
                 <label for="f-country">Country</label>
@@ -193,7 +193,7 @@
 
           <section id="friends-settings" class="account-section" aria-labelledby="h-friends" hidden>
             <h2 id="h-friends">Friends and profile</h2>
-            <p class="account-hint">Other players see only your profile: your username, country and online game statistics, and, if you're 18 or older, your name, Instagram, city and gender if you gave them.</p>
+            <p class="account-hint">Everyone sees your username, avatar, country, join date, friend count, ratings and, if you're 18 or older, city. Friends also see your age (if shown) and, if you're 18 or older, your name, Instagram and gender.</p>
             <div class="account-btn-row">
               <a id="link-friends" href="/account/friends/" class="online-btn">Friends</a>
             </div>
@@ -233,6 +233,6 @@
       <p id="reauth-status" class="account-status is-error" role="alert"></p>
     </form>
   </dialog>
-  <script src="/js/bundle-f7d51d192f.js" defer></script>
+  <script src="/js/bundle-96db96a450.js" defer></script>
 </body>
 </html>

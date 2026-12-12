@@ -33,7 +33,7 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.82621b7700.css">
-  <link rel="stylesheet" href="/css/play.744db738f8.css">
+  <link rel="stylesheet" href="/css/play.0f12f81c8c.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,10 +82,10 @@
       }
     }
   </script>
-  <script src="/js/bundle-38ed87e790.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-f655cde641.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
-  <main id="online-lobby" class="online-lobby online-portal-page">
+  <main id="online-lobby" class="online-lobby online-portal-page" data-booting>
     <div class="online-card online-portal">
       <div class="online-top">
         <div class="online-top-start">
@@ -107,23 +107,23 @@
       </div>
       <header class="online-head">
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
-        <h1 class="online-title">Play mahjong online</h1>
+        <h1 id="online-title" class="online-title">Play mahjong online</h1>
         <div class="online-counts">
-          <p id="online-live" class="online-live" data-online-live hidden></p>
+          <p id="online-live" class="online-live" data-online-live data-online-self data-online-reserve hidden></p>
         </div>
       </header>
       <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
       <button type="button" id="online-fix" class="online-btn online-fix" hidden>Try again</button>
       <div id="online-invites" class="invite-notices" aria-live="polite" hidden></div>
-      <section id="online-over" class="online-over" aria-labelledby="online-over-title" hidden>
-        <h2 id="online-over-title">Final points</h2>
-        <ol id="online-standings" class="online-seats"></ol>
+      <section id="online-over" class="online-over" aria-labelledby="online-title" hidden>
+        <ol id="online-standings" class="online-seats online-over-seats"></ol>
+        <p id="online-over-note" class="online-mode-note" role="status" aria-live="polite" hidden></p>
+        <!-- 2026-12-11, the owner: Back to lobby first, then Play again. -->
         <div class="online-row online-over-actions">
+          <button type="button" id="online-over-lobby" class="online-btn">Back to lobby</button>
           <button type="button" id="online-over-again" class="online-btn online-btn-gold" hidden>Play again</button>
-          <button type="button" id="online-over-lobby" class="online-btn">Back to the lobby</button>
         </div>
         <button type="button" id="online-players" class="online-btn online-players" hidden>Report or block a player</button>
-        <a id="online-keep-over" href="/account/sign-up/?back=/play-mahjong-online/" class="online-btn online-btn-gold online-keep" data-evt="online_keep_click" data-loc="online_over" hidden>Sign up to keep this game</a>
       </section>
       <section id="online-invited" class="online-mode online-invited" aria-labelledby="online-invited-title" hidden>
         <h2 id="online-invited-title" class="online-mode-title">You're invited to a table.</h2>
@@ -135,18 +135,20 @@
           <a id="online-invited-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-btn" data-evt="online_account_click" data-loc="online_join">Sign up</a>
         </div>
         <button type="button" id="online-invited-guest" class="online-btn" hidden>Join as a guest</button>
-        <button type="button" id="online-invited-lobby" class="online-btn online-invited-lobby">Back to the lobby</button>
+        <button type="button" id="online-invited-lobby" class="online-btn online-invited-lobby">Back to lobby</button>
       </section>
-      <section id="online-settings" class="online-mode online-settings" aria-labelledby="online-settings-title" hidden>
-        <h2 id="online-settings-title" class="online-mode-title">Settings</h2>
+      <!-- 2026-12-11, the owner: the first release plays every table at Fast (30s per move), so the
+           speed Settings are off (data-off: never shown, and the page plays at Fast whatever it kept)
+           and Blitz and Normal are hidden. Remove data-off and the two hidden to bring them back. -->
+      <section id="online-settings" class="online-mode online-settings" data-off hidden>
         <fieldset id="online-speeds" class="online-speeds">
           <legend class="visually-hidden">Table speed</legend>
-          <label class="online-speed"><input type="radio" name="online-speed" value="blitz"><span class="online-speed-name">Blitz</span><span class="online-speed-time">10s per move</span></label>
+          <label class="online-speed" hidden><input type="radio" name="online-speed" value="blitz"><span class="online-speed-name">Blitz</span><span class="online-speed-time">10s per move</span></label>
           <label class="online-speed"><input type="radio" name="online-speed" value="fast" checked><span class="online-speed-name">Fast</span><span class="online-speed-time">30s per move</span></label>
-          <label class="online-speed"><input type="radio" name="online-speed" value="normal"><span class="online-speed-name">Normal</span><span class="online-speed-time">60s per move</span></label>
+          <label class="online-speed" hidden><input type="radio" name="online-speed" value="normal"><span class="online-speed-name">Normal</span><span class="online-speed-time">60s per move</span></label>
         </fieldset>
       </section>
-      <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title" hidden>
+      <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title">
         <h2 id="online-quick-title" class="online-mode-title">Quick Play</h2>
         <p id="online-me" class="online-me" hidden></p>
         <button type="button" id="online-play" class="online-btn online-btn-gold online-play">Play now</button>
@@ -164,37 +166,48 @@
           <button type="button" id="online-cancel" class="online-btn">Cancel</button>
         </div>
       </section>
-      <div id="online-more" class="online-more" hidden>
+      <div id="online-more" class="online-more">
         <section id="online-ranked" class="online-mode online-ranked" aria-labelledby="online-ranked-title">
           <div class="online-mode-head">
             <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>
             <p id="online-ranked-rating" class="online-ranked-rating" hidden></p>
           </div>
-          <p class="online-mode-note"><span id="online-ranked-note">Play all four rounds for a rating. Needs an account.</span> <span id="online-ranked-leave">Leaving a ranked game counts as a loss.</span></p>
-          <button type="button" id="online-ranked-play" class="online-btn online-btn-gold" aria-describedby="online-ranked-leave">Play Ranked</button>
+          <p class="online-mode-note"><span id="online-ranked-note">Play all four rounds for a rating.</span> <span id="online-ranked-leave">Leaving a ranked game counts as a loss.</span> <span id="online-ranked-account">Needs an account to play.</span></p>
+          <p id="online-ranked-season" class="online-mode-note online-ranked-period" hidden></p>
+          <button type="button" id="online-ranked-play" class="online-btn" aria-describedby="online-ranked-leave">Play ranked</button>
+          <p id="online-ranked-signin" class="online-mode-note online-signin-note" role="status" aria-live="polite" hidden>Sign up for or log in first to play ranked.</p>
         </section>
         <section id="online-private" class="online-mode online-private" aria-labelledby="online-private-title">
           <div class="online-mode-head">
             <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
           </div>
-          <p class="online-mode-note">Play in a private table with friends.</p>
+          <p class="online-mode-note">Play with friends. Needs an account to create table.</p>
           <form id="online-private-form" class="online-private-row" novalidate>
-            <button type="button" id="online-private-create" class="online-btn">Create a table</button>
             <div class="online-row online-private-join">
               <label for="online-private-code" class="visually-hidden">Table code</label>
               <input id="online-private-code" class="online-code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16" placeholder="Table code" enterkeyhint="go">
               <button type="submit" id="online-private-join" class="online-btn">Join</button>
             </div>
+            <button type="button" id="online-private-create" class="online-btn">Create a table</button>
+            <p id="online-private-signin" class="online-mode-note online-signin-note" role="status" aria-live="polite" hidden>Sign up or log in first to create a table.</p>
           </form>
         </section>
       </div>
       <section id="online-room" class="online-mode online-room" aria-labelledby="online-room-title" hidden>
         <div class="online-mode-head">
           <h2 id="online-room-title" class="online-mode-title">Private Table</h2>
-          <p id="online-room-speed" class="online-room-speed"></p>
+          <!-- The table's speed: a plain label, or for the host a button that opens a picker as the language's does (2026-12-11). -->
+          <div class="online-room-speed-wrap">
+            <p id="online-room-speed" class="online-room-speed"></p>
+            <button type="button" id="online-room-speed-pick" class="online-room-speed online-room-speed-pick" aria-haspopup="menu" aria-expanded="false" aria-controls="online-room-speed-menu" hidden><span id="online-room-speed-label"></span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+            <span id="online-room-speed-menu" class="lang-menu online-speed-menu" role="menu" aria-label="Table speed" hidden></span>
+          </div>
         </div>
         <p class="online-room-label">Table code</p>
-        <p id="online-room-code" class="online-room-code" aria-live="polite"></p>
+        <div class="online-room-code-row">
+          <p id="online-room-code" class="online-room-code" aria-live="polite"></p>
+          <button type="button" id="online-room-code-copy" class="online-btn" aria-label="Copy the table code">Copy</button>
+        </div>
         <div class="online-row online-room-share">
           <label for="online-room-link" class="visually-hidden">Link to the table</label>
           <input id="online-room-link" class="online-code online-room-link" readonly>
@@ -302,7 +315,6 @@
         <h2 id="players-sheet-title">Players</h2>
         <button type="button" class="rules-sheet-close" aria-label="Close the players">Close</button>
       </header>
-      <p class="rules-sheet-intro">Nobody is told that you reported or blocked them.</p>
       <ul id="players-sheet-list" class="players-list"></ul>
       <p id="players-sheet-note" class="players-note" role="status" aria-live="polite"></p>
     </div>

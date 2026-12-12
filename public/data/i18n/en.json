@@ -104,7 +104,7 @@
     { "id": "accountReason", "match": "^Reason: (.+)$", "parts": ["reason"] },
     { "id": "friendsOnline", "match": "^(\\d+) friends online$", "parts": ["n"] },
     { "id": "friendsCount", "match": "^([\\d,]+) friends$", "parts": ["n"] },
-    { "id": "handsTogether", "match": "^([\\d,]+) hands together$", "parts": ["n"] },
+    { "id": "handsTogether", "match": "^Played ([\\d,]+) hands together$", "parts": ["n"] },
     { "id": "season", "match": "^(Spring|Summer|Fall|Winter) (\\d{4})$", "parts": ["season", "year"] },
     { "id": "gamesCount", "match": "^([\\d,]+) games$", "parts": ["n"] },
     { "id": "inviteToTable", "match": "^(.+) invites you to their table\\.$", "parts": ["name"] },
