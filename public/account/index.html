@@ -13,14 +13,16 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.82621b7700.css">
-  <link rel="stylesheet" href="/css/play.0f12f81c8c.css">
-  <link rel="stylesheet" href="/css/account.9dbbe8bb7f.css">
+  <link rel="stylesheet" href="/css/play.b3d900d9cc.css">
+  <link rel="stylesheet" href="/css/account.1892cfc3cf.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="profile">
     <div class="online-card account-card">
       <div class="account-top">
         <a id="account-back" class="online-back" href="/play-mahjong-online/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span id="account-back-label">Back</span></a>
+        <a id="link-friends" href="/account/friends/" class="online-account-link account-top-btn" data-counting hidden>Friends</a>
+        <a id="link-player" href="/account/player/" class="online-account-link account-top-btn" hidden>View profile</a>
       </div>
       <div class="account-head">
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
@@ -45,10 +47,9 @@
           <section class="account-section" aria-labelledby="h-about">
             <div class="account-section-head">
               <h2 id="h-about">About you</h2>
-              <a id="link-player" href="/account/player/" class="account-disclosure">View profile</a>
             </div>
             <dl class="account-facts">
-              <dt>Date of birth</dt><dd><span id="v-birth"></span> <button type="button" id="show-age" class="account-badge" aria-pressed="false" title="When it's visible, your friends see your age, not your date of birth." disabled>Hidden</button></dd>
+              <dt>Date of birth</dt><dd><span id="v-birth"></span> <button type="button" id="show-age" class="account-badge" aria-pressed="false" title="When it's visible, your friends see your age, not your date of birth." disabled>Age hidden</button></dd>
             </dl>
             <form id="details-form" class="account-form" novalidate>
               <div class="account-field">
@@ -79,7 +80,7 @@
                   <input id="f-postal" name="postalCode" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="16">
                 </div>
               </div>
-              <div class="account-pair">
+              <div class="account-pair account-pair-place">
                 <div class="account-field">
                   <label for="f-gender">Gender</label>
                   <div class="combo">
@@ -194,16 +195,13 @@
           <section id="friends-settings" class="account-section" aria-labelledby="h-friends" hidden>
             <h2 id="h-friends">Friends and profile</h2>
             <p class="account-hint">Everyone sees your username, avatar, country, join date, friend count, ratings and, if you're 18 or older, city. Friends also see your age (if shown) and, if you're 18 or older, your name, Instagram and gender.</p>
-            <div class="account-btn-row">
-              <a id="link-friends" href="/account/friends/" class="online-btn">Friends</a>
-            </div>
             <label class="account-check"><input id="f-show-online" type="checkbox" checked> <span>Show friends when I'm online</span></label>
           </section>
 
           <!-- Blocked players (M7): GET /blocks lists them, POST /blocks/remove unblocks one. -->
           <section id="blocked" class="account-section" aria-labelledby="h-blocked" hidden>
             <h2 id="h-blocked">Blocked players</h2>
-            <p class="account-hint">Quick Play never seats you with a player you blocked.</p>
+            <p class="account-hint">Quick Play and Ranked never seat you with a player you blocked.</p>
             <p id="blocked-none" class="account-hint" hidden>You haven't blocked anyone.</p>
             <ul id="blocked-list" class="account-methods"></ul>
           </section>
@@ -233,6 +231,6 @@
       <p id="reauth-status" class="account-status is-error" role="alert"></p>
     </form>
   </dialog>
-  <script src="/js/bundle-96db96a450.js" defer></script>
+  <script src="/js/bundle-09b6b428d7.js" defer></script>
 </body>
 </html>

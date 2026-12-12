@@ -33,7 +33,7 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.2d33d446e8.css">
   <link rel="stylesheet" href="/css/styles.82621b7700.css">
-  <link rel="stylesheet" href="/css/play.0f12f81c8c.css">
+  <link rel="stylesheet" href="/css/play.b3d900d9cc.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-f655cde641.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-e3a51ce90c.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page" data-booting>
@@ -99,7 +99,7 @@
           <nav id="online-account" class="online-account" aria-label="Your account" hidden>
             <a id="online-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-account-link" data-evt="online_account_click" data-loc="online_header">Log in</a>
             <a id="online-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-account-link is-gold" data-evt="online_account_click" data-loc="online_header">Sign up</a>
-            <a id="online-friends-link" href="/account/friends/" class="online-account-link" data-evt="online_account_click" data-loc="online_header_friends" hidden>Friends</a>
+            <a id="online-friends-link" href="/account/friends/" class="online-account-link" data-evt="online_account_click" data-loc="online_header_friends" data-counting hidden>Friends</a>
             <a id="online-profile" href="/account/" class="online-account-link is-me" data-evt="online_account_click" data-loc="online_header" hidden></a>
             <a id="online-unverified" href="/account/" class="online-account-link is-warn" hidden>Unverified</a>
           </nav>
@@ -110,6 +110,7 @@
         <h1 id="online-title" class="online-title">Play mahjong online</h1>
         <div class="online-counts">
           <p id="online-live" class="online-live" data-online-live data-online-self data-online-reserve hidden></p>
+          <p id="online-friends-live" class="online-live online-friends-live" hidden></p>
         </div>
       </header>
       <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
