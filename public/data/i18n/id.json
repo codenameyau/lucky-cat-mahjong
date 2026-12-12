@@ -584,7 +584,7 @@
     "privacy policy": "kebijakan privasi",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "Saya berusia 13 tahun ke atas, dan saya menerima {terms} dan {privacy}.",
     "I accept the {terms} and {privacy}.": "Saya menerima {terms} dan {privacy}.",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "Gunakan 3 sampai 20 karakter: hanya huruf, angka, _ - dan .",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "Gunakan 3 sampai 12 karakter: hanya huruf, angka, _ - dan .",
     "Accounts aren't offered in that country yet.": "Akun belum tersedia di negara itu.",
     "That postal code doesn't look right for the country.": "Kode pos itu sepertinya tidak cocok untuk negaranya.",
     "That email and password don't match.": "Email dan kata sandi itu tidak cocok.",

@@ -584,7 +584,7 @@
     "privacy policy": "سياسة الخصوصية",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "عمري 13 عامًا أو أكثر، وأقبل {terms} و{privacy}.",
     "I accept the {terms} and {privacy}.": "أقبل {terms} و{privacy}.",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "استخدم من 3 إلى 20 حرفًا: الحروف والأرقام و _ - و . فقط.",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "استخدم من 3 إلى 12 حرفًا: الحروف والأرقام و _ - و . فقط.",
     "Accounts aren't offered in that country yet.": "الحسابات غير متاحة في هذا البلد بعد.",
     "That postal code doesn't look right for the country.": "يبدو أن هذا الرمز البريدي غير صحيح لهذا البلد.",
     "That email and password don't match.": "البريد الإلكتروني وكلمة المرور غير متطابقين.",

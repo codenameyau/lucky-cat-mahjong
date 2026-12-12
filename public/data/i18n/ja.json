@@ -584,7 +584,7 @@
     "privacy policy": "プライバシーポリシー",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "13歳以上で、{terms}と{privacy}に同意します。",
     "I accept the {terms} and {privacy}.": "{terms}と{privacy}に同意します。",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "3〜20文字で、英字、数字、_ - . だけを使ってください。",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "3〜12文字で、英字、数字、_ - . だけを使ってください。",
     "Accounts aren't offered in that country yet.": "その国ではまだアカウントを作れません。",
     "That postal code doesn't look right for the country.": "その郵便番号はこの国に合っていないようです。",
     "That email and password don't match.": "メールアドレスとパスワードが合いません。",

@@ -584,7 +584,7 @@
     "privacy policy": "chính sách quyền riêng tư",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "Tôi từ 13 tuổi trở lên, và tôi đồng ý với {terms} và {privacy}.",
     "I accept the {terms} and {privacy}.": "Tôi đồng ý với {terms} và {privacy}.",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "Dùng 3 đến 20 ký tự: chỉ chữ cái, chữ số, _ - và .",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "Dùng 3 đến 12 ký tự: chỉ chữ cái, chữ số, _ - và .",
     "Accounts aren't offered in that country yet.": "Tài khoản chưa có ở quốc gia đó.",
     "That postal code doesn't look right for the country.": "Mã bưu chính đó có vẻ không đúng với quốc gia.",
     "That email and password don't match.": "Email và mật khẩu không khớp.",

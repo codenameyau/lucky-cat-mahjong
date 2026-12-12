@@ -580,7 +580,7 @@
     "privacy policy": "गोपनीयता नीति",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "मेरी उम्र 13 साल या उससे ज़्यादा है, और मैं {terms} और {privacy} स्वीकार करता/करती हूँ।",
     "I accept the {terms} and {privacy}.": "मैं {terms} और {privacy} स्वीकार करता/करती हूँ।",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "3 से 20 अक्षर इस्तेमाल करें: सिर्फ़ अक्षर, अंक, _ - और .।",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "3 से 12 अक्षर इस्तेमाल करें: सिर्फ़ अक्षर, अंक, _ - और .।",
     "Accounts aren't offered in that country yet.": "उस देश में अभी अकाउंट उपलब्ध नहीं हैं।",
     "That postal code doesn't look right for the country.": "वह पिन कोड उस देश के लिए सही नहीं लग रहा।",
     "That email and password don't match.": "वह ईमेल और पासवर्ड मेल नहीं खाते।",

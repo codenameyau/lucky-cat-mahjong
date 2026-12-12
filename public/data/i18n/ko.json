@@ -584,7 +584,7 @@
     "privacy policy": "개인정보 처리방침",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "13세 이상이며, {terms}과 {privacy}에 동의해요.",
     "I accept the {terms} and {privacy}.": "{terms}과 {privacy}에 동의해요.",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "3~20자로, 글자, 숫자, _ - . 만 쓰세요.",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "3~12자로, 글자, 숫자, _ - . 만 쓰세요.",
     "Accounts aren't offered in that country yet.": "그 국가에서는 아직 계정을 만들 수 없어요.",
     "That postal code doesn't look right for the country.": "그 우편번호는 국가와 맞지 않는 것 같아요.",
     "That email and password don't match.": "이메일과 비밀번호가 맞지 않아요.",

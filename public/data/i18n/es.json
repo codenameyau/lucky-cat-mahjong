@@ -584,7 +584,7 @@
     "privacy policy": "política de privacidad",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "Tengo 13 años o más, y acepto los {terms} y la {privacy}.",
     "I accept the {terms} and {privacy}.": "Acepto los {terms} y la {privacy}.",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "Usa de 3 a 20 caracteres: solo letras, dígitos, _ - y .",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "Usa de 3 a 12 caracteres: solo letras, dígitos, _ - y .",
     "Accounts aren't offered in that country yet.": "Las cuentas aún no están disponibles en ese país.",
     "That postal code doesn't look right for the country.": "Ese código postal no parece correcto para el país.",
     "That email and password don't match.": "Ese correo y esa contraseña no coinciden.",

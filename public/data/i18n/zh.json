@@ -584,7 +584,7 @@
     "privacy policy": "隐私政策",
     "I'm 13 or older, and I accept the {terms} and {privacy}.": "我已年满 13 岁，并接受{terms}和{privacy}。",
     "I accept the {terms} and {privacy}.": "我接受{terms}和{privacy}。",
-    "Use 3 to 20 characters: letters, digits, _ - and . only.": "请使用 3 到 20 个字符：只能用字母、数字、_ - 和 . 。",
+    "Use 3 to 12 characters: letters, digits, _ - and . only.": "请使用 3 到 12 个字符：只能用字母、数字、_ - 和 . 。",
     "Accounts aren't offered in that country yet.": "账户暂未在这个国家或地区提供。",
     "That postal code doesn't look right for the country.": "这个邮政编码与国家或地区不符。",
     "That email and password don't match.": "邮箱和密码不匹配。",
