@@ -1,0 +1,28 @@
+{
+  "links": [
+    {
+      "label": "Community",
+      "href": "/community/"
+    },
+    {
+      "label": "Events",
+      "href": "/events/"
+    },
+    {
+      "label": "Rules",
+      "href": "/how-to-play-mahjong/"
+    },
+    {
+      "label": "Points Guide",
+      "href": "/hong-kong-mahjong-scoring/"
+    },
+    {
+      "label": "Personality Quiz",
+      "href": "/mahjong-personality-quiz/"
+    },
+    {
+      "label": "Play Mahjong",
+      "href": "/play-mahjong/"
+    }
+  ]
+}
