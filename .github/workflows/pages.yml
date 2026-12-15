@@ -27,7 +27,8 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        # The release repository uses SHA-256 Git objects.
+        uses: actions/checkout@v6
 
       - name: Upload public/
         uses: actions/upload-pages-artifact@v3
