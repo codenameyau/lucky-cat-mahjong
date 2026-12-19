@@ -136,8 +136,8 @@
     "Ranked": "Berperingkat",
     "Coming soon": "Akan datang",
     "Leaving a ranked game counts as a loss.": "Meninggalkan permainan berperingkat dikira sebagai kekalahan.",
-    "Play all four rounds for a rating.": "Main keempat-empat pusingan untuk mendapat penarafan.",
-    "Needs an account to play.": "Perlu akaun untuk bermain.",
+    "Play two rounds for a rating.": "Main dua pusingan untuk mendapat penarafan.",
+    "Sign up or log in to play.": "Daftar atau log masuk untuk bermain.",
     "Create an account to play mahjong online": "Cipta akaun untuk bermain mahjong dalam talian",
     "You're playing as a guest": "Anda bermain sebagai tetamu",
     "Leave this ranked game?": "Tinggalkan permainan berperingkat ini?",
@@ -913,9 +913,9 @@
       "standard": { "name": "tangan biasa", "is": "mana-mana empat set dan sepasang mata" },
       "straights": {
         "name": "Semua Chow",
-        "is": "empat chow dan sepasang mata, tanpa jubin kehormatan"
+        "is": "empat chow dan sepasang mata"
       },
-      "runs": { "name": "Semua Chow", "is": "empat chow dan sepasang mata, tanpa jubin kehormatan" },
+      "runs": { "name": "Semua Chow", "is": "empat chow dan sepasang mata" },
       "half": { "name": "Satu Jenis Campuran", "is": "satu jenis bersama jubin kehormatan" },
       "full": { "name": "Satu Jenis Tulen", "is": "satu jenis sahaja" },
       "triplets": { "name": "Semua Pung", "is": "empat pung dan sepasang mata, tanpa chow" },
@@ -1314,7 +1314,7 @@
       "desc": "Empat set dan sepasang mata, tiada yang lain",
       "note": "Jenis bercampur, chow dan satu pung, dengan satu set diambil daripada buangan."
     },
-    "All Sequences": { "desc": "Empat chow dan satu pasangan, tanpa jubin kehormatan" },
+    "All Sequences": { "desc": "Empat chow dan satu pasangan" },
     "Seven Pairs": { "desc": "Tujuh pasangan berlainan, tertutup" },
     "All Honors": { "desc": "Angin dan Naga sahaja" },
     "All Triplets": { "desc": "Empat pung atau kong dan satu pasangan" },

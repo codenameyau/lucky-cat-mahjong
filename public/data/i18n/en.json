@@ -190,8 +190,8 @@
     "catalog": {
       "chicken": { "pre": "a ", "name": "Chicken Hand", "is": "any four melds and the eyes, which needs other faan to reach the minimum" },
       "standard": { "pre": "a ", "name": "standard hand", "is": "any four melds and the eyes" },
-      "straights": { "pre": "", "name": "All Sequences", "is": "four chows and the eyes, no honors" },
-      "runs": { "pre": "", "name": "All Sequences", "is": "four chows and the eyes, no honors" },
+      "straights": { "pre": "", "name": "All Sequences", "is": "four chows and the eyes" },
+      "runs": { "pre": "", "name": "All Sequences", "is": "four chows and the eyes" },
       "half": { "pre": "", "name": "Half Flush", "is": "one suit plus honors" },
       "full": { "pre": "", "name": "Full Flush", "is": "one suit only" },
       "triplets": { "pre": "", "name": "All Triplets", "is": "four pungs and the eyes, no chows" },
