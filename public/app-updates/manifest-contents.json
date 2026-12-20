@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "kind": "lucky-cat-mahjong/app-updates",
- "sequence": 3,
+ "sequence": 4,
  "web": {
   "commit": "5904aab2f127b123e2b70ea455ca43ec1e45857a",
   "gameVersion": "0.101.3",
@@ -1426,11 +1426,11 @@
      "id": "Suka main Lucky Cat? Ulasan singkat di [App Store](https://apps.apple.com/app/id6841784611?action=write-review) akan sangat membahagiakan kami, dan membantu game ini tetap **gratis** untuk semua orang. Setiap kata baik membantu keluarga lain menemukan jalan ke meja ini. **Terima kasih!**",
      "ms": "Seronok bermain Lucky Cat? Ulasan ringkas di [App Store](https://apps.apple.com/app/id6841784611?action=write-review) pasti menggembirakan kami, dan membantu permainan ini kekal **percuma** untuk semua. Setiap kata-kata baik membantu satu lagi keluarga menemui meja ini. **Terima kasih!**",
      "vi": "Bạn thích Lucky Cat chứ? Một đánh giá ngắn trên [App Store](https://apps.apple.com/app/id6841784611?action=write-review) sẽ khiến chúng tôi vô cùng vui, và giúp trò chơi này luôn **miễn phí** cho mọi người. Mỗi lời tốt đẹp giúp thêm một gia đình tìm đến bàn chơi này. **Cảm ơn bạn!**",
+     "hi": "Lucky Cat में मज़ा आ रहा है? [App Store](https://apps.apple.com/app/id6841784611?action=write-review) पर एक छोटा-सा रिव्यू हमें सच में बहुत ख़ुशी देगा, और इस गेम को सबके लिए **मुफ़्त** बनाए रखने में मदद करेगा। आपका हर अच्छा शब्द किसी और परिवार को इस टेबल तक पहुँचाता है। **धन्यवाद!**",
      "km": "ចូលចិត្ត Lucky Cat ទេ? ការវាយតម្លៃខ្លីមួយនៅលើ [App Store](https://apps.apple.com/app/id6841784611?action=write-review) នឹងធ្វើឱ្យយើងសប្បាយចិត្តខ្លាំងណាស់ ហើយជួយរក្សាហ្គេមនេះឱ្យ**ឥតគិតថ្លៃ**សម្រាប់អ្នកទាំងអស់គ្នា។ រាល់ពាក្យល្អៗជួយឱ្យគ្រួសារមួយទៀតស្វែងរកតុលេងនេះឃើញ។ **សូមអរគុណ!**",
      "ar": "هل تستمتع بلعبة Lucky Cat؟ تقييم سريع على [App Store](https://apps.apple.com/app/id6841784611?action=write-review) سيُسعدنا حقًا، ويساعد على إبقاء هذه اللعبة **مجانية** للجميع. كل كلمة طيبة تساعد عائلة أخرى على إيجاد طريقها إلى الطاولة. **شكرًا لك!**",
      "es": "¿Disfrutas de Lucky Cat? Una reseña rápida en la [App Store](https://apps.apple.com/app/id6841784611?action=write-review) nos alegraría muchísimo y ayuda a que este juego siga siendo **gratis** para todos. Cada palabra amable ayuda a otra familia a encontrar su lugar en la mesa. **¡Gracias!**"
-    },
-    "ends": "2027-01-01T05:00:00Z"
+    }
    }
   ]
  }
