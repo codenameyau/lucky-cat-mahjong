@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-c22f500192.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-306d604da8.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page" data-booting>
@@ -167,7 +167,9 @@
           <button type="button" id="online-cancel" class="online-btn">Cancel</button>
         </div>
       </section>
-      <div id="online-more" class="online-more">
+      <!-- Hidden until the page knows it's a development address: the live site has Quick Play only
+           (js/online-config.js, PRODUCTION_ALL_TABLES). -->
+      <div id="online-more" class="online-more" hidden>
         <section id="online-ranked" class="online-mode online-ranked" aria-labelledby="online-ranked-title">
           <div class="online-mode-head">
             <h2 id="online-ranked-title" class="online-mode-title">Ranked</h2>

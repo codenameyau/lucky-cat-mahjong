@@ -67,7 +67,7 @@
       // js/online-config.js's PRODUCTION_ONLINE_LINK is true (keep the two the
       // same: js/play-page.test.js checks). Its option is there from the first
       // paint, turned off until the lobby answers, so nothing moves.
-      var onlineLink = false;
+      var onlineLink = true;
       if (onlineLink || /^(localhost|127\.\d+\.\d+\.\d+|\[?::1\]?|0\.0\.0\.0|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local|.+\.localhost|.+\.test)$/i.test(location.hostname)) root.classList.add("play-online-on");
       var mode = "practice";
       var hasSave = false;
@@ -125,7 +125,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-65c022f6b4.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-9ba8ba7148.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
