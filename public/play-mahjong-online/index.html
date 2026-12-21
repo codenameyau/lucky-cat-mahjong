@@ -33,7 +33,7 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.81a7f0e78f.css">
+  <link rel="stylesheet" href="/css/play.6bbc64aa72.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-306d604da8.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-970112bc73.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page" data-booting>
@@ -113,8 +113,11 @@
           <p id="online-friends-live" class="online-live online-friends-live" hidden></p>
         </div>
       </header>
-      <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
-      <button type="button" id="online-fix" class="online-btn online-fix" data-evt="online_fix_click" data-loc="online_lobby" hidden>Try again</button>
+      <!-- The notice and its fix's button. A small fix (Reload) sits on the notice's line (2026-12-20). -->
+      <div id="online-notice" class="online-notice">
+        <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
+        <button type="button" id="online-fix" class="online-btn online-fix" data-evt="online_fix_click" data-loc="online_lobby" hidden>Try again</button>
+      </div>
       <div id="online-invites" class="invite-notices" aria-live="polite" hidden></div>
       <section id="online-over" class="online-over" aria-labelledby="online-title" hidden>
         <ol id="online-standings" class="online-seats online-over-seats"></ol>
@@ -167,8 +170,9 @@
           <button type="button" id="online-cancel" class="online-btn">Cancel</button>
         </div>
       </section>
-      <!-- Hidden until the page knows it's a development address: the live site has Quick Play only
-           (js/online-config.js, PRODUCTION_ALL_TABLES). -->
+      <!-- Hidden until the page's script runs. It shows Private Table where js/online-config.js's
+           PRODUCTION_PRIVATE_TABLE says so and Ranked from RANKED_OPENS (2027-03-20) on, on the
+           live site. Development has Private Table always, and Ranked early with ?ranked=1. -->
       <div id="online-more" class="online-more" hidden>
         <section id="online-ranked" class="online-mode online-ranked" aria-labelledby="online-ranked-title">
           <div class="online-mode-head">
@@ -184,15 +188,17 @@
           <div class="online-mode-head">
             <h2 id="online-private-title" class="online-mode-title">Private Table</h2>
           </div>
-          <p class="online-mode-note">Play with friends. Needs an account to create table.</p>
+          <p class="online-mode-note">Sign up or log in to create a private table and add friends. Guests don't require an account to join.</p>
+          <!-- 2026-12-20: Create a table first (the host's way in), a line, then a friend's: the code and Join. -->
           <form id="online-private-form" class="online-private-row" novalidate>
+            <button type="button" id="online-private-create" class="online-btn online-private-create">Create a table</button>
+            <p id="online-private-signin" class="online-mode-note online-signin-note" role="status" aria-live="polite" hidden>Sign up or log in first to create a table.</p>
+            <div class="online-private-or" aria-hidden="true"></div>
             <div class="online-row online-private-join">
               <label for="online-private-code" class="visually-hidden">Table code</label>
               <input id="online-private-code" class="online-code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="16" placeholder="Table code" enterkeyhint="go">
               <button type="submit" id="online-private-join" class="online-btn">Join</button>
             </div>
-            <button type="button" id="online-private-create" class="online-btn">Create a table</button>
-            <p id="online-private-signin" class="online-mode-note online-signin-note" role="status" aria-live="polite" hidden>Sign up or log in first to create a table.</p>
           </form>
         </section>
       </div>

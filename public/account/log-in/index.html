@@ -13,22 +13,27 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.81a7f0e78f.css">
-  <link rel="stylesheet" href="/css/account.7a6ff54507.css">
+  <link rel="stylesheet" href="/css/play.6bbc64aa72.css">
+  <link rel="stylesheet" href="/css/account.895b51e6ad.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="log-in">
     <div class="online-card account-card">
       <div class="account-top">
         <a id="account-back" class="online-back" href="/play-mahjong-online/"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg><span id="account-back-label">Back</span></a>
-        <a id="account-me" class="account-me" href="/account/" hidden></a>
+        <a id="account-me" class="account-me online-account-link is-me" href="/account/" hidden></a>
       </div>
       <div class="account-head">
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
-        <h1 class="online-title">Log in</h1>
+        <h1 id="account-title" class="online-title">Log in</h1>
       </div>
       <p id="account-off" class="online-note account-alt" hidden>Accounts aren't open yet.</p>
-      <p id="account-signed-in" class="account-alt" hidden><span>You're logged in.</span> <a href="/account/">Your account</a></p>
+      <div id="account-signed-in" class="account-welcome" hidden>
+        <p data-sentence="You're logged in as {name}."><strong id="account-signed-name" data-slot="name" dir="auto"></strong></p>
+        <a class="online-btn online-btn-gold" href="/play-mahjong-online/">Play online</a>
+        <a class="online-btn" href="/account/">Your account</a>
+        <button type="button" id="account-signed-out" class="account-welcome-out">Log out</button>
+      </div>
       <div id="account-body" hidden>
         <p id="account-pending" class="online-note account-alt" hidden>Log in to finish verifying your email.</p>
         <div id="account-providers" class="account-providers" hidden>
@@ -52,6 +57,6 @@
       </div>
     </div>
   </main>
-  <script src="/js/bundle-d5c2f92e13.js" defer></script>
+  <script src="/js/bundle-22073aedca.js" defer></script>
 </body>
 </html>
