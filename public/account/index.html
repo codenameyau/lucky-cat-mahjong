@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
   <link rel="stylesheet" href="/css/play.6bbc64aa72.css">
-  <link rel="stylesheet" href="/css/account.895b51e6ad.css">
+  <link rel="stylesheet" href="/css/account.52d8863343.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="profile">
@@ -212,6 +212,22 @@
               <button type="button" id="logout" class="online-btn">Log out</button>
             </div>
           </section>
+
+          <!-- Asks why, then for a second tap (the owner, 2026-12-21). -->
+          <section class="account-section account-logout account-delete" aria-labelledby="h-delete">
+            <h2 id="h-delete">Delete account</h2>
+            <form id="delete-form" class="account-form" novalidate>
+              <button type="button" class="account-disclosure" aria-expanded="false" aria-controls="delete-body">Delete account</button>
+              <div id="delete-body" class="account-disclosure-body" hidden>
+                <div class="account-field">
+                  <label for="f-reason">Why are you deleting your account?</label>
+                  <textarea id="f-reason" name="reason" rows="4" maxlength="500" required aria-describedby="f-reason-hint"></textarea>
+                </div>
+                <p id="f-reason-hint" class="account-hint">Deleting your account can't be undone. You will lose all progress, stats, and friends from your online account.</p>
+                <button type="submit" id="delete" class="online-btn">Delete account</button>
+              </div>
+            </form>
+          </section>
         </div>
       </div>
     </div>
@@ -231,6 +247,6 @@
       <p id="reauth-status" class="account-status is-error" role="alert"></p>
     </form>
   </dialog>
-  <script src="/js/bundle-3a8de0010b.js" defer></script>
+  <script src="/js/bundle-c7e3e748a6.js" defer></script>
 </body>
 </html>
