@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.6bbc64aa72.css">
-  <link rel="stylesheet" href="/css/account.ccf132abc4.css">
+  <link rel="stylesheet" href="/css/play.43003a2e12.css">
+  <link rel="stylesheet" href="/css/account.759e9a72ed.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="profile">
@@ -25,8 +25,6 @@
         <a id="link-player" href="/account/player/" class="online-account-link account-top-btn" hidden>View profile</a>
       </div>
       <div class="account-head">
-        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
-        <span id="account-avatar" class="account-avatar" hidden></span>
         <h1 class="online-title">Account details</h1>
       </div>
       <div id="account-invites" class="invite-notices" aria-live="polite" hidden></div>
@@ -34,83 +32,18 @@
       <div id="account-out" class="account-section" hidden>
         <p>You're not logged in.</p>
         <div class="account-btn-row">
-          <a href="/account/log-in/" class="online-btn online-btn-gold">Log in</a>
-          <a href="/account/sign-up/" class="online-btn">Sign up</a>
+          <a href="/account/sign-up/" class="online-btn online-btn-gold">Sign up</a>
+          <a href="/account/log-in/" class="online-btn">Log in</a>
         </div>
       </div>
       <p id="account-working" class="account-alt" hidden>One moment...</p>
       <p id="account-status" class="account-status" role="alert"></p>
       <div id="account-body" hidden>
-        <!-- Two columns on a desktop, one after the other narrower (0.101.8): the first holds About you;
-             the second Account, then Friends and profile. -->
+        <!-- Two columns on a desktop, one after the other narrower: the account, the avatar and About you; then
+             Profile and friends, Blocked players, Log out and Delete account (the owner, 2026-12-21). -->
         <div class="account-col account-col-start">
-          <section class="account-section" aria-labelledby="h-about">
-            <div class="account-section-head">
-              <h2 id="h-about">About you</h2>
-            </div>
-            <dl class="account-facts">
-              <dt>Date of birth</dt><dd><span id="v-birth"></span> <button type="button" id="show-age" class="account-badge" aria-pressed="false" title="When it's visible, your friends see your age, not your date of birth." disabled>Age hidden</button></dd>
-            </dl>
-            <form id="details-form" class="account-form" novalidate>
-              <div class="account-field">
-                <label for="f-name">Full name</label>
-                <input id="f-name" name="realName" type="text" dir="auto" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="200">
-              </div>
-              <div class="account-field">
-                <label for="f-instagram">Instagram <span class="account-optional">(optional)</span></label>
-                <input id="f-instagram" name="instagram" type="text" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" placeholder="username">
-              </div>
-              <div class="account-field">
-                <label for="f-country">Country</label>
-                <div class="combo">
-                  <input id="f-country" name="country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required>
-                  <ul id="f-country-list" class="combo-list" hidden></ul>
-                </div>
-              </div>
-              <div class="account-pair account-pair-place">
-                <div class="account-field">
-                  <label for="f-city">City</label>
-                  <div class="combo">
-                    <input id="f-city" name="city" type="text" autocomplete="address-level2" autocapitalize="words" spellcheck="false" required>
-                    <ul id="f-city-list" class="combo-list" hidden></ul>
-                  </div>
-                </div>
-                <div class="account-field" id="f-postal-field">
-                  <label for="f-postal">Postal code</label>
-                  <input id="f-postal" name="postalCode" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="16">
-                </div>
-              </div>
-              <div class="account-pair account-pair-place">
-                <div class="account-field">
-                  <label for="f-gender">Gender</label>
-                  <div class="combo">
-                    <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
-                    <ul id="f-gender-list" class="combo-list" hidden></ul>
-                  </div>
-                </div>
-                <div class="account-field">
-                  <label for="f-language">Language for emails</label>
-                  <div class="combo">
-                    <input id="f-language" name="language" type="text" autocomplete="off" autocapitalize="words" spellcheck="false">
-                    <ul id="f-language-list" class="combo-list" hidden></ul>
-                  </div>
-                </div>
-              </div>
-              <button type="submit" class="online-btn">Save changes</button>
-            </form>
-          </section>
-        </div>
-        <div class="account-col account-col-end">
           <section class="account-section" aria-labelledby="h-account">
             <h2 id="h-account">Account</h2>
-            <div class="account-row">
-              <h3 class="account-label">Avatar</h3>
-              <div class="account-value" id="v-avatar"></div>
-              <button type="button" class="account-disclosure" aria-expanded="false" aria-controls="avatar-body" aria-label="Change your avatar">Change</button>
-              <div id="avatar-body" class="account-disclosure-body" hidden>
-                <div id="avatar-grid" class="avatar-grid" role="group" aria-label="Change your avatar"></div>
-              </div>
-            </div>
             <div class="account-row">
             <h3 class="account-label">Username</h3>
             <p class="account-value"><span id="v-username"></span></p>
@@ -128,9 +61,9 @@
             </form>
             </div>
             <div class="account-row">
-            <h3 class="account-label">Email</h3>
+            <h3 class="account-label"><span>Email</span> <span id="v-verified" class="account-tag" hidden>Verified</span><span id="v-unverified" class="account-tag is-warn" hidden>Unverified</span></h3>
             <!-- 0.101.6: the email's status, and while it's unverified the way to verify it (POST /auth/email/resend). -->
-            <p class="account-value"><span id="v-email"></span> <span id="v-verified" class="account-tag" hidden>Verified</span><span id="v-unverified" class="account-tag is-warn" hidden>Unverified</span></p>
+            <p class="account-value"><span id="v-email"></span></p>
             <!-- 0.101.6: the address was taken off this account by the one who proved it's theirs (accounts.md, "The takeover"). -->
             <p id="email-removed" class="account-hint" role="status" hidden>Your email was removed: someone else proved the address is theirs. Your games, rating and username stay yours. Add an email below, and log in with your username until then.</p>
             <div id="verify-box" class="account-verify" hidden>
@@ -155,6 +88,11 @@
                 <button type="submit" class="online-btn">Send the link</button>
               </div>
             </form>
+            </div>
+            <div class="account-row">
+            <h3 class="account-label">Date of birth</h3>
+            <p class="account-value"><span id="v-birth"></span></p>
+            <button type="button" id="show-age" class="account-badge" aria-pressed="false" title="When it's visible, your friends see your age, not your date of birth." disabled>Age hidden</button>
             </div>
             <div id="password-block" class="account-row">
             <h3 class="account-label">Password</h3>
@@ -192,9 +130,69 @@
             </div>
           </section>
 
+          <section class="account-section" aria-label="Avatar">
+            <div class="account-row">
+              <h3 class="account-label">Avatar</h3>
+              <div class="account-value" id="v-avatar"></div>
+              <button type="button" class="account-disclosure" aria-expanded="false" aria-controls="avatar-body" aria-label="Change your avatar">Change</button>
+              <div id="avatar-body" class="account-disclosure-body" hidden>
+                <div id="avatar-grid" class="avatar-grid" role="group" aria-label="Change your avatar"></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="account-section" aria-labelledby="h-about">
+            <div class="account-section-head">
+              <h2 id="h-about">About you</h2>
+            </div>
+            <form id="details-form" class="account-form" novalidate>
+              <div class="account-field">
+                <label for="f-name">Full name</label>
+                <input id="f-name" name="realName" type="text" dir="auto" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="200">
+              </div>
+              <div class="account-field">
+                <label for="f-instagram">Instagram <span class="account-optional">(optional)</span></label>
+                <input id="f-instagram" name="instagram" type="text" dir="ltr" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" placeholder="username">
+              </div>
+              <div class="account-field">
+                <label for="f-country">Country</label>
+                <div class="combo">
+                  <input id="f-country" name="country" type="text" autocomplete="country-name" autocapitalize="words" spellcheck="false" required>
+                  <ul id="f-country-list" class="combo-list" hidden></ul>
+                </div>
+              </div>
+              <div class="account-pair account-pair-place">
+                <div class="account-field">
+                  <label for="f-city">City</label>
+                  <div class="combo">
+                    <input id="f-city" name="city" type="text" autocomplete="address-level2" autocapitalize="words" spellcheck="false" required>
+                    <ul id="f-city-list" class="combo-list" hidden></ul>
+                  </div>
+                </div>
+                <div class="account-field" id="f-postal-field">
+                  <label for="f-postal">Postal code</label>
+                  <input id="f-postal" name="postalCode" autocomplete="postal-code" autocapitalize="characters" spellcheck="false" maxlength="16">
+                </div>
+              </div>
+              <div class="account-pair account-pair-place">
+                <div class="account-field">
+                  <label for="f-gender">Gender</label>
+                  <div class="combo">
+                    <input id="f-gender" name="gender" type="text" inputmode="none" autocomplete="sex" spellcheck="false">
+                    <ul id="f-gender-list" class="combo-list" hidden></ul>
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="online-btn">Save changes</button>
+            </form>
+          </section>
+        </div>
+        <div class="account-col account-col-end">
+
           <section id="friends-settings" class="account-section" aria-labelledby="h-friends" hidden>
-            <h2 id="h-friends">Friends and profile</h2>
-            <p class="account-hint">Everyone sees your username, avatar, country, join date, friend count, ratings and, if you're 18 or older, city. Friends also see your age (if shown) and, if you're 18 or older, your name, Instagram and gender.</p>
+            <h2 id="h-friends">Profile and friends</h2>
+            <!-- Who sees what, by the settings and age (the owner, 2026-12-21): js/account-pages.js fills them. -->
+            <p id="sees-everyone" class="account-hint" hidden></p>
             <label class="account-check"><input id="f-show-online" type="checkbox" checked> <span>Show friends when I'm online</span></label>
           </section>
 
@@ -247,6 +245,6 @@
       <p id="reauth-status" class="account-status is-error" role="alert"></p>
     </form>
   </dialog>
-  <script src="/js/bundle-6c52df66da.js" defer></script>
+  <script src="/js/bundle-b498291b28.js" defer></script>
 </body>
 </html>

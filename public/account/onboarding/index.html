@@ -13,8 +13,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.6bbc64aa72.css">
-  <link rel="stylesheet" href="/css/account.ccf132abc4.css">
+  <link rel="stylesheet" href="/css/play.43003a2e12.css">
+  <link rel="stylesheet" href="/css/account.759e9a72ed.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="onboarding">
@@ -39,6 +39,17 @@
       </div>
       <div id="account-body" hidden>
         <form id="onboarding-form" class="account-form" novalidate>
+          <!-- The avatar, picked here or left as the blank tile; sent with Done (the owner, 2026-12-21). -->
+          <div class="account-section">
+            <div class="account-row">
+              <h3 class="account-label">Avatar</h3>
+              <div class="account-value" id="v-avatar"></div>
+              <button type="button" class="account-disclosure" aria-expanded="false" aria-controls="avatar-body" aria-label="Change your avatar">Change</button>
+              <div id="avatar-body" class="account-disclosure-body" hidden>
+                <div id="avatar-grid" class="avatar-grid" role="group" aria-label="Change your avatar"></div>
+              </div>
+            </div>
+          </div>
           <div class="account-field">
             <label for="f-name">Full name</label>
             <input id="f-name" name="realName" type="text" dir="auto" autocomplete="name" autocapitalize="words" spellcheck="false" maxlength="200" required>
@@ -79,6 +90,6 @@
       <p id="account-status" class="account-status" role="alert"></p>
     </div>
   </main>
-  <script src="/js/bundle-e72711d23d.js" defer></script>
+  <script src="/js/bundle-f0badb351d.js" defer></script>
 </body>
 </html>
