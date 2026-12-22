@@ -33,7 +33,7 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.43003a2e12.css">
+  <link rel="stylesheet" href="/css/play.f9a3cbda79.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-d8ca02557e.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-a5e09bef85.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page" data-booting>
@@ -109,7 +109,6 @@
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
         <h1 id="online-title" class="online-title">Play mahjong online</h1>
         <div class="online-counts">
-          <p id="online-live" class="online-live" data-online-live data-online-self data-online-reserve hidden></p>
           <p id="online-friends-live" class="online-live online-friends-live" hidden></p>
         </div>
       </header>
@@ -117,6 +116,10 @@
       <div id="online-notice" class="online-notice">
         <p id="online-status" class="online-status" role="status" aria-live="polite"></p>
         <button type="button" id="online-fix" class="online-btn online-fix" data-evt="online_fix_click" data-loc="online_lobby" hidden>Try again</button>
+        <!-- Online play can't be reached: the notice is a card (is-down) with both ways on in it (2026-12-22). -->
+        <section id="online-down" class="online-down" hidden>
+          <a id="online-down-offline" href="/play-mahjong/" class="online-btn" data-evt="online_offline_click" data-loc="online_down">Play against the computer</a>
+        </section>
       </div>
       <div id="online-invites" class="invite-notices" aria-live="polite" hidden></div>
       <section id="online-over" class="online-over" aria-labelledby="online-title" hidden>
@@ -235,9 +238,6 @@
       <section id="online-soon" class="online-soon" hidden>
         <p class="online-note">Online play is coming soon. Until then, play against three computer players.</p>
         <a href="/play-mahjong/" class="online-btn online-btn-gold online-play">Play against the computer</a>
-      </section>
-      <section id="online-down" class="online-soon online-down" hidden>
-        <a id="online-down-offline" href="/play-mahjong/" class="online-btn online-btn-gold online-play" data-evt="online_offline_click" data-loc="online_down">Play against the computer</a>
       </section>
     </div>
   </main>

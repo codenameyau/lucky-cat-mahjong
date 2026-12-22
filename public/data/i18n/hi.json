@@ -57,6 +57,7 @@
     "Watch again": "फिर से देखें",
     "Back to game": "गेम पर वापस",
     "Discard": "फेंकें",
+    "Defend": "बचाव",
     "Pung": "पुंग",
     "Chow": "चाउ",
     "Kong": "कोंग",
@@ -1451,6 +1452,7 @@
       ")।"
     ],
     "keepHand": ["{hand|hand} का मौका बनाए रखें", {"if": "faan", "then": ", कीमत {faan|faan}"}, "।"],
+    "defend": "रक्षात्मक खेलें।",
     "readyHand": ["{hand|hand} बनाएँ", {"if": "faan", "then": ", कम से कम {faan|faan}"}, "।"],
     "openToo": "आप {hand|hand} भी बना सकते हैं।",
     "selfDrawOnly": "खुद खींचकर या आख़िरी टाइल पर जीत।",
