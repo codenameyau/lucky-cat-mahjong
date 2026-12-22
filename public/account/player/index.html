@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
   <link rel="stylesheet" href="/css/play.43003a2e12.css">
-  <link rel="stylesheet" href="/css/account.759e9a72ed.css">
+  <link rel="stylesheet" href="/css/account.b401782d51.css">
 </head>
 <body>
   <main id="account" class="online-lobby account-page" data-account-page="player">
@@ -24,7 +24,8 @@
         <a id="account-other" href="/account/friends/" class="online-account-link account-top-btn" data-counting>Friends</a>
       </div>
       <div class="account-head">
-        <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
+        <!-- Not the cat logo: an empty place the size of the avatar, which fades in when the profile arrives (the owner, 2026-12-22). -->
+        <div class="friend-avatar-slot" aria-hidden="true"></div>
         <h1 class="online-title">Profile</h1>
       </div>
       <div id="account-invites" class="invite-notices" aria-live="polite" hidden></div>
@@ -43,6 +44,6 @@
       </div>
     </div>
   </main>
-  <script src="/js/bundle-3562b4e863.js" defer></script>
+  <script src="/js/bundle-c132cc40ad.js" defer></script>
 </body>
 </html>
