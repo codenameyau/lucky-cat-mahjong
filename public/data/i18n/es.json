@@ -27,6 +27,17 @@
     "Full game": "Partida completa",
     "Quit game": "Salir de la partida",
     "Close": "Cerrar",
+    "Themes": "Temas",
+    "First Christmas": "Primera Navidad",
+    "Limited": "Limitado",
+    "In use": "En uso",
+    "Use theme": "Usar tema",
+    "Finish setting up to receive": "Completa tu cuenta para recibirlo",
+    "Sign up to receive": "Regístrate para recibirlo",
+    "A one-time gift for signing up before Jan 1, 2027": "Un regalo único por registrarte antes del 1 de enero de 2027",
+    "Red": "Rojo",
+    "Green": "Verde",
+    "Blue": "Azul",
     "BETA": "BETA",
     "Built by Jorge Yau Lee, developer, mahjong instructor": "Creado por Jorge Yau Lee, desarrollador e instructor de mahjong",
     "E": "E",
@@ -127,6 +138,7 @@
     "Online beta": "Beta en línea",
     "Play mahjong online": "Jugar mahjong en línea",
     "Quick Play": "Partida rápida",
+    "Quick play": "Partida rápida",
     "Table speed": "Velocidad de la mesa",
     "Blitz": "Blitz",
     "Fast": "Rápida",
@@ -179,6 +191,8 @@
     "Play against the computer": "Jugar contra la computadora",
     "Final points": "Puntos finales",
     "Final results": "Resultados finales",
+    "Tap again to report": "Toca otra vez para denunciar",
+    "Tap again to block": "Toca otra vez para bloquear",
     "Click again to add friend": "Haz clic otra vez para añadir amigo",
     "Click again to remove friend": "Haz clic otra vez para quitar amigo",
     "Joining your table...": "Entrando a tu mesa...",
@@ -256,6 +270,9 @@
     "Quit": "Salir",
     "Your game": "Tu partida",
     "Hands played": "Manos jugadas",
+    "Practice": "Práctica",
+    "Full games": "Partidas completas",
+    "Name": "Nombre",
     "Your biggest hand": "Tu mano más grande",
     "Fastest win": "Victoria más rápida",
     "Hands you won": "Manos que ganaste",
@@ -436,7 +453,7 @@
     "We've sent you a few links today. You can ask again tomorrow.": "Ya te enviamos varios enlaces hoy. Puedes pedir otro mañana.",
     "Verified": "Verificado",
     "Unverified": "Sin verificar",
-    "Verify your email to add friends, invite them to your table, and link Google or Apple.": "Verifica tu correo para añadir amigos, invitarlos a tu mesa y vincular Google o Apple.",
+    "Verify your email to add friends and invite them to your table.": "Verifica tu correo para añadir amigos e invitarlos a tu mesa.",
     "Send verification email": "Enviar correo de verificación",
     "Your email isn't verified yet, so it changes at once, and the link to verify it goes to the new one.": "Tu correo aún no está verificado, así que cambia al instante, y el enlace para verificarlo va al nuevo.",
     "We sent the link to {email}. It works for 24 hours.": "Enviamos el enlace a {email}. Funciona durante 24 horas.",
@@ -472,8 +489,6 @@
     "City": "Ciudad",
     "Postal code": "Código postal",
     "Gender (optional)": "Género (opcional)",
-    "Prefer not to say": "Prefiero no decirlo",
-    "Choose your gender.": "Elige tu género.",
     "Full name": "Nombre completo",
     "Saved": "Guardada",
     "Use letters only in your full name, with no numbers or symbols.": "Usa solo letras en tu nombre completo, sin números ni símbolos.",
@@ -521,8 +536,8 @@
     "Not now": "Ahora no",
     "Welcome back": "Te damos la bienvenida de nuevo",
     "You're logged in as {name}.": "Has iniciado sesión como {name}.",
-    "Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet.": "Las cuentas aún no están disponibles en la UE, el EEE, el Reino Unido ni Suiza.",
-    "Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet": "Las cuentas aún no están disponibles en la UE, el EEE, el Reino Unido ni Suiza",
+    "Accounts are not offered in Europe.": "Las cuentas no están disponibles en Europa.",
+    "Accounts are not offered in Europe": "Las cuentas no están disponibles en Europa",
     "At least 10 characters": "Al menos 10 caracteres",
     "Have an account?": "¿Tienes una cuenta?",
     "Log in to finish confirming your email.": "Inicia sesión para terminar de confirmar tu correo.",
@@ -890,7 +905,7 @@
   },
   "tables": {
     "wind": { "East": "Este", "South": "Sur", "West": "Oeste", "North": "Norte" },
-    "theme": { "red": "Rojo", "green": "Verde", "blue": "Azul" },
+    "theme": { "Red": "Rojo", "Green": "Verde", "Blue": "Azul", "First Christmas": "Primera Navidad" },
     "side": { "your right": "a tu derecha", "across": "enfrente", "your left": "a tu izquierda" },
     "rowAction": { "Play": "Reproducir ", "Playing now:": "Reproduciendo: " },
     "month": {
@@ -1496,7 +1511,7 @@
   },
   "strategies": {
     "jorge-yau": {
-      "summary": "Juega mahjong como lo juega el fundador de Lucky Cat. Quiere ganar a menudo con manos que valgan la pena. Elige una mano a partir de las fichas iniciales, desde Trece Huérfanos hasta Todo Chows, guarda las fichas que esa mano necesita y cambia a la mano más cercana cuando esa ya no se puede formar. Le encantan las fichas de honor, siempre hace pung de dragones y de vientos que puntúan, y se aferra a una mano de 7 faan o más cuando tiene una cerca. No se defiende hasta el final del muro, cuando todavía está lejos de estar listo.",
+      "summary": "Juega mahjong como lo juega el fundador de Lucky Cat. Quiere ganar a menudo con manos que valgan la pena, elige una pronto, adora los honores y casi no se defiende.",
       "details": [
         "Mira la mano inicial y elige un objetivo, en este orden: Trece Huérfanos, Nueve Puertas, Cuatro Vientos Mayores, Tres Dragones Mayores, Todo Terminales, Todo Honores, Siete Parejas, Color Puro, Todo Pungs Ocultos, Color Mixto, Todo Pungs y Todo Chows. Primero se van las fichas que el objetivo no puede usar.",
         "En cada turno vuelve a leer la mano. Un objetivo más fuerte reemplaza al anterior, y cuando un objetivo ya no se puede formar, cambia al más cercano: Todo Pungs Ocultos a Siete Parejas y luego a Todo Pungs; Color Puro a Color Mixto; Cuatro Vientos Mayores a Cuatro Vientos Menores; Tres Dragones Mayores a Tres Dragones Menores; Todo Honores a Color Mixto o Todo Pungs; y Trece Huérfanos a Siete Parejas, o a Todo Pungs con Huérfanos Mixtos.",
@@ -1509,7 +1524,7 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} juega para ganar la partida, no solo la mano. Quiere ganar más partidas y más manos sin conformarse con victorias más pequeñas, así que prefiere victorias por encima del mínimo de 3 faan y mide cada jugada por su probabilidad de ganar, el tamaño de esa victoria y el riesgo de dar la victoria a otro. Cambia de plan cuando se abre una mano mejor, solo canta cuando le conviene y se guarda las fichas que quieren los demás cuando dar la victoria a otro costaría más de lo que vale su mano. En la última ronda juega según el marcador: si va por delante, evita dar la victoria a otro; si va por detrás, busca una victoria más grande.",
+      "summary": "{name} juega para ganar la partida entera. Equilibra ganar a menudo, ganar mucho y no arriesgar, y se adapta al marcador en la última ronda.",
       "details": [
         "Elige la mano que va a formar a partir de todo lo que hay en la mesa: sus propias fichas, cada descarte, los grupos y flores que muestran los demás y cuántas fichas quedan. Cuando se abre una mano mejor, cambia de plan.",
         "Prefiere victorias por encima del mínimo de 3 faan, así que gana menos manos que Lucky Cat, pero más grandes.",
@@ -1520,7 +1535,7 @@
       ]
     },
     "lucky-cat": {
-      "summary": "{name} apuesta por la velocidad. Quiere ganar todas las manos que pueda, en la menor cantidad de jugadas posible, y no le importa qué tan pequeña sea la victoria, siempre que la mano tenga los 3 faan para ganar. Va por la mano más rápida que permiten sus fichas, normalmente de 4 a 5 faan, y solo toma una más grande cuando está casi lista y tiene buenas opciones de lograrla. Hace chow, pung y kong siempre que sea más rápido, y se arriesga, así que da la victoria a otros más a menudo que Neural Cat.",
+      "summary": "{name} juega rápido. Busca la victoria más rápida, aunque sea pequeña, y acepta más riesgo para lograrla.",
       "details": [
         "Va por la mano más rápida que permiten sus fichas, normalmente una pequeña de 4 a 5 faan, y solo toma una mano más grande cuando está casi lista y tiene buenas opciones de lograrla.",
         "Antes de cada descarte compara sus mejores opciones según la probabilidad de que cada una gane en sus próximos robos, y descarta la que gana antes.",
@@ -1531,7 +1546,7 @@
       ]
     },
     "only-orphans": {
-      "summary": "{name} juega solo a manos grandes y apunta a 7 faan o más: primero Trece Huérfanos y las otras manos límite, luego Color Puro, Todo Pungs Ocultos y los pungs de 1, 9 y fichas de honor. Elige una mano grande desde el principio y se mantiene en ella. Solo hace chow en un Color Puro, solo va por un Color Mixto cuando la mano está avanzada, y las únicas Siete Parejas que busca son las de fichas de honor. Aun así declara cualquier mano ganadora de 3 faan o más, y gana pocas veces pero con manos grandes. También se defiende: se guarda las fichas que probablemente quiere un jugador que está cerca de ganar.",
+      "summary": "{name} solo busca manos grandes de 7 faan o más, como Trece Huérfanos o Color Puro. Gana pocas veces pero a lo grande, y aun así se defiende.",
       "details": [
         "Elige una mano grande con las fichas iniciales, primero las manos límite, comparando lo que vale cada una con la probabilidad de completarla. Solo va por Trece Huérfanos mientras tenga 7 o más de sus 13 fichas.",
         "Se mantiene en esa mano hasta que ya no se puede hacer o hasta que otra vale claramente más.",
@@ -1568,8 +1583,6 @@
     "Update": "Actualizar",
     "Dismiss": "Cerrar",
     "All games": "Todas las partidas",
-    "Full games": "Partidas completas",
-    "Practice": "Práctica",
     "Hands": "Manos",
     "Wins": "Victorias",
     "Deal-ins": "Victorias dadas",
@@ -1643,7 +1656,6 @@
     "Winner": "Ganador",
     "The replay view is coming in a later update. You can share the signed replay file and open it on the website.": "La vista de repeticiones llegará en una actualización futura. Puedes compartir el archivo de repetición firmado y abrirlo en el sitio web.",
     "Save": "Guardar",
-    "Name": "Nombre",
     "Load": "Cargar",
     "Rename": "Cambiar nombre",
     "No games yet. Finished games show up here.": "Todavía no hay partidas. Aquí aparecen las partidas terminadas.",
@@ -1659,9 +1671,6 @@
     "Off": "No",
     "On": "Sí",
     "Theme": "Tema",
-    "Red": "Rojo",
-    "Green": "Verde",
-    "Blue": "Azul",
     "Coach strategy": "Estrategia del entrenador",
     "iCloud sync": "Sincronización con iCloud",
     "Stats and leaderboard": "Estadísticas y clasificación",

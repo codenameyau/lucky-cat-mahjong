@@ -27,6 +27,17 @@
     "Full game": "Permainan penuh",
     "Quit game": "Keluar permainan",
     "Close": "Tutup",
+    "Themes": "Tema",
+    "First Christmas": "Krismas Pertama",
+    "Limited": "Terhad",
+    "In use": "Sedang digunakan",
+    "Use theme": "Guna tema",
+    "Finish setting up to receive": "Selesaikan persediaan untuk menerima",
+    "Sign up to receive": "Daftar untuk menerima",
+    "A one-time gift for signing up before Jan 1, 2027": "Hadiah sekali sahaja untuk yang mendaftar sebelum 1 Januari 2027",
+    "Red": "Merah",
+    "Green": "Hijau",
+    "Blue": "Biru",
     "BETA": "BETA",
     "Built by Jorge Yau Lee, developer, mahjong instructor": "Dibina oleh Jorge Yau Lee, pembangun dan tenaga pengajar mahjong",
     "E": "E",
@@ -126,6 +137,7 @@
     "Online beta": "Beta dalam talian",
     "Play mahjong online": "Main mahjong dalam talian",
     "Quick Play": "Main Pantas",
+    "Quick play": "Main pantas",
     "Table speed": "Kelajuan meja",
     "Blitz": "Kilat",
     "Fast": "Pantas",
@@ -178,6 +190,8 @@
     "Play against the computer": "Main menentang komputer",
     "Final points": "Mata akhir",
     "Final results": "Keputusan akhir",
+    "Tap again to report": "Ketik sekali lagi untuk lapor",
+    "Tap again to block": "Ketik sekali lagi untuk sekat",
     "Click again to add friend": "Klik sekali lagi untuk tambah rakan",
     "Click again to remove friend": "Klik sekali lagi untuk buang rakan",
     "Joining your table...": "Masuk ke meja anda...",
@@ -255,6 +269,9 @@
     "Quit": "Keluar",
     "Your game": "Permainan anda",
     "Hands played": "Tangan dimainkan",
+    "Practice": "Latihan",
+    "Full games": "Permainan penuh",
+    "Name": "Nama",
     "Your biggest hand": "Tangan terbesar anda",
     "Fastest win": "Kemenangan terpantas",
     "Hands you won": "Tangan anda menang",
@@ -436,7 +453,7 @@
     "We've sent you a few links today. You can ask again tomorrow.": "Kami sudah menghantar beberapa pautan kepada anda hari ini. Anda boleh minta lagi esok.",
     "Verified": "Disahkan",
     "Unverified": "Belum disahkan",
-    "Verify your email to add friends, invite them to your table, and link Google or Apple.": "Sahkan e-mel anda untuk menambah rakan, menjemput mereka ke meja anda dan memautkan Google atau Apple.",
+    "Verify your email to add friends and invite them to your table.": "Sahkan e-mel anda untuk menambah rakan dan menjemput mereka ke meja anda.",
     "Send verification email": "Hantar e-mel pengesahan",
     "Your email isn't verified yet, so it changes at once, and the link to verify it goes to the new one.": "E-mel anda belum disahkan, jadi ia bertukar serta-merta, dan pautan pengesahan dihantar ke e-mel yang baharu.",
     "We sent the link to {email}. It works for 24 hours.": "Kami telah menghantar pautan ke {email}. Pautan sah selama 24 jam.",
@@ -472,8 +489,6 @@
     "City": "Bandar",
     "Postal code": "Poskod",
     "Gender (optional)": "Jantina (pilihan)",
-    "Prefer not to say": "Memilih untuk tidak menyatakan",
-    "Choose your gender.": "Pilih jantina anda.",
     "Full name": "Nama penuh",
     "Saved": "Disimpan",
     "Use letters only in your full name, with no numbers or symbols.": "Gunakan huruf sahaja dalam nama penuh anda, tanpa nombor atau simbol.",
@@ -521,8 +536,8 @@
     "Not now": "Bukan sekarang",
     "Welcome back": "Selamat kembali",
     "You're logged in as {name}.": "Anda log masuk sebagai {name}.",
-    "Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet.": "Akaun belum ditawarkan di EU, EEA, UK atau Switzerland.",
-    "Accounts aren't offered in the EU, the EEA, the UK or Switzerland yet": "Akaun belum ditawarkan di EU, EEA, UK atau Switzerland",
+    "Accounts are not offered in Europe.": "Akaun tidak ditawarkan di Eropah.",
+    "Accounts are not offered in Europe": "Akaun tidak ditawarkan di Eropah",
     "At least 10 characters": "Sekurang-kurangnya 10 aksara",
     "Have an account?": "Sudah ada akaun?",
     "Log in to finish confirming your email.": "Log masuk untuk selesai mengesahkan e-mel anda.",
@@ -891,7 +906,7 @@
   "tables": {
     "wind": { "East": "Timur", "South": "Selatan", "West": "Barat", "North": "Utara" },
     "windPlayer": { "East": "Pemain Timur", "South": "Pemain Selatan", "West": "Pemain Barat", "North": "Pemain Utara" },
-    "theme": { "red": "Merah", "green": "Hijau", "blue": "Biru" },
+    "theme": { "Red": "Merah", "Green": "Hijau", "Blue": "Biru", "First Christmas": "Krismas Pertama" },
     "side": { "your right": "kanan anda", "across": "depan anda", "your left": "kiri anda" },
     "rowAction": { "Play": "Main ", "Playing now:": "Sedang dimainkan: " },
     "months": {
@@ -1374,7 +1389,7 @@
   },
   "strategies": {
     "jorge-yau": {
-      "summary": "Main mahjong seperti cara pengasas Lucky Cat bermain. Ia mahu kerap menang dengan tangan yang berbaloi. Ia memilih satu tangan daripada jubin permulaan, daripada Tiga Belas Yatim hingga Semua Chow, menyimpan jubin yang diperlukan tangan itu, dan beralih ke tangan yang paling hampir apabila tangan itu tidak dapat dibentuk. Ia sangat suka jubin kehormatan, sentiasa pung Naga dan angin yang bernilai faan, dan berpegang pada tangan bernilai 7 faan atau lebih apabila satu sudah dekat. Ia tidak bertahan sehingga dinding hampir habis, ketika ia masih jauh dari sedia.",
+      "summary": "Main mahjong seperti pengasas Lucky Cat. Mahu kerap menang dengan tangan yang bernilai, memilih tangan awal, suka jubin kehormat dan jarang bertahan.",
       "details": [
         "Ia melihat tangan permulaan dan memilih sasaran, mengikut susunan ini: Tiga Belas Yatim, Sembilan Pintu, Empat Angin Besar, Tiga Naga Besar, Semua Hujung, Semua Kehormatan, Tujuh Pasang, Satu Jenis Tulen, Semua Pung Tertutup, Satu Jenis Campuran, Semua Pung dan Semua Chow. Jubin yang tidak berguna untuk sasaran dibuang dahulu.",
         "Setiap giliran ia membaca tangan semula. Sasaran yang lebih kuat menggantikan yang lama, dan apabila sasaran tidak dapat dibina, ia bertukar kepada yang paling hampir: Semua Pung Tertutup kepada Tujuh Pasang kepada Semua Pung; Satu Jenis Tulen kepada Satu Jenis Campuran; Empat Angin Besar kepada Empat Angin Kecil; Tiga Naga Besar kepada Tiga Naga Kecil; Semua Kehormatan kepada Satu Jenis Campuran atau Semua Pung; dan Tiga Belas Yatim kepada Tujuh Pasang, atau kepada Semua Pung dengan Yatim Campuran.",
@@ -1387,7 +1402,7 @@
       ]
     },
     "neural-cat": {
-      "summary": "{name} bermain untuk memenangi permainan, bukan sekadar tangan. Ia mahu memenangi lebih banyak permainan dan lebih banyak tangan tanpa berpuas hati dengan kemenangan yang lebih kecil, jadi ia lebih suka kemenangan melebihi minimum 3 faan dan menimbang setiap langkah mengikut peluangnya untuk menang, saiz kemenangan itu dan risiko membuang jubin kemenangan. Ia menukar rancangan apabila tangan yang lebih baik terbuka, menuntut jubin hanya apabila itu membantu, dan menahan jubin yang dimahukan pemain lain apabila membuang jubin kemenangan akan merugikan lebih daripada nilai tangannya. Dalam pusingan terakhir ia bermain mengikut mata: apabila mendahului, ia mengelak membuang jubin kemenangan; apabila ketinggalan, ia mengejar kemenangan yang lebih besar.",
+      "summary": "{name} bermain untuk memenangi seluruh permainan. Mengimbangi kerap menang, menang besar dan kekal selamat, serta menyesuaikan dengan markah pada pusingan akhir.",
       "details": [
         "Ia memilih tangan untuk dibina daripada segala yang ada di atas meja: jubinnya sendiri, setiap buangan, set dan bunga yang ditunjukkan pemain lain, dan berapa jubin yang tinggal. Apabila tangan yang lebih baik terbuka, ia menukar rancangan.",
         "Ia lebih suka kemenangan melebihi minimum 3 faan, jadi ia memenangi lebih sedikit tangan berbanding Lucky Cat, tetapi lebih besar.",
@@ -1398,7 +1413,7 @@
       ]
     },
     "lucky-cat": {
-      "summary": "{name} bermain untuk kelajuan. Ia mahu memenangi seberapa banyak tangan yang boleh, dengan seberapa sedikit langkah yang boleh, dan tidak kisah betapa kecil kemenangannya, asalkan tangan ada 3 faan untuk menang. Ia mengejar tangan terpantas yang dibenarkan jubinnya, biasanya 4 hingga 5 faan, dan hanya mengambil tangan yang lebih besar apabila hampir sedia dan peluangnya baik. Ia membuat chow, pung dan kong setiap kali itu lebih cepat, dan ia mengambil risiko, jadi ia lebih kerap membuang jubin kemenangan berbanding Neural Cat.",
+      "summary": "{name} mengutamakan kelajuan. Mengambil kemenangan terpantas, walaupun kecil, dan sanggup mengambil lebih banyak risiko.",
       "details": [
         "Ia mengejar tangan terpantas yang dibenarkan jubinnya, biasanya tangan kecil 4 hingga 5 faan, dan hanya mengambil tangan yang lebih besar apabila hampir sedia dan peluangnya baik.",
         "Sebelum setiap buangan ia membandingkan beberapa pilihan terbaiknya mengikut peluang setiap satu untuk menang dalam beberapa tarikan seterusnya, dan membuang jubin yang paling cepat menang.",
@@ -1409,7 +1424,7 @@
       ]
     },
     "only-orphans": {
-      "summary": "{name} hanya mengejar tangan besar dan menyasarkan 7 faan atau lebih: Tiga Belas Yatim dan tangan had yang lain dahulu, kemudian Satu Jenis Tulen, Semua Pung Tertutup dan pung jubin 1, 9 dan kehormatan. Ia memilih satu tangan besar dari awal dan kekal padanya. Ia membuat chow hanya dalam Satu Jenis Tulen, mengejar Satu Jenis Campuran hanya menjelang akhir pusingan tangan itu, dan Tujuh Pasang hanya dikejarnya jika semuanya jubin kehormatan. Ia tetap mengisytiharkan setiap kemenangan 3 faan atau lebih, jadi ia jarang menang tetapi dengan tangan besar. Ia juga masih bertahan, dengan menahan jubin yang mungkin dimahukan pemain yang hampir menang.",
+      "summary": "{name} hanya mengejar tangan besar 7 faan ke atas, seperti Thirteen Orphans atau Full Flush. Jarang menang tetapi besar, dan tetap bertahan.",
       "details": [
         "Ia memilih satu tangan besar daripada jubin awal, tangan had dahulu, dengan menimbang nilai setiap tangan dan peluang menyiapkannya. Tiga Belas Yatim hanya dikejarnya selagi ia memegang 7 atau lebih daripada 13 jubinnya.",
         "Ia kekal pada tangan itu sehingga tidak boleh dibuat lagi atau tangan lain jelas lebih bernilai.",
@@ -1442,8 +1457,6 @@
     "Update": "Kemas kini",
     "Dismiss": "Tutup",
     "All games": "Semua permainan",
-    "Full games": "Permainan penuh",
-    "Practice": "Latihan",
     "Hands": "Tangan",
     "Wins": "Menang",
     "Deal-ins": "Buang jubin menang",
@@ -1517,7 +1530,6 @@
     "Winner": "Pemenang",
     "The replay view is coming in a later update. You can share the signed replay file and open it on the website.": "Paparan main semula akan tiba dalam kemas kini akan datang. Anda boleh berkongsi fail main semula yang ditandatangani dan membukanya di laman web.",
     "Save": "Simpan",
-    "Name": "Nama",
     "Load": "Muat",
     "Rename": "Namakan semula",
     "No games yet. Finished games show up here.": "Belum ada permainan. Permainan yang selesai dipaparkan di sini.",
@@ -1533,9 +1545,6 @@
     "Off": "Mati",
     "On": "Hidup",
     "Theme": "Tema",
-    "Red": "Merah",
-    "Green": "Hijau",
-    "Blue": "Biru",
     "Coach strategy": "Strategi jurulatih",
     "iCloud sync": "Penyegerakan iCloud",
     "Stats and leaderboard": "Statistik dan papan pendahulu",
