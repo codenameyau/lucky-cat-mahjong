@@ -276,6 +276,10 @@
     "ready": "all",
     "keepHand": "all",
     "defend": "all",
+    "defendDraws": "all",
+    "defendGone": "all",
+    "defendWin": "model",
+    "defendLow": "model",
     "readyHand": "all",
     "openToo": "all",
     "selfDrawOnly": "all",
@@ -434,6 +438,10 @@
     "ready": "Ready. You need {tiles|tiles} ({left} left).",
     "keepHand": ["Keep {hand|hand} in reach", {"if": "faan", "then": ", worth {faan|faan}"}, "."],
     "defend": "Play defensively.",
+    "defendDraws": ["You need {n} more tile", {"if": "n != 1", "then": "s"}, " to win, with ", {"if": "d = 0", "then": "no draws", "else": ["{d} draw", {"if": "d != 1", "then": "s"}]}, " left."],
+    "defendGone": ["You need {n} more tile", {"if": "n != 1", "then": "s"}, " to win, but none of them are left."],
+    "defendWin": ["There's ", {"if": "p|pct ~ ^(8|11|18)(\\D|$)|^8\\d", "then": "an ", "else": "a "}, "{p|pct} chance to win."],
+    "defendLow": "There's less than a 1% chance to win.",
     "readyHand": ["Go for {hand|hand}", {"if": "faan", "then": ", at least {faan|faan}"}, "."],
     "openToo": "You can also go for {hand|hand}.",
     "selfDrawOnly": "Self-draw or win on last tile.",
@@ -514,8 +522,8 @@
       { "select": "kind", "cases": { "call": "That call", "kong": "That kong" }, "else": "That discard" },
       {
         "if": "closer > 0",
-        "then": " took your hand closer to ready",
-        "else": { "if": "closer < 0", "then": " took your hand further from ready", "else": " left your hand as far from ready as before" }
+        "then": " took your hand closer to winning",
+        "else": { "if": "closer < 0", "then": " took your hand further from winning", "else": " left your hand as far from winning as before" }
       },
       {
         "if": "faan > 0",

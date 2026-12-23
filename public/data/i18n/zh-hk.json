@@ -1004,6 +1004,10 @@
     "ready": "叫糊。你要{tiles|tiles}（仲剩 {left} 隻）。",
     "keepHand": ["保留做{hand|hand}嘅機會", {"if": "faan", "then": "，值 {faan|faan}"}, "。"],
     "defend": "轉為防守。",
+    "defendDraws": "你仲要 {n} 隻牌先食到糊，但只剩 {d} 次摸牌。",
+    "defendGone": "你仲要 {n} 隻牌先食到糊，但已經冇晒。",
+    "defendWin": "食糊機會 {p|pct}。",
+    "defendLow": "食糊機會少過 1%。",
     "readyHand": ["做{hand|hand}", {"if": "faan", "then": "，最少 {faan|faan}"}, "。"],
     "openToo": "亦可以做{hand|hand}。",
     "selfDrawOnly": "自摸或者海底撈月。",
@@ -1072,7 +1076,7 @@
     "goodCall": "要得好。",
     "progress": [
       { "select": "kind", "cases": { "call": "呢次要牌", "kong": "呢次槓" }, "else": "打呢隻" },
-      { "if": "closer > 0", "then": "令你副牌離叫糊近咗", "else": { "if": "closer < 0", "then": "令你副牌離叫糊遠咗", "else": "冇令你副牌離叫糊近啲" } },
+      { "if": "closer > 0", "then": "令你副牌離食糊近咗", "else": { "if": "closer < 0", "then": "令你副牌離食糊遠咗", "else": "冇令你副牌離食糊近啲" } },
       { "if": "faan > 0", "then": "，價值升到 {worth} 番", "else": { "if": "faan < 0", "then": "，價值跌到 {worth} 番" } },
       "。"
     ],

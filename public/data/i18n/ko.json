@@ -1023,6 +1023,10 @@
     "ready": "텐파이예요. {tiles|tiles|josa:이} 필요해요(남은 패 {left}장).",
     "keepHand": ["{hand|hand} 가능성은 남겨 두세요", {"if": "faan", "then": "({faan|faan})"}, "."],
     "defend": "수비적으로 플레이하세요.",
+    "defendDraws": "화료까지 {n}장 더 필요한데, 남은 쓰모는 {d}번이에요.",
+    "defendGone": "화료까지 {n}장 더 필요한데, 필요한 패가 남아 있지 않아요.",
+    "defendWin": "화료 확률 {p|pct}.",
+    "defendLow": "화료 확률 1% 미만.",
     "readyHand": ["{hand|hand|josa:을} 노리세요", {"if": "faan", "then": "(최소 {faan|faan})"}, "."],
     "openToo": "{hand|hand}도 노릴 수 있어요.",
     "selfDrawOnly": "쯔모나 해저로월.",
@@ -1090,7 +1094,7 @@
     "goodCall": "잘 가져왔어요.",
     "progress": [
       { "select": "kind", "cases": { "call": "그 가져오기는", "kong": "그 깡은" }, "else": "그 버림패는" },
-      { "if": "closer > 0", "then": " 손을 텐파이에 더 가깝게 했", "else": { "if": "closer < 0", "then": " 손을 텐파이에서 더 멀어지게 했", "else": " 텐파이까지의 거리를 그대로 두었" } },
+      { "if": "closer > 0", "then": " 손을 화료에 더 가깝게 했", "else": { "if": "closer < 0", "then": " 손을 화료에서 더 멀어지게 했", "else": " 화료까지의 거리를 그대로 두었" } },
       { "if": "faan > 0", "then": "고, 손의 가치를 {worth}판으로 올렸어요", "else": { "if": "faan < 0", "then": "고, 손의 가치를 {worth}판으로 낮췄어요", "else": "어요" } },
       "."
     ],

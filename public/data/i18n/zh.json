@@ -1004,6 +1004,10 @@
     "ready": "听牌。你需要{tiles|tiles}（还剩 {left} 张）。",
     "keepHand": ["保留做{hand|hand}的机会", {"if": "faan", "then": "，值 {faan|faan}"}, "。"],
     "defend": "转为防守。",
+    "defendDraws": "你还需要 {n} 张牌才能胡，但只剩 {d} 次摸牌。",
+    "defendGone": "你还需要 {n} 张牌才能胡，但已经没有了。",
+    "defendWin": "胡牌机会 {p|pct}。",
+    "defendLow": "胡牌机会不到 1%。",
     "readyHand": ["做{hand|hand}", {"if": "faan", "then": "，至少 {faan|faan}"}, "。"],
     "openToo": "也可以做{hand|hand}。",
     "selfDrawOnly": "自摸或海底捞月。",
@@ -1072,7 +1076,7 @@
     "goodCall": "这张要得好。",
     "progress": [
       { "select": "kind", "cases": { "call": "这次叫牌", "kong": "这次杠牌" }, "else": "打这张" },
-      { "if": "closer > 0", "then": "让你离听牌更近", "else": { "if": "closer < 0", "then": "让你离听牌更远", "else": "没有让你离听牌更近" } },
+      { "if": "closer > 0", "then": "让你离胡牌更近", "else": { "if": "closer < 0", "then": "让你离胡牌更远", "else": "没有让你离胡牌更近" } },
       { "if": "faan > 0", "then": "，牌值升到 {worth} 番", "else": { "if": "faan < 0", "then": "，牌值降到 {worth} 番" } },
       "。"
     ],

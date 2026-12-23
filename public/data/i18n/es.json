@@ -1075,6 +1075,10 @@
     "ready": ["Mano lista. Necesitas {tiles|tiles} (", { "if": "left = 1", "then": "queda 1 ficha", "else": "quedan {left} fichas" }, ")."],
     "keepHand": ["Mantén {hand|hand} a tu alcance", {"if": "faan", "then": ", con valor de {faan|faan}"}, "."],
     "defend": "Juega a la defensiva.",
+    "defendDraws": [{"if": "n = 1", "then": "Te falta 1 ficha para ganar", "else": "Te faltan {n} fichas para ganar"}, {"if": "d = 0", "then": " y no te quedan robos.", "else": {"if": "d = 1", "then": " y te queda 1 robo.", "else": " y te quedan {d} robos."}}],
+    "defendGone": [{"if": "n = 1", "then": "Te falta 1 ficha para ganar", "else": "Te faltan {n} fichas para ganar"}, ", pero ya no queda ninguna."],
+    "defendWin": "{p|pct} de probabilidad de ganar.",
+    "defendLow": "Menos del 1% de probabilidad de ganar.",
     "readyHand": ["Ve por {hand|hand}", {"if": "faan", "then": ", al menos {faan|faan}"}, "."],
     "openToo": "También puedes ir por {hand|hand}.",
     "selfDrawOnly": "Autorobo o ganar con la última ficha.",
@@ -1179,8 +1183,8 @@
       { "select": "kind", "cases": { "call": "Ese canto", "kong": "Ese kong" }, "else": "Ese descarte" },
       {
         "if": "closer > 0",
-        "then": " acercó tu mano a estar lista",
-        "else": { "if": "closer < 0", "then": " alejó tu mano de estar lista", "else": " dejó tu mano igual de lejos de estar lista" }
+        "then": " acercó tu mano a la victoria",
+        "else": { "if": "closer < 0", "then": " alejó tu mano de la victoria", "else": " dejó tu mano igual de lejos de la victoria" }
       },
       {
         "if": "faan > 0",

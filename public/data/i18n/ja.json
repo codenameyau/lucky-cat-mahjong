@@ -1021,6 +1021,10 @@
     "ready": "聴牌です。{tiles|tiles}が必要です（残り{left}枚）。",
     "keepHand": ["{hand|hand}の形は残しておきましょう", {"if": "faan", "then": "（{faan|faan}）"}, "。"],
     "defend": "守備的に打ちましょう。",
+    "defendDraws": "和了まであと{n}枚必要ですが、残りのツモは{d}回です。",
+    "defendGone": "和了まであと{n}枚必要ですが、必要な牌はもう残っていません。",
+    "defendWin": "和了率{p|pct}。",
+    "defendLow": "和了率は1%未満です。",
     "readyHand": ["{hand|hand}を狙いましょう", {"if": "faan", "then": "（最低{faan|faan}）"}, "。"],
     "openToo": "{hand|hand}も狙えます。",
     "selfDrawOnly": "自摸か海底摸月。",
@@ -1093,16 +1097,16 @@
       {
         "if": "faan > 0",
         "then": [
-          { "if": "closer > 0", "then": "聴牌に近づき", "else": { "if": "closer < 0", "then": "聴牌から遠のき", "else": "聴牌までの距離は変わらず" } },
+          { "if": "closer > 0", "then": "和了に近づき", "else": { "if": "closer < 0", "then": "和了から遠のき", "else": "和了までの距離は変わらず" } },
           "、手の価値は{worth}番に上がりました"
         ],
         "else": {
           "if": "faan < 0",
           "then": [
-            { "if": "closer > 0", "then": "聴牌に近づき", "else": { "if": "closer < 0", "then": "聴牌から遠のき", "else": "聴牌までの距離は変わらず" } },
+            { "if": "closer > 0", "then": "和了に近づき", "else": { "if": "closer < 0", "then": "和了から遠のき", "else": "和了までの距離は変わらず" } },
             "、手の価値は{worth}番に下がりました"
           ],
-          "else": { "if": "closer > 0", "then": "聴牌に近づきました", "else": { "if": "closer < 0", "then": "聴牌から遠のきました", "else": "聴牌までの距離は変わりませんでした" } }
+          "else": { "if": "closer > 0", "then": "和了に近づきました", "else": { "if": "closer < 0", "then": "和了から遠のきました", "else": "和了までの距離は変わりませんでした" } }
         }
       },
       "。"

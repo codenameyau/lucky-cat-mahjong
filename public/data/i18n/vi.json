@@ -1014,6 +1014,10 @@
     "ready": "Chờ ù. Bạn cần {tiles|tiles} (còn {left} quân).",
     "keepHand": ["Giữ khả năng làm {hand|hand}", {"if": "faan", "then": ", trị giá {faan|faan}"}, "."],
     "defend": "Chơi phòng thủ.",
+    "defendDraws": "Bạn cần thêm {n} quân nữa để ù nhưng chỉ còn {d} lượt bốc.",
+    "defendGone": "Bạn cần thêm {n} quân nữa để ù nhưng không còn quân nào.",
+    "defendWin": "Khả năng ù {p|pct}.",
+    "defendLow": "Khả năng ù dưới 1%.",
     "readyHand": ["Làm {hand|hand}", {"if": "faan", "then": ", ít nhất {faan|faan}"}, "."],
     "openToo": "Bạn cũng có thể làm {hand|hand}.",
     "selfDrawOnly": "Tự bốc hoặc ù quân cuối cùng.",
@@ -1088,8 +1092,8 @@
       { "select": "kind", "cases": { "call": "Lần hô đó", "kong": "Lần kong đó" }, "else": "Quân đánh đó" },
       {
         "if": "closer > 0",
-        "then": " đưa bài bạn gần chờ ù hơn",
-        "else": { "if": "closer < 0", "then": " đưa bài bạn xa chờ ù hơn", "else": " giữ bài bạn cách chờ ù như trước" }
+        "then": " đưa bài bạn gần ù hơn",
+        "else": { "if": "closer < 0", "then": " đưa bài bạn xa ù hơn", "else": " giữ bài bạn cách ù như trước" }
       },
       {
         "if": "faan > 0",

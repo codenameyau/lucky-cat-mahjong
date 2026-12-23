@@ -1033,6 +1033,10 @@
     "ready": "Siap. Kamu butuh {tiles|tiles} (sisa {left} tile).",
     "keepHand": ["Tetap pertahankan peluang {hand|hand}", {"if": "faan", "then": ", bernilai {faan|faan}"}, "."],
     "defend": "Bermainlah bertahan.",
+    "defendDraws": "Kamu butuh {n} tile lagi untuk menang, tapi sisa ambilanmu {d}.",
+    "defendGone": "Kamu butuh {n} tile lagi untuk menang, tapi sudah tidak ada yang tersisa.",
+    "defendWin": "Peluang menang {p|pct}.",
+    "defendLow": "Peluang menang di bawah 1%.",
     "readyHand": ["Kejar {hand|hand}", {"if": "faan", "then": ", minimal {faan|faan}"}, "."],
     "openToo": "Kamu juga bisa kejar {hand|hand}.",
     "selfDrawOnly": "Ambil sendiri atau menang di tile terakhir.",
@@ -1111,8 +1115,8 @@
       { "select": "kind", "cases": { "call": "Ambilan itu", "kong": "Kong itu" }, "else": "Buangan itu" },
       {
         "if": "closer > 0",
-        "then": " membawa tanganmu lebih dekat ke siap",
-        "else": { "if": "closer < 0", "then": " membawa tanganmu lebih jauh dari siap", "else": " membuat tanganmu tetap sama jauhnya dari siap" }
+        "then": " membawa tanganmu lebih dekat ke kemenangan",
+        "else": { "if": "closer < 0", "then": " membawa tanganmu lebih jauh dari kemenangan", "else": " membuat tanganmu tetap sama jauhnya dari kemenangan" }
       },
       {
         "if": "faan > 0",
