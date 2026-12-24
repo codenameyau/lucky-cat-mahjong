@@ -33,7 +33,7 @@
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
   <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.088c96c417.css">
+  <link rel="stylesheet" href="/css/play.b8ca83ce7f.css">
   <script>
     // The colour theme from the saved game prefs, before the first paint. No saved theme
     // is the default (red). The colours are CSS variables (css/play.css), the address bar's too.
@@ -82,7 +82,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-3180500fee.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-08bd6704af.js" defer onerror="lcmStartAnalytics()"></script>
 </head>
 <body>
   <main id="online-lobby" class="online-lobby online-portal-page" data-booting>
@@ -99,7 +99,6 @@
           <nav id="online-account" class="online-account" aria-label="Your account" hidden>
             <a id="online-login" href="/account/log-in/?back=/play-mahjong-online/" class="online-account-link" data-evt="online_account_click" data-loc="online_header">Log in</a>
             <a id="online-signup" href="/account/sign-up/?back=/play-mahjong-online/" class="online-account-link is-gold" data-evt="online_account_click" data-loc="online_header">Sign up</a>
-            <a id="online-friends-link" href="/account/friends/" class="online-account-link" data-evt="online_account_click" data-loc="online_header_friends" data-counting hidden>Friends</a>
             <a id="online-profile" href="/account/" class="online-account-link is-me" data-evt="online_account_click" data-loc="online_header" hidden></a>
             <a id="online-unverified" href="/account/" class="online-account-link is-warn" data-evt="online_account_click" data-loc="online_header_unverified" hidden>Unverified</a>
           </nav>
@@ -109,7 +108,18 @@
         <img src="/assets/logo.webp" alt="" width="96" height="100" class="play-cat online-cat" draggable="false">
         <h1 id="online-title" class="online-title">Play mahjong online</h1>
         <div class="online-counts">
-          <p id="online-friends-live" class="online-live online-friends-live" hidden></p>
+          <button type="button" id="online-friends-live" class="online-live online-friends-live" data-evt="online_account_click" data-loc="online_header_friends" aria-haspopup="dialog" aria-controls="friends-sheet" hidden></button>
+          <div class="online-room-facts">
+            <!-- Words on a wide screen, which has everyone on the page; on a phone, the button opens everyone in the room (2026-12-23). -->
+            <p id="online-room-count" class="online-live online-room-count" hidden></p>
+            <button type="button" id="online-room-count-open" class="online-live online-friends-live online-room-count" data-evt="online_room_people" data-loc="online_room" aria-haspopup="dialog" aria-controls="room-sheet" hidden></button>
+            <!-- The private table's speed: a plain label, or for the host a button that opens a picker as the language's does (2026-12-11). -->
+            <div id="online-room-speed-wrap" class="online-room-speed-wrap" hidden>
+              <p id="online-room-speed" class="online-room-speed"></p>
+              <button type="button" id="online-room-speed-pick" class="online-room-speed online-room-speed-pick" data-evt="online_room_speed_open" data-loc="online_room" aria-haspopup="menu" aria-expanded="false" aria-controls="online-room-speed-menu" hidden><span id="online-room-speed-label"></span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
+              <span id="online-room-speed-menu" class="lang-menu online-speed-menu" role="menu" aria-label="Table speed" hidden></span>
+            </div>
+          </div>
         </div>
       </header>
       <!-- The notice and its fix's button. A small fix (Reload) sits on the notice's line (2026-12-20). -->
@@ -118,7 +128,7 @@
         <button type="button" id="online-fix" class="online-btn online-fix" data-evt="online_fix_click" data-loc="online_lobby" hidden>Try again</button>
         <!-- Online play can't be reached: the notice is a card (is-down) with both ways on in it (2026-12-22). -->
         <section id="online-down" class="online-down" hidden>
-          <a id="online-down-offline" href="/play-mahjong/" class="online-btn" data-evt="online_offline_click" data-loc="online_down">Play against the computer</a>
+          <a id="online-down-offline" href="/play-mahjong/" class="online-btn" data-evt="online_offline_click" data-loc="online_down">Play against bots</a>
         </section>
       </div>
       <div id="online-invites" class="invite-notices" aria-live="polite" hidden></div>
@@ -132,7 +142,7 @@
         </div>
       </section>
       <section id="online-invited" class="online-mode online-invited" aria-labelledby="online-invited-title" hidden>
-        <h2 id="online-invited-title" class="online-mode-title">You're invited to a table.</h2>
+        <h2 id="online-invited-title" class="online-mode-title" tabindex="-1">You're invited to a table.</h2>
         <p class="online-invited-table"><span class="online-invited-label">Table code</span> <strong id="online-invited-code" class="online-invited-code" dir="ltr"></strong></p>
         <p id="online-invited-signin" class="online-mode-note" hidden>Log in or sign up to join. You'll come back here to join the table.</p>
         <button type="button" id="online-invited-go" class="online-btn online-btn-gold online-play" data-evt="online_link_join" data-loc="online_invited" data-evt-value="account">Join</button>
@@ -142,17 +152,6 @@
         </div>
         <button type="button" id="online-invited-guest" class="online-btn" data-evt="online_link_join" data-loc="online_invited" data-evt-value="guest" hidden>Join as a guest</button>
         <button type="button" id="online-invited-lobby" class="online-btn online-invited-lobby" data-evt="online_link_lobby" data-loc="online_invited">Back to lobby</button>
-      </section>
-      <!-- 2026-12-11, the owner: the first release plays every table at Fast (30s per move), so the
-           speed Settings are off (data-off: never shown, and the page plays at Fast whatever it kept)
-           and Blitz and Normal are hidden. Remove data-off and the two hidden to bring them back. -->
-      <section id="online-settings" class="online-mode online-settings" data-off hidden>
-        <fieldset id="online-speeds" class="online-speeds">
-          <legend class="visually-hidden">Table speed</legend>
-          <label class="online-speed" hidden><input type="radio" name="online-speed" value="blitz"><span class="online-speed-name">Blitz</span><span class="online-speed-time">10s per move</span></label>
-          <label class="online-speed"><input type="radio" name="online-speed" value="fast" checked><span class="online-speed-name">Fast</span><span class="online-speed-time">30s per move</span></label>
-          <label class="online-speed" hidden><input type="radio" name="online-speed" value="normal"><span class="online-speed-name">Normal</span><span class="online-speed-time">60s per move</span></label>
-        </fieldset>
       </section>
       <section id="online-guest" class="online-mode online-guest" aria-labelledby="online-quick-title">
         <h2 id="online-quick-title" class="online-mode-title">Quick Play</h2>
@@ -202,41 +201,52 @@
               <button type="submit" id="online-private-join" class="online-btn">Join</button>
             </div>
           </form>
+          <!-- What went wrong making or joining a table, under the code and on one line, as the app says it (2026-12-23). -->
+          <p id="online-private-error" class="online-private-error" role="alert" hidden></p>
         </section>
       </div>
-      <section id="online-room" class="online-mode online-room" aria-labelledby="online-room-title" hidden>
-        <div class="online-mode-head">
-          <h2 id="online-room-title" class="online-mode-title">Private Table</h2>
-          <!-- The table's speed: a plain label, or for the host a button that opens a picker as the language's does (2026-12-11). -->
-          <div class="online-room-speed-wrap">
-            <p id="online-room-speed" class="online-room-speed"></p>
-            <button type="button" id="online-room-speed-pick" class="online-room-speed online-room-speed-pick" data-evt="online_room_speed_open" data-loc="online_room" aria-haspopup="menu" aria-expanded="false" aria-controls="online-room-speed-menu" hidden><span id="online-room-speed-label"></span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
-            <span id="online-room-speed-menu" class="lang-menu online-speed-menu" role="menu" aria-label="Table speed" hidden></span>
+      <!-- The private table (2026-12-23), as the app's: its heading is the page's own, with who is there and the
+           speed under it. On a phone one column; from 900px the code and link stand beside the seats
+           (css/play.css, .online-room). -->
+      <section id="online-room" class="online-mode online-room" aria-labelledby="online-title" hidden>
+        <div class="online-room-invite">
+          <div class="online-room-code-row">
+            <h2 class="online-mode-title online-room-label">Table code</h2>
+            <div class="online-room-code-set">
+              <p id="online-room-code" class="online-room-code" dir="ltr" aria-live="polite"></p>
+              <button type="button" id="online-room-code-copy" class="online-btn online-copy" data-evt="online_room_copy" data-loc="online_room" data-evt-value="code" aria-label="Copy the table code"><span class="online-copy-word">Copy</span><span class="online-copy-done" aria-hidden="true">Copied</span></button>
+              <button type="button" id="online-room-code-send" class="online-btn" data-evt="online_room_share" data-loc="online_room_code" aria-label="Share the table code" hidden>Share</button>
+            </div>
+          </div>
+          <div class="online-row online-room-share">
+            <label for="online-room-link" class="visually-hidden">Link to the table</label>
+            <input id="online-room-link" class="online-code online-room-link" dir="ltr" readonly>
+            <button type="button" id="online-room-copy" class="online-btn online-copy" data-evt="online_room_copy" data-loc="online_room" data-evt-value="link"><span class="online-copy-word">Copy</span><span class="online-copy-done" aria-hidden="true">Copied</span></button>
+            <button type="button" id="online-room-send" class="online-btn" data-evt="online_room_share" data-loc="online_room" hidden>Share</button>
+          </div>
+          <p id="online-room-copied" class="visually-hidden" role="status"></p>
+          <p id="online-room-share-note" class="online-mode-note online-room-share-note" hidden></p>
+          <p id="online-room-invited" class="online-mode-note online-room-invited" hidden></p>
+        </div>
+        <div class="online-room-table">
+          <p id="online-room-game" class="online-room-game" hidden></p>
+          <ul id="online-room-people" class="online-seats online-room-people"></ul>
+          <p id="online-room-note" class="online-mode-note" aria-live="polite"></p>
+          <div class="online-row online-room-actions">
+            <button type="button" id="online-room-start" class="online-btn online-btn-gold">Start</button>
+            <button type="button" id="online-room-leave" class="online-btn" data-evt="online_room_leave" data-loc="online_room">Leave</button>
           </div>
         </div>
-        <p class="online-room-label">Table code</p>
-        <div class="online-room-code-row">
-          <p id="online-room-code" class="online-room-code" aria-live="polite"></p>
-          <button type="button" id="online-room-code-copy" class="online-btn" data-evt="online_room_copy" data-loc="online_room" data-evt-value="code" aria-label="Copy the table code">Copy</button>
+        <div id="online-room-watching" class="online-room-watching" hidden>
+          <h2 class="online-mode-title online-room-label"><span>Watching</span> <span id="online-room-watching-count" class="online-room-watching-count"></span></h2>
+          <ul id="online-room-watchers" class="online-room-watchers" tabindex="0" aria-label="Watching"></ul>
         </div>
-        <div class="online-row online-room-share">
-          <label for="online-room-link" class="visually-hidden">Link to the table</label>
-          <input id="online-room-link" class="online-code online-room-link" readonly>
-          <button type="button" id="online-room-copy" class="online-btn" data-evt="online_room_copy" data-loc="online_room" data-evt-value="link">Copy</button>
-          <button type="button" id="online-room-send" class="online-btn" data-evt="online_room_share" data-loc="online_room" hidden>Share</button>
-        </div>
-        <p id="online-room-share-note" class="online-mode-note online-room-share-note" hidden></p>
-        <p id="online-room-invited" class="online-mode-note online-room-invited" hidden></p>
-        <ul id="online-room-people" class="online-seats online-room-people"></ul>
-        <p id="online-room-note" class="online-mode-note" aria-live="polite"></p>
-        <div class="online-row online-room-actions">
-          <button type="button" id="online-room-start" class="online-btn online-btn-gold">Start</button>
-          <button type="button" id="online-room-leave" class="online-btn" data-evt="online_room_leave" data-loc="online_room">Leave</button>
-        </div>
+        <p id="member-tip" class="member-tip" role="tooltip" hidden></p>
+        <p id="member-said" class="visually-hidden" aria-live="polite"></p>
       </section>
       <section id="online-soon" class="online-soon" hidden>
-        <p class="online-note">Online play is coming soon. Until then, play against three computer players.</p>
-        <a href="/play-mahjong/" class="online-btn online-btn-gold online-play">Play against the computer</a>
+        <p class="online-note">Online play is coming soon. Until then, play against three bots.</p>
+        <a href="/play-mahjong/" class="online-btn online-btn-gold online-play">Play against bots</a>
       </section>
     </div>
   </main>
@@ -325,6 +335,16 @@
       </header>
       <ul id="players-sheet-list" class="players-list"></ul>
       <p id="players-sheet-note" class="players-note" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+  <!-- Everyone in the private table's room, on a phone (its title is how many). -->
+  <dialog id="room-sheet" class="rules-sheet room-sheet" aria-labelledby="room-sheet-title">
+    <div class="rules-sheet-inner">
+      <header class="rules-sheet-head">
+        <h2 id="room-sheet-title"></h2>
+        <button type="button" class="rules-sheet-close">Close</button>
+      </header>
+      <div id="room-sheet-body" class="room-sheet-body" tabindex="-1"></div>
     </div>
   </dialog>
   <dialog id="friends-sheet" class="rules-sheet friends-sheet" aria-labelledby="friends-sheet-title">
