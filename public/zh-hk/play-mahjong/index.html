@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>免費網上打麻雀，唔使登記 | Lucky Cat Mahjong</title>
-  <meta name="description" content="喺瀏覽器免費打香港麻雀，同三個電腦玩家對打。教練逐步講解，等你邊打邊學。唔使下載，唔使登記。">
+  <title>免費網上打麻雀，香港麻雀遊戲，無須登記 | Lucky Cat</title>
+  <meta name="description" content="免費網上打麻雀，與三個機械人對打，或約朋友同枱。教練逐步講解每一步，按香港麻雀規則計番。無須下載，無須登記即可開始。">
   <meta name="keywords" content="免費麻雀，網上麻雀，免費網上麻雀，打麻雀，網上打麻雀，麻雀遊戲，免費麻雀遊戲，香港麻雀，港式麻雀，打香港麻雀，麻雀 online，麻雀計番，麻雀教學">
   <meta name="author" content="Lucky Cat Mahjong">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -56,8 +56,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
-  <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.b8ca83ce7f.css">
+  <link rel="stylesheet" href="/css/styles.b67da1cbd8.css">
+  <link rel="stylesheet" href="/css/play.7ad1af0e29.css">
   <script>
     // Class the first paint. The form's default is Practice and a red Start,
     // and a script after the buttons is already too late to stop that flash.
@@ -125,7 +125,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-63e0bd3e02.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-94e65d5b34.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -144,14 +144,17 @@
     ],
     "url": "https://luckycatmahjong.com/zh-hk/play-mahjong/",
     "image": "https://luckycatmahjong.com/assets/logo.png",
-    "description": "喺瀏覽器免費網上打麻雀，同電腦玩家對打。教練會教你計番，幫你食多啲糊。照香港麻雀規則玩。",
+    "description": "在瀏覽器免費網上打麻雀，與機械人對打。教練教你計番，幫你食多幾鋪糊。採用香港麻雀規則。",
     "genre": [
       "Mahjong",
       "Tile game",
       "Board game"
     ],
     "gamePlatform": "Web browser",
-    "playMode": "SinglePlayer",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
     "applicationCategory": "GameApplication",
     "operatingSystem": "Any",
     "inLanguage": "zh-HK",
@@ -200,8 +203,8 @@
     <section class="play-card play-hero" aria-labelledby="play-title">
       <img src="/assets/logo.webp" alt="" width="140" height="145" class="play-cat" draggable="false">
       <div class="play-hero-copy">
-        <p class="play-eyebrow">免費香港麻雀</p>
-        <h1 id="play-title" class="play-title">打麻雀</h1>
+        <p class="play-eyebrow">免費，唔使下載</p>
+        <h1 id="play-title" class="play-title">網上打香港麻雀</h1>
         <ul class="play-perks">
           <li>3番起糊</li>
           <li>AI 教練</li>
@@ -218,7 +221,7 @@
               </label>
               <label class="play-option">
                 <input type="radio" name="mode" value="payout">
-                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v4.5a5 5 0 0 1-10 0z"/><path d="M7 6H4.5v1a3 3 0 0 0 3 3M17 6h2.5v1a3 3 0 0 1-3 3"/><path d="M12 13.5V17M9.5 17h5M8 20.5h8"/></svg><span class="play-option-words"><strong>完整一局</strong><small>同教練一齊打晒 4 圈。最後最多點嘅人贏。</small></span></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4h10v4.5a5 5 0 0 1-10 0z"/><path d="M7 6H4.5v1a3 3 0 0 0 3 3M17 6h2.5v1a3 3 0 0 1-3 3"/><path d="M12 13.5V17M9.5 17h5M8 20.5h8"/></svg><span class="play-option-words"><strong>打足全場</strong><small>同教練一齊打晒 4 圈。最後邊個最多分就贏。</small></span></span>
               </label>
               <label class="play-option play-option-online" data-online-link>
                 <input type="radio" name="mode" value="online">
@@ -226,7 +229,7 @@
               </label>
             </div>
             <p class="play-mode-note" data-mode="practice">唔使賠。同教練一齊輕鬆玩。</p>
-            <p class="play-mode-note" data-mode="payout">同教練一齊打晒 4 圈。最後最多點嘅人贏。</p>
+            <p class="play-mode-note" data-mode="payout">同教練一齊打晒 4 圈。最後邊個最多分就贏。</p>
             <div class="play-mode-note" data-mode="online"><p>同朋友同其他玩家喺網上打。</p></div>
           </fieldset>
 
@@ -282,14 +285,14 @@
           <span class="play-tile"><img src="/tiles/39-plum.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
             <h3>教練陪住你</h3>
-            <p>揀 <strong>Coach</strong>，教練會提你打邊隻牌最好、應該做咩牌；揀 <strong>Feedback</strong>，就會檢討你打嘅每一步。</p>
+            <p>揀<strong>教練</strong>，佢會提你打邊隻牌最好、應該做咩牌；揀<strong>點評</strong>，就會檢討你打嘅每一步。</p>
           </div>
         </div>
         <div class="play-why-card">
           <span class="play-tile"><img src="/tiles/40-orchid.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
             <h3>四種唔同打法</h3>
-            <p>每局每個電腦玩家都有自己嘅打法，所以每枱都唔同。</p>
+            <p>每局每個機械人都有自己嘅打法，所以每枱都唔同。</p>
           </div>
         </div>
         <div class="play-why-card">
@@ -311,7 +314,7 @@
 
     <section class="play-bots" aria-labelledby="play-bots-title" data-view="play_strategies">
       <h2 id="play-bots-title" class="play-section-title">認識你嘅教練</h2>
-      <p class="play-bots-lead">我哋相信計番打令麻雀更講策略，每局都更刺激、更難忘，所以我哋教計番。枱上每個電腦玩家都用四種打法其中一種。揀邊個做教練都得，佢會教你佢嘅打法。</p>
+      <p class="play-bots-lead">有番計，打麻雀先更講策略，每局都更刺激、更難忘，所以我哋教計番。枱上每個機械人都用四種打法其中一種。揀邊個做教練都得，佢會教你佢嘅打法。</p>
       <div class="play-bots-grid">
         <div class="play-bot">
           <span class="play-tile"><img src="/tiles/04-east-wind.svg" alt="" width="42" height="56" draggable="false"></span>
@@ -334,7 +337,7 @@
 
     <section class="play-cta" aria-labelledby="play-cta-title" data-view="play_cta">
       <h2 id="play-cta-title" class="play-cta-title">你個位等緊你</h2>
-      <p>枱上已經有三個玩家。坐低一齊打啦。</p>
+      <p>三缺一，就等你。坐低一齊打啦。</p>
       <a href="/playing-mahjong/" class="btn btn-white play-cta-btn" data-evt="play_now_click" data-loc="bottom_cta">即刻玩</a>
     </section>
 
@@ -348,10 +351,24 @@
       </ul>
     </section>
 
+    <section class="play-rules play-faq" aria-labelledby="play-faq-title" data-view="play_faq">
+      <h2 id="play-faq-title">常見問題</h2>
+      <h3>唔下載任何嘢，可唔可以免費網上打麻雀？</h3>
+      <p>可以。隻遊戲直接喺手機、平板或者電腦嘅瀏覽器玩，唔使下載，冇帳戶都可以即刻開始。</p>
+      <h3>可唔可以同電腦打麻雀？</h3>
+      <p>可以。「練習」同「打足全場」都會安排三個機械人同你打，教練仲可以解釋每一步。</p>
+      <h3>可唔可以同朋友網上打麻雀？</h3>
+      <p>可以。揀「網上」，開一張私人枱，再將房號或者連結傳俾朋友。開枱嗰個要有帳戶，訪客冇帳戶都可以加入。</p>
+      <h3>呢個係咪麻雀消消樂（上海麻雀）？</h3>
+      <p>唔係。麻雀消消樂係一個人玩嘅配對遊戲，呢度係香港人打開嘅四人麻雀。未識打？睇下<a href="/zh-hk/how-to-play-mahjong/" data-evt="rules_link" data-loc="play_faq">香港麻雀點玩</a>。</p>
+      <h3>iPhone 有冇麻雀 App？</h3>
+      <p>有。<a href="https://apps.apple.com/app/id6841784611" data-evt="app_store_link" data-loc="play_faq">App Store</a> 有 Lucky Cat Mahjong。</p>
+    </section>
+
     <section class="play-rules play-credits" aria-labelledby="play-credits-title">
       <h2 id="play-credits-title">鳴謝</h2>
       <ul>
-        <li>由 <a href="https://github.com/codenameyau">Jorge Yau Lee</a> 製作，開發者、麻雀導師。</li>
+        <li>由程式開發者兼麻雀導師 <a href="https://github.com/codenameyau">Jorge Yau Lee</a> 製作。</li>
         <li>音樂：Kevin MacLeod（<a href="https://incompetech.com">incompetech.com</a>），以<a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons: By Attribution 4.0</a>授權使用。</li>
       </ul>
     </section>

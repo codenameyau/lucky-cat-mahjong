@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Chơi mạt chược online miễn phí, không đăng ký | Lucky Cat Mahjong</title>
-  <meta name="description" content="Chơi mạt chược Hồng Kông miễn phí trên trình duyệt với ba người chơi máy. Huấn luyện viên giải thích từng nước đi. Không cần tải về hay đăng ký.">
+  <title>Chơi mạt chược online miễn phí, không cần đăng ký | Lucky Cat</title>
+  <meta name="description" content="Chơi mạt chược online miễn phí theo luật Hồng Kông, với ba bot hoặc cùng bạn bè. Huấn luyện viên giải thích từng nước. Không cần tải, không cần đăng ký.">
   <meta name="keywords" content="chơi mạt chược online miễn phí, mạt chược online, game mạt chược, mạt chược miễn phí, chơi mạt chược, mạt chược hồng kông, mạt chược quảng đông, chơi mạt chược trên trình duyệt, chơi mạt chược với máy, tải game mạt chược miễn phí">
   <meta name="author" content="Lucky Cat Mahjong">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -56,8 +56,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
-  <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.b8ca83ce7f.css">
+  <link rel="stylesheet" href="/css/styles.b67da1cbd8.css">
+  <link rel="stylesheet" href="/css/play.7ad1af0e29.css">
   <script>
     // Class the first paint. The form's default is Practice and a red Start,
     // and a script after the buttons is already too late to stop that flash.
@@ -125,7 +125,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-83dccc1163.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-b1fc3620f8.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -144,14 +144,17 @@
     ],
     "url": "https://luckycatmahjong.com/vi/choi-mat-chuoc-online/",
     "image": "https://luckycatmahjong.com/assets/logo.png",
-    "description": "Chơi mạt chược miễn phí trên trình duyệt với người chơi máy. Huấn luyện viên dạy bạn tính điểm và giúp bạn ù nhiều ván hơn. Chơi theo luật mạt chược Hồng Kông.",
+    "description": "Chơi mạt chược miễn phí trên trình duyệt với bot. Huấn luyện viên dạy bạn tính điểm và giúp bạn ù nhiều ván hơn. Chơi theo luật mạt chược Hồng Kông.",
     "genre": [
       "Mahjong",
       "Tile game",
       "Board game"
     ],
     "gamePlatform": "Web browser",
-    "playMode": "SinglePlayer",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
     "applicationCategory": "GameApplication",
     "operatingSystem": "Any",
     "inLanguage": "vi",
@@ -201,8 +204,8 @@
     <section class="play-card play-hero" aria-labelledby="play-title">
       <img src="/assets/logo.webp" alt="" width="140" height="145" class="play-cat" draggable="false">
       <div class="play-hero-copy">
-        <p class="play-eyebrow">Mạt chược Hồng Kông miễn phí</p>
-        <h1 id="play-title" class="play-title">Chơi mạt chược</h1>
+        <p class="play-eyebrow">Miễn phí, không cần tải</p>
+        <h1 id="play-title" class="play-title">Chơi mạt chược Hồng Kông online</h1>
         <ul class="play-perks">
           <li>Tối thiểu 3 faan</li>
           <li>Huấn luyện viên AI</li>
@@ -215,7 +218,7 @@
             <div class="play-options" style="margin-block-start: 0.5rem">
               <label class="play-option">
                 <input type="radio" name="mode" value="practice" checked>
-                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 12h7"/><rect x="5" y="5" width="3.5" height="14" rx="1.2"/><rect x="15.5" y="5" width="3.5" height="14" rx="1.2"/><path d="M2.5 9v6M21.5 9v6"/></svg><span class="play-option-words"><strong>Luyện tập</strong><small>Không trả tiền. Chơi cùng huấn luyện viên cho vui.</small></span></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 12h7"/><rect x="5" y="5" width="3.5" height="14" rx="1.2"/><rect x="15.5" y="5" width="3.5" height="14" rx="1.2"/><path d="M2.5 9v6M21.5 9v6"/></svg><span class="play-option-words"><strong>Luyện tập</strong><small>Không tính thắng thua. Chơi cùng huấn luyện viên cho vui.</small></span></span>
               </label>
               <label class="play-option">
                 <input type="radio" name="mode" value="payout">
@@ -226,7 +229,7 @@
                 <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><span class="play-option-words"><strong>Trực tuyến</strong><small>Chơi trực tuyến với bạn bè và những người chơi khác.</small></span></span>
               </label>
             </div>
-            <p class="play-mode-note" data-mode="practice">Không trả tiền. Chơi cùng huấn luyện viên cho vui.</p>
+            <p class="play-mode-note" data-mode="practice">Không tính thắng thua. Chơi cùng huấn luyện viên cho vui.</p>
             <p class="play-mode-note" data-mode="payout">Chơi đủ 4 vòng cùng huấn luyện viên. Ai nhiều điểm nhất khi kết thúc thì thắng.</p>
             <div class="play-mode-note" data-mode="online"><p>Chơi trực tuyến với bạn bè và những người chơi khác.</p></div>
           </fieldset>
@@ -271,32 +274,32 @@
             if (learn) { learn.hidden = false; learn.classList.add("btn-white"); learn.classList.remove("btn-primary"); }
           })();
         </script>
-        <p class="play-note">Làm cho điện thoại, chơi trên máy tính là tốt nhất. Trận đấu tự lưu và chơi được cả khi không có mạng.</p>
+        <p class="play-note">Thiết kế cho điện thoại, chơi trên máy tính thì tuyệt nhất. Trận đấu tự lưu và chơi được cả khi không có mạng.</p>
       </div>
     </section>
 
     <section class="play-why" aria-labelledby="play-why-title" data-view="play_why">
       <h2 id="play-why-title" class="play-section-title">Vì sao bạn sẽ thích chơi</h2>
-      <p class="play-why-lead">Mạt chược đã gắn kết gia đình và bạn bè quanh bàn chơi qua nhiều thế hệ. Lucky Cat Mahjong được làm ra để bất kỳ ai, ở bất kỳ đâu, dù xuất thân hay kinh nghiệm thế nào, cũng có thể học và chơi miễn phí, để tiếp nối truyền thống này cho các thế hệ mai sau.</p>
+      <p class="play-why-lead">Qua bao thế hệ, bàn mạt chược luôn là nơi gia đình và bạn bè quây quần. Lucky Cat Mahjong ra đời để bất kỳ ai, ở bất kỳ đâu, dù mới biết chơi hay đã chơi lâu năm, cũng học và chơi được miễn phí, và để truyền thống ấy còn mãi với các thế hệ sau.</p>
       <div class="play-why-grid">
         <div class="play-why-card">
           <span class="play-tile"><img src="/tiles/39-plum.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
-            <h3>Huấn luyện viên bên cạnh</h3>
-            <p>Chọn <strong>Coach</strong> để được gợi ý quân nên đánh và bài nên làm, hoặc <strong>Feedback</strong> để được nhận xét từng nước đi của bạn.</p>
+            <h3>Có huấn luyện viên kèm bên</h3>
+            <p>Chọn <strong>HLV</strong> để được gợi ý quân nên đánh và bài nên làm, hoặc <strong>Nhận xét</strong> để xem lại từng nước đi của bạn.</p>
           </div>
         </div>
         <div class="play-why-card">
           <span class="play-tile"><img src="/tiles/40-orchid.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
             <h3>Bốn chiến thuật riêng</h3>
-            <p>Mỗi người chơi máy nhận một chiến thuật riêng mỗi trận, nên không bàn nào chơi giống bàn nào.</p>
+            <p>Mỗi bot nhận một chiến thuật riêng mỗi trận, nên không bàn nào chơi giống bàn nào.</p>
           </div>
         </div>
         <div class="play-why-card">
           <span class="play-tile"><img src="/tiles/41-chrysanthemum.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
-            <h3>Tính điểm Hồng Kông thật</h3>
+            <h3>Tính điểm đúng kiểu Hồng Kông</h3>
             <p>Chơi với mức tối thiểu 3 faan, cùng mọi mẫu bài và điểm thưởng tiêu chuẩn trong <a href="/vi/cach-tinh-diem-mat-chuoc-hong-kong/" data-evt="points_guide_link" data-loc="play_why">hướng dẫn tính điểm</a> của chúng tôi.</p>
           </div>
         </div>
@@ -311,8 +314,8 @@
     </section>
 
     <section class="play-bots" aria-labelledby="play-bots-title" data-view="play_strategies">
-      <h2 id="play-bots-title" class="play-section-title">Gặp các huấn luyện viên</h2>
-      <p class="play-bots-lead">Chúng tôi tin rằng chơi có tính điểm giúp trò chơi có chiều sâu chiến thuật hơn, và khiến mỗi trận thú vị, đáng nhớ hơn. Vì vậy chúng tôi dạy cách tính điểm. Mỗi người chơi máy ở bàn của bạn dùng một trong bốn chiến thuật. Chọn bất kỳ chiến thuật nào làm huấn luyện viên, nó sẽ dạy bạn lối chơi của mình.</p>
+      <h2 id="play-bots-title" class="play-section-title">Làm quen với các huấn luyện viên</h2>
+      <p class="play-bots-lead">Chơi có tính điểm thì ván bài có chiều sâu hơn, hồi hộp hơn và đáng nhớ hơn. Vì vậy chúng tôi dạy cả cách tính điểm. Mỗi bot ở bàn của bạn dùng một trong bốn chiến thuật. Chọn chiến thuật nào làm huấn luyện viên cũng được, nó sẽ dạy bạn lối chơi của mình.</p>
       <div class="play-bots-grid">
         <div class="play-bot">
           <span class="play-tile"><img src="/tiles/04-east-wind.svg" alt="" width="42" height="56" draggable="false"></span>
@@ -334,8 +337,8 @@
     </section>
 
     <section class="play-cta" aria-labelledby="play-cta-title" data-view="play_cta">
-      <h2 id="play-cta-title" class="play-cta-title">Chỗ của bạn đang chờ</h2>
-      <p>Ba người chơi đã ngồi vào bàn. Vào chơi thôi.</p>
+      <h2 id="play-cta-title" class="play-cta-title">Còn một chỗ cho bạn</h2>
+      <p>Ba tay chơi đã ngồi vào bàn. Vào chơi thôi!</p>
       <a href="/playing-mahjong/" class="btn btn-white play-cta-btn" data-evt="play_now_click" data-loc="bottom_cta">Chơi ngay</a>
     </section>
 
@@ -349,10 +352,24 @@
       </ul>
     </section>
 
+    <section class="play-rules play-faq" aria-labelledby="play-faq-title" data-view="play_faq">
+      <h2 id="play-faq-title">Câu hỏi thường gặp</h2>
+      <h3>Có thể chơi mạt chược online miễn phí mà không cần tải gì không?</h3>
+      <p>Có. Game chạy ngay trên trình duyệt của điện thoại, máy tính bảng hoặc máy tính. Bạn không phải tải gì và không cần tài khoản để bắt đầu.</p>
+      <h3>Có thể chơi mạt chược với máy không?</h3>
+      <p>Có. Luyện tập và Trận đầy đủ xếp bạn ngồi cùng ba bot, và huấn luyện viên có thể giải thích từng nước đi.</p>
+      <h3>Có thể chơi mạt chược online với bạn bè không?</h3>
+      <p>Có. Chọn Trực tuyến, tạo bàn riêng rồi gửi mã hoặc link cho bạn bè. Người tạo bàn cần có tài khoản, còn khách vào chơi thì không.</p>
+      <h3>Đây có phải game xếp hình mạt chược (mahjong solitaire) không?</h3>
+      <p>Không. Mahjong solitaire là trò ghép đôi quân bài dành cho một người. Còn đây là mạt chược bốn người chơi ở Hồng Kông. Chưa biết chơi? Hãy đọc <a href="/vi/cach-choi-mat-chuoc/" data-evt="rules_link" data-loc="play_faq">cách chơi mạt chược Hồng Kông</a>.</p>
+      <h3>Có ứng dụng mạt chược cho iPhone không?</h3>
+      <p>Có. Lucky Cat Mahjong có trên <a href="https://apps.apple.com/app/id6841784611" data-evt="app_store_link" data-loc="play_faq">App Store</a>.</p>
+    </section>
+
     <section class="play-rules play-credits" aria-labelledby="play-credits-title">
       <h2 id="play-credits-title">Ghi công</h2>
       <ul>
-        <li>Được làm bởi <a href="https://github.com/codenameyau">Jorge Yau Lee</a>, lập trình viên và người dạy mạt chược.</li>
+        <li>Tác giả: <a href="https://github.com/codenameyau">Jorge Yau Lee</a>, lập trình viên và người dạy mạt chược.</li>
         <li>Nhạc của Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), cấp phép theo <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons: By Attribution 4.0</a>.</li>
       </ul>
     </section>

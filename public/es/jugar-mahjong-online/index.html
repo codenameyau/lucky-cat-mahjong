@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>Juega mahjong online gratis, sin registro | Lucky Cat Mahjong</title>
-  <meta name="description" content="Juega mahjong de Hong Kong gratis en el navegador contra tres jugadores de la computadora. Un entrenador explica cada jugada. Sin descargas ni registro.">
+  <title>Jugar mahjong online gratis, sin registro | Lucky Cat</title>
+  <meta name="description" content="Juega mahjong de Hong Kong online gratis, contra tres bots o con amigos. Un entrenador te explica cada jugada. Sin descargar nada y sin registrarte.">
   <meta name="keywords" content="jugar mahjong gratis, jugar mahjong online, mahjong online gratis, mahjong gratis, mahjong online, juego de mahjong, juegos de mahjong, mahjong de hong kong, jugar mahjong de hong kong, cómo jugar mahjong, reglas del mahjong, aprender mahjong, 網上麻雀, 免費麻雀, 香港麻雀">
   <meta name="author" content="Lucky Cat Mahjong">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -28,7 +28,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lucky Cat Mahjong">
   <meta property="og:title" content="Juega mahjong online gratis | Lucky Cat Mahjong">
-  <meta property="og:description" content="Juega mahjong online gratis con un entrenador que te enseña a jugar con puntos y te ayuda a ganar más a menudo">
+  <meta property="og:description" content="Juega mahjong online gratis con un entrenador que te enseña a contar los puntos y te ayuda a ganar más seguido">
   <meta property="og:url" content="https://luckycatmahjong.com/es/jugar-mahjong-online/">
   <meta property="og:locale" content="es_MX">
   <meta property="og:locale:alternate" content="en_US">
@@ -46,7 +46,7 @@
   <meta property="og:image:alt" content="Logo de Lucky Cat Mahjong">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Juega mahjong online gratis | Lucky Cat Mahjong">
-  <meta name="twitter:description" content="Juega mahjong online gratis con un entrenador que te enseña a jugar con puntos y te ayuda a ganar más a menudo">
+  <meta name="twitter:description" content="Juega mahjong online gratis con un entrenador que te enseña a contar los puntos y te ayuda a ganar más seguido">
   <meta name="twitter:image" content="https://luckycatmahjong.com/assets/social-preview.png">
   <meta name="twitter:image:alt" content="Logo de Lucky Cat Mahjong">
   <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -56,8 +56,8 @@
   <meta name="apple-mobile-web-app-title" content="Lucky Cat">
   <link rel="preload" href="/fonts/paytone-one-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.10c52e3cd4.css">
-  <link rel="stylesheet" href="/css/styles.52910a2f30.css">
-  <link rel="stylesheet" href="/css/play.b8ca83ce7f.css">
+  <link rel="stylesheet" href="/css/styles.b67da1cbd8.css">
+  <link rel="stylesheet" href="/css/play.7ad1af0e29.css">
   <script>
     // Class the first paint. The form's default is Practice and a red Start,
     // and a script after the buttons is already too late to stop that flash.
@@ -125,7 +125,7 @@
       }
     }
   </script>
-  <script src="/js/bundle-83dccc1163.js" defer onerror="lcmStartAnalytics()"></script>
+  <script src="/js/bundle-b1fc3620f8.js" defer onerror="lcmStartAnalytics()"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -144,14 +144,17 @@
     ],
     "url": "https://luckycatmahjong.com/es/jugar-mahjong-online/",
     "image": "https://luckycatmahjong.com/assets/logo.png",
-    "description": "Juega mahjong online gratis en tu navegador contra la computadora, con un entrenador que te enseña los puntos del mahjong y te ayuda a ganar más manos. Con las reglas del mahjong de Hong Kong.",
+    "description": "Juega mahjong online gratis en tu navegador contra bots. Un entrenador te enseña a contar los puntos y te ayuda a ganar más manos. Con las reglas de Hong Kong.",
     "genre": [
       "Mahjong",
       "Tile game",
       "Board game"
     ],
     "gamePlatform": "Web browser",
-    "playMode": "SinglePlayer",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
     "applicationCategory": "GameApplication",
     "operatingSystem": "Any",
     "inLanguage": "es-MX",
@@ -200,8 +203,8 @@
     <section class="play-card play-hero" aria-labelledby="play-title">
       <img src="/assets/logo.webp" alt="" width="140" height="145" class="play-cat" draggable="false">
       <div class="play-hero-copy">
-        <p class="play-eyebrow">Mahjong de Hong Kong gratis</p>
-        <h1 id="play-title" class="play-title">Jugar mahjong</h1>
+        <p class="play-eyebrow">Gratis, sin descargas</p>
+        <h1 id="play-title" class="play-title">Jugar mahjong de Hong Kong online</h1>
         <ul class="play-perks">
           <li>Mínimo 3 faan</li>
           <li>Entrenador con IA</li>
@@ -214,7 +217,7 @@
             <div class="play-options" style="margin-block-start: 0.5rem">
               <label class="play-option">
                 <input type="radio" name="mode" value="practice" checked>
-                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 12h7"/><rect x="5" y="5" width="3.5" height="14" rx="1.2"/><rect x="15.5" y="5" width="3.5" height="14" rx="1.2"/><path d="M2.5 9v6M21.5 9v6"/></svg><span class="play-option-words"><strong>Práctica</strong><small>Sin pagos. Juega con el entrenador por diversión.</small></span></span>
+                <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 12h7"/><rect x="5" y="5" width="3.5" height="14" rx="1.2"/><rect x="15.5" y="5" width="3.5" height="14" rx="1.2"/><path d="M2.5 9v6M21.5 9v6"/></svg><span class="play-option-words"><strong>Práctica</strong><small>Sin pago de puntos. Juega con el entrenador por diversión.</small></span></span>
               </label>
               <label class="play-option">
                 <input type="radio" name="mode" value="payout">
@@ -225,7 +228,7 @@
                 <span class="play-option-card"><svg class="play-option-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.5 3.9 5.5 3.9 9s-1.3 6.5-3.9 9c-2.6-2.5-3.9-5.5-3.9-9S9.4 5.5 12 3z"/></svg><span class="play-option-words"><strong>En línea</strong><small>Juega en línea con amigos y otros jugadores.</small></span></span>
               </label>
             </div>
-            <p class="play-mode-note" data-mode="practice">Sin pagos. Juega con el entrenador por diversión.</p>
+            <p class="play-mode-note" data-mode="practice">Sin pago de puntos. Juega con el entrenador por diversión.</p>
             <p class="play-mode-note" data-mode="payout">Juega las 4 rondas con el entrenador. Gana quien tenga más puntos al final.</p>
             <div class="play-mode-note" data-mode="online"><p>Juega en línea con amigos y otros jugadores.</p></div>
           </fieldset>
@@ -270,7 +273,7 @@
             if (learn) { learn.hidden = false; learn.classList.add("btn-white"); learn.classList.remove("btn-primary"); }
           })();
         </script>
-        <p class="play-note">Pensado para celulares y mejor aún en computadora. Tu partida se guarda sola y funciona sin conexión.</p>
+        <p class="play-note">Funciona muy bien en el celular y todavía mejor en la computadora. Tu partida se guarda sola y puedes jugar sin conexión.</p>
       </div>
     </section>
 
@@ -282,14 +285,14 @@
           <span class="play-tile"><img src="/tiles/39-plum.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
             <h3>Un entrenador a tu lado</h3>
-            <p>Elige <strong>Coach</strong> para recibir consejos sobre la mejor ficha para descartar y la mano que conviene formar, o <strong>Feedback</strong> para revisar cada jugada que haces.</p>
+            <p>Elige <strong>Entrenador</strong> para recibir consejos sobre la mejor ficha para descartar y la mano que conviene formar, o <strong>Comentarios</strong> para saber qué tal estuvo cada una de tus jugadas.</p>
           </div>
         </div>
         <div class="play-why-card">
           <span class="play-tile"><img src="/tiles/40-orchid.svg" alt="" width="42" height="56" draggable="false"></span>
           <div>
             <h3>Cuatro estrategias únicas</h3>
-            <p>Cada jugador de la computadora recibe su propia estrategia en cada partida, así que no hay dos mesas que jueguen igual.</p>
+            <p>Cada bot recibe su propia estrategia en cada partida, así que no hay dos mesas que jueguen igual.</p>
           </div>
         </div>
         <div class="play-why-card">
@@ -311,7 +314,7 @@
 
     <section class="play-bots" aria-labelledby="play-bots-title" data-view="play_strategies">
       <h2 id="play-bots-title" class="play-section-title">Conoce a tus entrenadores</h2>
-      <p class="play-bots-lead">Creemos que jugar con puntos le da más profundidad estratégica al juego y hace cada partida más emocionante y memorable. Por eso lo enseñamos. Cada jugador de la computadora en tu mesa usa una de cuatro estrategias. Elige cualquiera como entrenador y te enseñará su estilo de juego.</p>
+      <p class="play-bots-lead">Creemos que contar los puntos hace el juego más estratégico, más emocionante y más memorable. Por eso lo enseñamos. Cada bot en tu mesa usa una de cuatro estrategias. Elige cualquiera como entrenador y te enseñará su estilo de juego.</p>
       <div class="play-bots-grid">
         <div class="play-bot">
           <span class="play-tile"><img src="/tiles/04-east-wind.svg" alt="" width="42" height="56" draggable="false"></span>
@@ -334,7 +337,7 @@
 
     <section class="play-cta" aria-labelledby="play-cta-title" data-view="play_cta">
       <h2 id="play-cta-title" class="play-cta-title">Tu asiento te espera</h2>
-      <p>Hay tres jugadores en la mesa. Únete a la partida.</p>
+      <p>Ya hay tres jugadores sentados. Solo faltas tú.</p>
       <a href="/playing-mahjong/" class="btn btn-white play-cta-btn" data-evt="play_now_click" data-loc="bottom_cta">Juega ahora</a>
     </section>
 
@@ -342,16 +345,30 @@
       <h2 id="play-rules-title">Reglas de la mesa</h2>
       <ul>
         <li><strong>Mínimo de 3 faan para ganar.</strong> Una mano completa de menos de 3 faan no se puede declarar.</li>
-        <li><strong>Reglas de pago.</strong> Con un <strong>autorobo</strong>, cada rival le paga a quien gana. Con un <strong>descarte</strong>, solo paga el jugador que descartó la ficha ganadora, y paga el doble.</li>
+        <li><strong>Reglas de pago.</strong> Con un <strong>autorrobo</strong>, cada rival le paga a quien gana. Con un <strong>descarte</strong>, solo paga el jugador que descartó la ficha ganadora, y paga el doble.</li>
         <li><strong>Mano límite.</strong> Una mano vale como máximo 13 faan.</li>
         <li><strong>Repartidor.</strong> El repartidor sigue repartiendo si gana. Si no, el turno de repartir pasa al siguiente, y el viento de la ronda cambia cuando todos han repartido.</li>
       </ul>
     </section>
 
+    <section class="play-rules play-faq" aria-labelledby="play-faq-title" data-view="play_faq">
+      <h2 id="play-faq-title">Preguntas frecuentes</h2>
+      <h3>¿Puedo jugar mahjong online gratis sin descargar nada?</h3>
+      <p>Sí. El juego funciona en el navegador de tu celular, tableta o computadora. No hay nada que descargar y no necesitas cuenta para empezar.</p>
+      <h3>¿Puedo jugar mahjong contra la computadora?</h3>
+      <p>Sí. En Práctica y en Partida completa juegas contra tres bots, y un entrenador puede explicarte cada jugada.</p>
+      <h3>¿Puedo jugar mahjong online con amigos?</h3>
+      <p>Sí. Elige En línea, crea una mesa privada y comparte el código o el enlace. Necesitas una cuenta para crear la mesa, pero los invitados pueden unirse sin tenerla.</p>
+      <h3>¿Es el mahjong solitario?</h3>
+      <p>No. El mahjong solitario es un rompecabezas de emparejar fichas para una persona. Este es el juego de cuatro jugadores que se juega en Hong Kong. ¿Apenas empiezas? Lee <a href="/es/como-jugar-mahjong/" data-evt="rules_link" data-loc="play_faq">cómo se juega el mahjong de Hong Kong</a>.</p>
+      <h3>¿Hay una app de mahjong para iPhone?</h3>
+      <p>Sí. Lucky Cat Mahjong está en la <a href="https://apps.apple.com/app/id6841784611" data-evt="app_store_link" data-loc="play_faq">App Store</a>.</p>
+    </section>
+
     <section class="play-rules play-credits" aria-labelledby="play-credits-title">
       <h2 id="play-credits-title">Créditos</h2>
       <ul>
-        <li>Creado por <a href="https://github.com/codenameyau">Jorge Yau Lee</a>, desarrollador e instructor de mahjong.</li>
+        <li>Creado por <a href="https://github.com/codenameyau">Jorge Yau Lee</a>, desarrollador y profesor de mahjong.</li>
         <li>Música de Kevin MacLeod (<a href="https://incompetech.com">incompetech.com</a>), con licencia <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons: By Attribution 4.0</a>.</li>
       </ul>
     </section>
