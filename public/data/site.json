@@ -9,8 +9,8 @@
     "url": "https://www.instagram.com/luckycat.mahjong/"
   },
   "hero": {
-    "headline": "Learn and Play Mahjong in NYC and Online",
-    "subheadline": "We make mahjong fun, easy, and unforgettable. From hands-on lessons, to workshops, to brand collaborations and pop-ups, we're here to help you learn mahjong and connect with its culture. Play our online mahjong game for free."
+    "headline": "Play Mahjong in NYC and Online",
+    "subheadline": "We make mahjong fun, easy, and unforgettable. From hands-on lessons, to workshops, to brand collaborations and pop-ups, we're here to help you learn mahjong and connect with its culture. Play mahjong for free on our website and in our iOS app."
   },
   "about": {
     "heading": "About Lucky Cat Mahjong",
@@ -20,19 +20,5 @@
     "heading": "Ready to play?",
     "body": "Follow us on Instagram for upcoming events and community highlights — or reach out to book your next session. We're most active on Instagram.",
     "button_label": "Book a Session"
-  },
-  "stats": [
-    {
-      "value": "20K–30K",
-      "label": "Views per event"
-    },
-    {
-      "value": "300+",
-      "label": "People per event"
-    },
-    {
-      "value": "4-24",
-      "label": "Person lessons and workshops"
-    }
-  ]
+  }
 }

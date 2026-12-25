@@ -1,12 +1,13 @@
 {
   "heading": "Our Services",
-  "subheading": "Professional mahjong experiences for every occasion.",
   "services": [
     {
       "id": "private-lessons",
       "url": "/mahjong-lessons-nyc/",
       "title": "Mahjong Lessons",
       "description": "Hands-on lessons for groups of 4 to 8, tailored to your pace. Perfect for beginners learning the basics or players refining their strategy. We'll teach you how to play with points.",
+      "photo": "/assets/home/f7c2cb64-cf45-4035-a677-ef685253f9fa.webp",
+      "photoAlt": "Players around a mahjong table, one pointing out a tile",
       "icon": "user"
     },
     {
@@ -14,6 +15,8 @@
       "url": "/mahjong-office-workshops-nyc/",
       "title": "Mahjong Workshops",
       "description": "Team-building sessions designed for the workplace or your community. Break the ice, build connections, and give your team a fresh way to unwind together. We bring sets, mats, and instructors.",
+      "photo": "/assets/home/7152a38d-586a-41c6-a2ac-e5cd62a628e2.webp",
+      "photoAlt": "A group building their mahjong walls on a red mat",
       "icon": "building"
     },
     {
@@ -21,6 +24,8 @@
       "url": "/mahjong-collaborations/",
       "title": "Business Collaborations",
       "description": "Elevate your next event with a curated mahjong experience. We team up with brands, businesses, and organizations for custom pop-ups, collaborative marketing, and unique experiences that get people talking.",
+      "photo": "/assets/home/57182ef4-74af-4d9b-b56e-ceb0367437b5.webp",
+      "photoAlt": "Seven friends posing at our mahjong and pickleball event",
       "icon": "handshake"
     }
   ]
