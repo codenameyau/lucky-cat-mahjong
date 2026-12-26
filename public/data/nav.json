@@ -1,8 +1,20 @@
 {
   "links": [
     {
+      "label": "Where to Play",
+      "href": "/where-to-play-mahjong/"
+    },
+    {
+      "label": "Events",
+      "href": "/events/"
+    },
+    {
       "label": "Community",
       "href": "/community/"
+    },
+    {
+      "label": "Rules",
+      "href": "/how-to-play-mahjong/"
     },
     {
       "label": "Services",
