@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://luckycatmahjong.com/sitemap.xml
+Sitemap: https://luckycatmahjong.com/sitemap-moved.xml
